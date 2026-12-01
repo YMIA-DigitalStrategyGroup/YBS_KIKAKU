@@ -231,7 +231,17 @@
   },
   {
     "ModuleName": "PCPage/文書申請 (廃止",
-    "ModuleType": 1
+    "State": 1,
+    "LockedBy": {
+      "UserName": "UNITY\\ME009211",
+      "Email": "hiroshi_ogata@yanmar.com"
+    },
+    "LockDateTime": "2026-12-01T09:53:03.9058256+09:00",
+    "ModuleType": 1,
+    "ToRemoveFiles": [
+      "Pages\\文書申請 (廃止.json",
+      "Pages\\文書申請 (廃止.rd"
+    ]
   },
   {
     "ModuleName": "Image/画像リソース",
@@ -312,7 +322,7 @@
       "UserName": "UNITY\\ME009211",
       "Email": "hiroshi_ogata@yanmar.com"
     },
-    "LockDateTime": "2026-12-01T09:50:39.6689234+09:00",
+    "LockDateTime": "2026-12-01T09:53:03.9060139+09:00",
     "ModuleType": 1,
     "ToRemoveFiles": [
       "Pages\\YBS申請メニュー.json",
