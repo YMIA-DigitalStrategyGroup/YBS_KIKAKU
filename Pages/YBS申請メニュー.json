@@ -448,7 +448,7 @@
                 ]
               }
             },
-            "ID": "ebda3fc5e9c146c08a0c9185c8505419"
+            "ID": "67d5f9ac9fe94674907c6c0e22ca7d3b"
           },
           {
             "$type": "Forguncy.Model.Commands.SetParameterCommand, ServerDesignerCommon",
@@ -635,7 +635,7 @@
                     "MessageFormula": "「承認中」または「差戻/一時保存」の文書があるため改正できません。\r\n廃止文書も改正できません。"
                   }
                 ],
-                "ID": "072bad84-cbe0-443d-8bbf-4645fd29e266"
+                "ID": "89700380-b8b6-481e-b9cd-54ca2a99cd21"
               },
               {
                 "CommandList": [
@@ -744,12 +744,21 @@
                         "TargetCell": {
                           "SerializeProperty": "=文書申請（改正!AP10"
                         }
+                      },
+                      {
+                        "Source": {
+                          "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                          "SerializeProperty": "=YBS申請メニュー!BG7"
+                        },
+                        "TargetCell": {
+                          "SerializeProperty": "=文書申請（改正!AL10"
+                        }
                       }
                     ],
                     "LoadBindingDataOption": 1
                   }
                 ],
-                "ID": "5b3be4e2-6058-4f6d-85fd-316103e54ff0"
+                "ID": "27d73f76-2fab-4e02-a5ef-a756bd3f6311"
               }
             ]
           }
@@ -1014,7 +1023,7 @@
                     "MessageFormula": "「承認中」または「差戻/一時保存」の文書があるため、廃止できません。\r\n「廃止文書」も廃止できません。"
                   }
                 ],
-                "ID": "98b8ba40-a89b-4962-8861-47994bedf5dc"
+                "ID": "62b9c3fd-8613-4879-9ba5-cb3e29d3cdbd"
               },
               {
                 "CommandList": [
@@ -1094,14 +1103,14 @@
                           "SerializeProperty": "=YBS申請メニュー!BG7"
                         },
                         "TargetCell": {
-                          "SerializeProperty": "='文書申請 (廃止'!AP9"
+                          "SerializeProperty": "='文書申請 (廃止'!AN9"
                         }
                       }
                     ],
                     "LoadBindingDataOption": 1
                   }
                 ],
-                "ID": "a0c569f5-4009-4646-95d5-e49841e31e9b"
+                "ID": "c094fc0d-fb2b-4804-bebb-f14d14e4a331"
               }
             ]
           }
@@ -1976,4 +1985,4 @@
     "PaperSize": {},
     "Margin": {}
   }
-}//9O2QqCatmDzSq/g3A2odhfcRipIiB4Z0wQskPn3uzc9jVDqyvMFUzW8sALv/Qrk6nh+RvgjrZp1HaBT85wPydbrvduG6rCImEprl7HrWcDMqk8K5H9tAsl1PRjrkTv5KjXiZsURUbGLZcVGLDRg/SyfNsHRXd82iqY+EawtSCU2ANQHvOwo2fS8vjGgHlV1E+1kBR2U4Gt0UAoG8SfFh9K0VSCobsk3+1kvaK/LKAMQChqM3sjpQ6Kce/8GxjsZ6zei6afKO5o13WZqgHA1BNosjg/GwJTQWi8hauKcuF3IzM449VHwsm2RlkHqy3Gwp/RgVqPEaf49v2vhtvZ5GvcXOwvIDVVJnYObiRWYnJrlI9MawfBPx2NdYA2yQcdPRV0hovekw99r8o8HsBoBekd7A/UUle9KbXSgxNqzKvyhxtlY2nkVPCmq0outgl/7zFPDwfLQZQGCAiVc/QMTVzb2ogFqYgDcsEhccgv9kZsDISHh33kBs9mUm/Fyl4h1646OrakHRGjpdSyLa+oNQ+arZvO5DwHNVOicqt5Yw78IyXHAaELxRzP0BeFEFT7a4cwi5Kt1ZOAF8cTYh/flp/O8abHOfYGLHu/sQs/JQwJO903iSFWCbDzpJqhtpMC4d6wBTiYiX/tNAqja2bIdozbWPluA2s/x+7slLU73+MbrFUBpz7ALR1gnGbCPFIXtrhIH5es5bCalWSZR7B+kzH+e7N3qOrqbpq1wgaX4koD/r36z1PQ4n6NQxWO4sKmyV3qXY/wfj7TCvnyTTLFL6LQQ/YFM4S2NKX7Yz6B2wBu2FwWZUAMETVjdfWf+rf4LnsbkvKPTg93Hn/UllpV5NHIzDDHa/JXfpYw1wfAX1fWUUm82cbbJb/RD4cq1BqAxzARlDPcACqlw3qSbe6poHQQ==|920
+}//SEImP2GIHApI39iQoHR10LMc1EvAKWh0o9akky0MCi/pVmQJ4hyE3mvKAqNrUirb+pVRBfPe9H7ayN2005KuwNEd2vY9AGfO9CtOxold+u9NE0Ze+liydJgu9r0ifPUBeSRw/bBBMSfBEmV/yLTotUSQMcVECRNdvNeJ+rzv8fyLhtORiipOs0YV4fsS+MbS6aMQgGeLO4lRiVpdG+MindpJjRMpjiwsJJDWoHRf78KpNSrvbbIg/c8cocd+0wa5g4sjyIFa7al6uU7gNTILQ+Q8KYwFfa1xpKvEtuwcJpjkb7XlA7KqAi85KBoiUmKTKwbNNgouxhxF4s3I2Ol+V2UpD0GjWSSItzFS68VqTj3vz8Hzvp7HsBEpKo7nT1bdZUun61jbTkVE9T7mBQFFoaw+8Td3Mt4OtrqoyZcjksgymvbypnhhkg/KvBKlgFqs5mzmi0mjtmnAN6Gd4puscmA2LaNUaSCtNlKWQogwGjFH+XW579FTTJcJ5BVoNkD0JR1OMlGQnSSjCGyycl8h2ISMRUmLqsxFGBedpepawbEo+9k1ddygjSXitpXLAx2Ui24kYWptWttxM3Cik2+RcbxD00gKAXiF5I9qBRn6uF/dSyxsmg8gFhLktaw1yHqsStk9SxMYODOfr07s9b1OIl5Lup29g39Ji4+kEZyBGkeYVmp3OGMjE/fa1NPnERBSdK/vZEV30tvwCkFgbvhfBOephw3jZhDrJEv3mFABY3thBmqfs9JuO1aVkN30aODKn+AvRIOxYcLVmeZARKZe7BDzrJLPwZ4RcS7thYzZGJP1a83+McYRNgdFLmTEho3i60OhXkyTVjUizeG0Zp/TlbEr5nd/dnWRkjR1foorAjjDEEH3H5zXLgIG6ZXKj5CohK+H8EbKTjfl0ECJP6e5vQ==|920

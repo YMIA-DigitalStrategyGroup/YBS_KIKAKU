@@ -33,6 +33,7 @@
     "7,1": "YBSコード",
     "7,11": "分類",
     "8,11": "細分化",
+    "8,37": "追番",
     "9,1": "改正する規格を再添付ください。",
     "9,11": "主幹部門",
     "9,19": "審議形態",
@@ -199,6 +200,13 @@
           "RelatedColumn": "分類コード",
           "DisplayColumn": "審議形態"
         }
+      }
+    },
+    "9,37": {
+      "BindingInfo": {
+        "TableName": "YBS規格文書",
+        "ColumnName": "追番",
+        "GUID": "93506571-8a7f-4a3c-aa0c-b6e0b252046c"
       }
     },
     "10,6": {
@@ -492,7 +500,7 @@
                     "MessageFormula": "下記いずれかに未入力の項目があります。入力してから申請してください。\r\n・規格名称\r\n・理由\r\n・適用範囲\r\n・施行日\r\n・規格本文の添付\r\n・規格本文閲覧用ＰＤＦの添付\r\n\r\n\r\n「部門承認者」の設定もお願いします。"
                   }
                 ],
-                "ID": "d250dfef-a905-472f-8d7a-ff8e54e975bb"
+                "ID": "603b777b-0af7-4bf3-881f-c6c065fa1123"
               },
               {
                 "CommandList": [
@@ -563,7 +571,7 @@
                             "MessageFormula": "レコードを追加しました。"
                           }
                         ],
-                        "ID": "885516d1-c6f7-4e30-b4a4-4a7edcf5e157"
+                        "ID": "386e4a97-8ea1-4d41-b5d9-daf0b11593a0"
                       },
                       {
                         "CommandList": [
@@ -578,7 +586,7 @@
                             "MessageFormula": "レコードを更新しました。"
                           }
                         ],
-                        "ID": "7c697f65-6f1d-4c7a-bc04-b7bf44e2c84b"
+                        "ID": "8dc5da52-c9ec-4c6b-9b5a-a332d410c1d5"
                       }
                     ]
                   },
@@ -659,7 +667,7 @@
                     "ReloadData": true
                   }
                 ],
-                "ID": "44730506-0836-422b-93f8-ad5e170bc899"
+                "ID": "5e2af030-3123-4e1f-b89b-321887f2500c"
               }
             ]
           }
@@ -746,7 +754,7 @@
                     "MessageFormula": "レコードを追加しました。"
                   }
                 ],
-                "ID": "63af3842-9286-445a-88a6-85501b8d354d"
+                "ID": "c3402d81-1f2f-40a7-8cff-7e48101f1905"
               },
               {
                 "CommandList": [
@@ -761,7 +769,7 @@
                     "MessageFormula": "レコードを更新しました。"
                   }
                 ],
-                "ID": "13f5d0f8-fe64-41c2-8db8-ec59c763e91b"
+                "ID": "a16ffb5d-aece-47b6-99a1-c47aad842bea"
               }
             ]
           },
@@ -1068,6 +1076,7 @@
         "ShrinkToFit": true
       },
       {
+        "Background": 11,
         "FontFamily": 1,
         "Formatter": 10
       },
@@ -1637,7 +1646,6 @@
       "9,35": 46,
       "9,36": 46,
       "9,37": 47,
-      "9,38": 12,
       "9,39": 12,
       "9,40": 12,
       "9,41": 12,
@@ -2290,7 +2298,8 @@
     "2,1,1,5",
     "2,6,1,21",
     "17,6,2,21",
-    "9,41,1,3"
+    "9,41,1,3",
+    "9,37,1,2"
   ],
   "PageInfo": {
     "$type": "Forguncy.Model.Pages.NormalPage, ServerDesignerCommon",
@@ -2438,7 +2447,7 @@
                 ]
               }
             ],
-            "ID": "f8164224-617d-4938-9c68-f7881f49a34b"
+            "ID": "c52e5c5f-1d7b-4626-9dd7-6ed558761015"
           }
         ],
         "Disabled": true
@@ -2497,4 +2506,4 @@
       "Size": "40,37"
     }
   ]
-}//vc9Rcclew5BRClLozn0WsscVzyGabM4yNPWuK3GMWcXlCgqpMVUCRT6OPILbBfIVu5MJ6/bkFN2DsLhqjwlYVdOf1WD9llwmFxOfW9m3vX429798yUEW2Hdxiwe3l9b2HEg0eHiGJBvU9dnPK3PuukjPU7MdBeWJJ/y84YGKjG3rHuxaAFgzKMkmVQeBgvGewSkYdLxKKl9LyolVw+iBEdUQ+0qE1wywR07mFbRPtDsR3cJI66n0SNzlOVGgc6gU6qTZFDfu0xNROkBln3Tb7Z1AkFM28IQDrleejOjfRd1MlOAHNLieDeaa/Q7lTEvHe8bI0cyyizo5qnVMbgco3dsUihK6OrlJnNkI0VBZ+TCC2FPm48Kp4ey4JLrZxVql/IpyN5YWCCpbMNAiJ5LKhbfMzM2KekfoktekuZJfIlC7pvTh7pbTp4xrwAedZN3jdZsGRSPEl70R0DxngZj4zE2vFpEys/uX+vnU2r3BHlFqZnRtCqXOP/6uJsdB2CFCRIsJDHJLP2R9XL4yRkQDc4QKUbjVzQRyFmyzjbJ4zt61aFGF1i0nOgMHpnWcF2Vo1jKykumojJE136BsNRkf+uyOz9wgdV4ypOPbNkZmTvpinqI/3IqqYhZttfRa6mTDU4F3c+iKod7ElrDEYpfvg/xP1a7llqa6YghUYvtCaDYYqP03nZotCVMm38dp4c2f9FukXmN3PM4oid9rn/zORUzy40GIa6p1y6MMCReg7ijBxf82PC1HbiWq9eridQJ4zZX7HixevH17EpFei0H+wCYPnv+wvDbzFqorh8hDQPeB85x62cbTUeiQIRWbLTXTxXEudp2XB6W2i0XRExBRd59SJjmQqJZ8B26k8RCvBqlzqq6tEXEHmvqxa07lJ9paiiQoAf6VinrCy79y2b9zzg==|920
+}//hNDlUvoV/4SI27YBxrYhQbGOCBe87xL8ardaWpfM5XXKb/FFJYZlR9hr7ABROmkqfcU5Zyzl+oqHVIAxW+IxL9iZVIHUnAh/3y3NzCJjpHKjlPcJzQepgTAB2cHJ11YGTFqw/kDvHw89ZQVCSKIj0SyflHXRWmMonMHh0VHoCRUGh/j2MwOO9LxyJ4pBjSD57rzGAKFd6B6q7lBg1As1WHWhE22+FYnMCwJkHUeJRo6SoxxCGacymvCKGGPxz5AAXVuIKDtS3IByRYtJJYfPckbVkkC/Zd7C+VIYwXgUW16BYTxIb+nFRXDr/1ffQ0SzPK2XgxLAhaL/bjtclU1/D4zyybbp/7L3EC4t+Qg3UruHcu9U0CAYlyVKaHRBabGem6FsuA7vbCeOo4LAheWTpN80oLjEEdmNQlB9bmCpIMkkro7iwmDJ4PpmwoSFCR+/QtfmM4Zl3y7KzlTlWxE94ZzaGyckjPW4TWMpRWs72ogCKl1R5spE+5FCW5gWg6UVQiKmo5rP13GmB3QrPQrfRhpp/jhz+fiPXkHNxtzTfTqH74FDXXWpT8XGzPS5UozO5AUJCbCgsn68CXgz5DHbc7UVF7P1tHYYwJyoqnX55HkVNIGItQsCma6LWVVa4hSeXIdj1HXAWEZC3TPQfPRQPeB/MTlzXZZOcVmIijwmzm/EbTDOLUwsinYMednu+KWwoTNUYIeaD0sLUyb68azkKnHJFcJovIfrjYW9p9rQDaIbczzTCW1PwkZZJ1qDUaaJPyzq72ARvn+z+ysx3nHd7dx8ZRDNYJl7d8soo8e8jQz/P06rZgNn6aI+ffsKOPI7/RXFGNUST1sAFMqm95jExB+4wkNSOBu4tzTM6rh/DIOAk8PYdjutFqv+lxfzuhZb2zjqATOgDxtrjQ8g4sUxxw==|920
