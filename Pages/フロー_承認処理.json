@@ -13,19 +13,6 @@
     "Count": 42
   },
   "Cols": {
-    "InLogicalVisibleIndexes": [
-      31,
-      32,
-      33,
-      34,
-      35,
-      36,
-      37,
-      38,
-      39,
-      40,
-      41
-    ],
     "Count": 42
   },
   "Values": {
@@ -307,6 +294,54 @@
         "TemplateKey": "_RS_Normal_Style2"
       }
     },
+    "21,28": {
+      "ListViewInfo": {
+        "Name": "リストビュー2",
+        "TableName": "YBS規格文書",
+        "RowIndex": 21,
+        "ColumnIndex": 28,
+        "RowCount": 6,
+        "ColumnCount": 14,
+        "TopCondition": null,
+        "ListViewStyleName": "_RS_Medium2",
+        "ShowColumnHeaderInDesigner": true,
+        "ShowEditStatusIcon": true,
+        "UseSimpleBar": true,
+        "ColumnOperation": 2
+      }
+    },
+    "22,28": {
+      "NameUsedInJavaScript": "ID",
+      "BindingInfo": {
+        "TableName": "YBS規格文書",
+        "ColumnName": "ID",
+        "GUID": "5f3693f9-812e-4334-a67b-3a5b1054e4ac"
+      }
+    },
+    "22,30": {
+      "NameUsedInJavaScript": "申請者",
+      "BindingInfo": {
+        "TableName": "YBS規格文書",
+        "ColumnName": "申請者",
+        "GUID": "c77e8aba-f2b4-4e76-b183-64a72904f03e"
+      }
+    },
+    "22,34": {
+      "NameUsedInJavaScript": "担当者",
+      "BindingInfo": {
+        "TableName": "YBS規格文書",
+        "ColumnName": "FGC_AssignTo",
+        "GUID": "945adcca-e4c5-4d24-b5f1-41f49406a207"
+      }
+    },
+    "22,37": {
+      "NameUsedInJavaScript": "状態",
+      "BindingInfo": {
+        "TableName": "YBS規格文書",
+        "ColumnName": "FGC_State",
+        "GUID": "886c0093-19d6-4f34-b89d-7e671a4aee66"
+      }
+    },
     "27,6": {
       "BindingInfo": {
         "TableName": "YBS規格文書",
@@ -526,7 +561,7 @@
                     "MessageFormula": "コメントが未入力です。\r\nコメント入力後、「承認」ボタンを押してください。"
                   }
                 ],
-                "ID": "6125097e-4742-4fd6-bdbd-3f98f39a94e6"
+                "ID": "23ecaca6-04c8-4551-9a47-bdec06dda666"
               },
               {
                 "CommandList": [
@@ -657,7 +692,7 @@
                                             ]
                                           }
                                         ],
-                                        "ID": "866989c6-2c91-4ed5-aa42-3d3b0af92993"
+                                        "ID": "b5371855-754c-48e8-b4e9-3e533d1fe792"
                                       },
                                       {
                                         "Condition": {
@@ -745,7 +780,7 @@
                                             ]
                                           }
                                         ],
-                                        "ID": "63f0db6a-45d6-4a3b-8949-3599a19c78ba"
+                                        "ID": "c31dae19-879d-4ec9-9c3c-a71eded0dab1"
                                       },
                                       {
                                         "Condition": {
@@ -820,7 +855,7 @@
                                             ]
                                           }
                                         ],
-                                        "ID": "8409c68b-490b-49c0-a7c9-8a34f1f6b86a"
+                                        "ID": "a7f7b59b-ea0f-4342-9e2d-ee3a3071f9bb"
                                       }
                                     ]
                                   },
@@ -829,7 +864,7 @@
                                     "MessageFormula": "【部内審議】 部門長が承認しました。"
                                   }
                                 ],
-                                "ID": "040f7f97-231d-44f3-bc63-f909d588e7f4"
+                                "ID": "710b3100-3308-4fab-91a6-53da3ee8488f"
                               },
                               {
                                 "Condition": {
@@ -973,12 +1008,12 @@
                                     "MessageFormula": "【審議会承認待ちへ】 部門長が承認しました。"
                                   }
                                 ],
-                                "ID": "f551aadf-d3ff-4781-9c5d-87a945a9eaa4"
+                                "ID": "f7b7cbaa-77c7-4f9e-be3e-efcc1d78b948"
                               }
                             ]
                           }
                         ],
-                        "ID": "6f52bcb2-d945-4717-9120-dbdcef69ce22"
+                        "ID": "2c98b066-0b53-4e41-90ba-ffb04b54314c"
                       },
                       {
                         "Condition": {
@@ -1067,7 +1102,7 @@
                             "MessageFormula": "審議会メンバーが全員承認しました。"
                           }
                         ],
-                        "ID": "fe062a7f-b51d-4b07-9bbe-da3676614fbb"
+                        "ID": "9d0a443e-0253-48e6-a4a8-6d57df90431b"
                       },
                       {
                         "Condition": {
@@ -1176,7 +1211,7 @@
                                     ]
                                   }
                                 ],
-                                "ID": "44fba965-662c-477c-821d-77645e393678"
+                                "ID": "a97431fd-1da4-441a-80ec-3f2519fb0d5b"
                               },
                               {
                                 "Condition": {
@@ -1264,7 +1299,7 @@
                                     ]
                                   }
                                 ],
-                                "ID": "ba5ef00c-ef2f-43d1-93e7-f623d3f5dafb"
+                                "ID": "30ef296d-818f-4c8a-b2de-e0de05d8d4ca"
                               },
                               {
                                 "Condition": {
@@ -1339,7 +1374,7 @@
                                     ]
                                   }
                                 ],
-                                "ID": "dbb940e8-e2b9-4a61-9200-a18d26cb39ff"
+                                "ID": "fcbf48de-13d2-41c8-84f0-d5a5d567ba90"
                               }
                             ]
                           },
@@ -1348,7 +1383,7 @@
                             "MessageFormula": "委員長が承認しました。"
                           }
                         ],
-                        "ID": "290e4422-81c1-48fe-a401-9bfbfd577f25"
+                        "ID": "622d5d5c-ea08-4322-9e34-7e9a3cdfabbf"
                       }
                     ]
                   },
@@ -1357,7 +1392,7 @@
                     "ReloadData": true
                   }
                 ],
-                "ID": "9619935b-579f-4030-8519-f83789967a4e"
+                "ID": "ad2ed649-dc40-4839-ae7b-52001e6411fa"
               }
             ]
           }
@@ -1573,7 +1608,7 @@
                     "MessageFormula": "コメントが未入力です。\r\nコメントを入力後、「差戻」ボタンを押してください。"
                   }
                 ],
-                "ID": "36e8a5ff-acf0-4a14-8bdf-3c5cf9ad3aec"
+                "ID": "72ade9ca-cc19-4175-aee1-af5873727923"
               },
               {
                 "CommandList": [
@@ -1683,7 +1718,7 @@
                                     "MessageFormula": "【部内審議】 部門長が差戻ました。"
                                   }
                                 ],
-                                "ID": "51e38e03-a758-4182-8b17-5a5caf2ead57"
+                                "ID": "8422395a-d741-4b51-adde-91ff3a8c7dd4"
                               },
                               {
                                 "Condition": {
@@ -1772,12 +1807,12 @@
                                     "MessageFormula": "【審議会審議】 部門長が差戻ました。"
                                   }
                                 ],
-                                "ID": "aec4d3d7-aa63-4a18-9762-983635e5bac0"
+                                "ID": "0c4c9ca3-9c19-4145-8836-ffc7ad5620ad"
                               }
                             ]
                           }
                         ],
-                        "ID": "b30f2cdb-7d89-4290-b46e-45da8f70ada9"
+                        "ID": "844c5b66-ca54-4537-8ff4-9f1eed638fd7"
                       },
                       {
                         "Condition": {
@@ -1865,7 +1900,7 @@
                             "MessageFormula": "審議会メンバーが差戻ました。"
                           }
                         ],
-                        "ID": "18f0c8a7-ace9-48af-893b-835bf46e6c60"
+                        "ID": "66935c1f-08c6-400a-ac54-6f0052183d90"
                       },
                       {
                         "Condition": {
@@ -1953,7 +1988,7 @@
                             "MessageFormula": "委員長が差戻ました。"
                           }
                         ],
-                        "ID": "949b893c-7b6f-4845-a03d-b109a5082bed"
+                        "ID": "83e6ef17-e681-466a-a5d9-0a5e4d697672"
                       }
                     ]
                   },
@@ -1962,7 +1997,7 @@
                     "ReloadData": true
                   }
                 ],
-                "ID": "55357cc1-310e-4ff9-ad1b-9d93faf38428"
+                "ID": "094ce64a-e70f-4092-9371-0c98b5de84ec"
               }
             ]
           }
@@ -2497,10 +2532,9 @@
       },
       {
         "FontFamily": 4,
-        "Foreground": 16,
-        "Formatter": 8,
-        "VerticalAlignment": 15,
-        "WordWrap": true
+        "BorderBottom": null,
+        "BorderTop": null,
+        "BorderRight": null
       },
       {
         "FontFamily": 4,
@@ -3173,24 +3207,73 @@
       "21,24": 19,
       "21,25": 19,
       "21,26": 86,
-      "21,30": 1,
-      "21,34": 87,
+      "21,28": 87,
+      "21,29": 87,
+      "21,30": 8,
+      "21,31": 8,
+      "21,32": 8,
+      "21,33": 8,
+      "21,34": 8,
+      "21,35": 8,
+      "21,36": 8,
+      "21,37": 8,
+      "21,38": 8,
       "22,1": 67,
       "22,6": 68,
       "22,26": 60,
-      "22,30": 1,
+      "22,28": 8,
+      "22,29": 8,
+      "22,30": 8,
+      "22,31": 8,
+      "22,32": 8,
+      "22,33": 8,
+      "22,34": 8,
+      "22,35": 8,
+      "22,36": 8,
+      "22,37": 8,
+      "22,38": 8,
       "23,1": 67,
       "23,6": 68,
       "23,26": 60,
-      "23,30": 1,
+      "23,28": 8,
+      "23,29": 8,
+      "23,30": 8,
+      "23,31": 8,
+      "23,32": 8,
+      "23,33": 8,
+      "23,34": 8,
+      "23,35": 8,
+      "23,36": 8,
+      "23,37": 8,
+      "23,38": 8,
       "24,1": 67,
       "24,6": 68,
       "24,26": 60,
-      "24,30": 1,
+      "24,28": 8,
+      "24,29": 8,
+      "24,30": 8,
+      "24,31": 8,
+      "24,32": 8,
+      "24,33": 8,
+      "24,34": 8,
+      "24,35": 8,
+      "24,36": 8,
+      "24,37": 8,
+      "24,38": 8,
       "25,1": 67,
       "25,6": 68,
       "25,26": 60,
-      "25,30": 1,
+      "25,28": 8,
+      "25,29": 8,
+      "25,30": 8,
+      "25,31": 8,
+      "25,32": 8,
+      "25,33": 8,
+      "25,34": 8,
+      "25,35": 8,
+      "25,36": 8,
+      "25,37": 8,
+      "25,38": 8,
       "26,1": 88,
       "26,2": 15,
       "26,3": 15,
@@ -3217,7 +3300,17 @@
       "26,24": 82,
       "26,25": 82,
       "26,26": 83,
-      "26,30": 1,
+      "26,28": 8,
+      "26,29": 8,
+      "26,30": 8,
+      "26,31": 8,
+      "26,32": 8,
+      "26,33": 8,
+      "26,34": 8,
+      "26,35": 8,
+      "26,36": 8,
+      "26,37": 8,
+      "26,38": 8,
       "27,1": 84,
       "27,2": 19,
       "27,3": 19,
@@ -3664,7 +3757,16 @@
     "17,1,1,26",
     "29,37,1,5",
     "30,37,1,5",
-    "12,38,1,4"
+    "12,38,1,4",
+    "23,28,4,14",
+    "22,28,1,2",
+    "21,28,1,2",
+    "22,30,1,4",
+    "21,30,1,4",
+    "22,34,1,3",
+    "21,34,1,3",
+    "22,37,1,4",
+    "21,37,1,4"
   ],
   "PageInfo": {
     "$type": "Forguncy.Model.Pages.NormalPage, ServerDesignerCommon",
@@ -3739,4 +3841,4 @@
       "Size": "36,38.80000000000007"
     }
   ]
-}//nHCeTLkaDRPWvyNEcd6yDctQ2oufgmpHZtK2jNaoyakrAL55bCmkzs36NviU3lvdSe/WyngIGSTUfvCMrpmvBsJIpBEamJh5GfkLFeP4AjOhnKpZVMoyNFbAQKEzxEUEKy8joNzqI1ynV8eV9n/sfEuV90bRFQRTMyCkrPE1Ry+cTiRsnr04rSXXXfvp6OyWGpjhIE0WaQFbfqbfQxduSYSGBcdtoCrmJi/uizgbt5nqHQf3WM4hsy8YtGwni3nyi0OMoGi/75K6D9b7w81E/HICJLcvsImaPrXqHor9ggDInvxjn5xjb7i5nwWf8o08HQRcQvSFI6fP2CvUXmBhuFn9elQ26XdxsswgeefGbyQwTmctiF1WrrDmAVRLWuJ+55SbVq8GYE2uo8eAJb39GfIwTSvNhaXHfysYa6wTLUc7j3U9O7jioF9NqO22x4VzFev0uXc4vXNxabSgWG7eRN3F/5hj4qr44ej6uV3NiUNo9TmTg43bxIcQEpOGvhQuwRckTOc6CA3z8RfEWe4Tr9ZJxu5SiQE3DSDVj7/A0YeSBZ7YrZpNf4ei2QXXrqH80SBGl+fkuI+/AmK74VuSY1mCLt6CirXKEzkvhh8Z0vTLJlnrm8Ja8acAWekzeDzLTNqTUN+Y0ndch7Yl7d1UB0yW1Itx7kExIGPB4JC86dkxg3e7huOplFKvm7ZEDzNKL4YnVpGY/n4KYAy16rSh3ww82aCTyIKEnFNb9KhMnzKJ2SsumjpUw71t5s6VpGkOveaH7zLy4osWWyU4XwHj55/hqqgPUzVvZzudMiX84gpK83+0vLBLleVbmWBZ3wVeoPg9uyG6fMkRsEhdBERykeXRfFVX9hUujB54dXNiX/6jlO3uUwPVYhWVVd4eLH7ut5MSa2E95yvYpMEzbJCXcg==|920
+}//frI2L6006Q0t3FtUKreIJlGI3EMxFTicM17Z+Opyq1rXJELAZ07R67LSE7BwRxKxt6TOk7bKlR7+/VYaSus4rttqUV872RC2z0dQjM1p+76rsRlBOR05v8cbCU5I37d2dUv9tIwLVsEdSQa/7htSMEITvDNEEAwA7/0hj3pm5IVsJ97GV2f0FHyQP3aC1C/Tz06I9KuYfrb6URLxNxbusPU4QP5YYL2lZ0MYc7SRuFsfDvhn0BTYzcjOj/aXWrqBdGiidtbu5p6dahIaiae/tZ73ylsGrgFxRJSYeX2Z/nd4FsBQCi70RbVBzZMM0PvGW+y12WyNKmVLhkbmSTQCK5geQKPcGIkqnxfPIj0+0A0A41r61sBJmGEn+8jA4LPAIxbC1JT8I3PBU/QyWu5ZKyN1TvQDIFsXMCkKvDU5EP4qDmh+mN3Cus9aDEiDGo6Ab1WiNATy4/SoAiI//DPjS22WaJ3qomQihLK/o+McvWPmNLYp10Es0mlOFmLicT+KnzNVKSquKCGvUVrnCwuRDz7k9lRquLR6daUpeX32M2hHbPaUTfx0S7Xcce+G8+OAefQAFgpLOeZgUI8nsxPjHYWfoiHxkYMpGRrDV/5dPRWSrfjv0T+ESQbOviypvz8G+gyNW3cyY1NGIeZ2igPIrbKkAomIa8jekYYAvL1fa0TG2Kh4mQSXaQppOkYkU4tcdWcRM6Dk1fE1ghtNjMYMt+dFrPNDYBZ0TRNWHBVvLmcPKyTeMAo5MCf8zXp+ik6brEZV5SxzqP0yKeg3KnP6UkHRi0pKjT/+heyeulbZEIw5PwoprcI/5WXcJDVkRGWvYNk8cz4dUJQ4t9RgHlaDvkv1IK6zcycwf969cj7O7z93svChucqNUpWiJIgFZ4/roSpkezetC5pPUdx5ZeER+g==|920
