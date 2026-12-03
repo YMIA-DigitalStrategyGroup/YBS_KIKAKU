@@ -19,8 +19,6 @@
     "4,19": "申請者",
     "4,39": "評価/再評価",
     "5,39": "評価",
-    "5,54": "褒賞評価",
-    "10,54": "提出",
     "14,54": "承認済み印刷",
     "15,54": "会社提出用",
     "16,1": "管理者（事務局）用",
@@ -32,7 +30,6 @@
     "19,15": "改正",
     "19,25": "文書区分",
     "19,36": "ID登録",
-    "19,54": "コピー",
     "20,36": "登録",
     "28,17": "WFのメール通知設定",
     "29,17": "権限設定：YBS委員会で周知後実施",
@@ -217,7 +214,7 @@
                     "MessageFormula": "申請済みのため、再評価できません。"
                   }
                 ],
-                "ID": "152b4448-8e66-4f97-ba7d-9e38919c1b7b"
+                "ID": "f1f41403-9fea-4089-9be8-1a0cc0ff7a75"
               },
               {
                 "CommandList": [
@@ -248,45 +245,12 @@
                     "LoadBindingDataOption": 1
                   }
                 ],
-                "ID": "41c009d3-57a6-42b1-8a40-cb96b16d11d1"
+                "ID": "7493f366-d222-475a-8ae9-31f0c2853f50"
               }
             ]
           }
         ],
         "Text": "評価",
-        "TemplateKey": "_RS_Normal_Style2"
-      }
-    },
-    "5,54": {
-      "CellType": {
-        "$type": "Forguncy.ButtonCellType, ServerDesignerCommon",
-        "CommandList": [
-          {
-            "$type": "Forguncy.Model.NavigateCommand, ServerDesignerCommon",
-            "NavigateType": "back",
-            "DeleteCachedQuery": true
-          }
-        ],
-        "Text": "褒賞評価",
-        "TemplateKey": "_RS_Normal_Style2"
-      }
-    },
-    "10,54": {
-      "CellType": {
-        "$type": "Forguncy.ButtonCellType, ServerDesignerCommon",
-        "CommandList": [
-          {
-            "$type": "WorkflowCommand.WorkflowCommand, WorkflowCommand",
-            "TableName": "YBS褒賞",
-            "NextState": "事務局確認待ち",
-            "ActionName": "提出"
-          },
-          {
-            "$type": "Forguncy.Model.ShowMessageCommand, ServerDesignerCommon",
-            "MessageFormula": "事務局に提出しましたよ。"
-          }
-        ],
-        "Text": "提出",
         "TemplateKey": "_RS_Normal_Style2"
       }
     },
@@ -350,7 +314,7 @@
                     "MessageFormula": "「承認済み」ではないので、印刷できません。"
                   }
                 ],
-                "ID": "51832175-db0c-4577-b3ff-17e1df39d002"
+                "ID": "dd05dae2-f5bb-450b-a72d-0a63f74d5953"
               },
               {
                 "CommandList": [
@@ -359,7 +323,7 @@
                     "PageName": "褒賞評価票"
                   }
                 ],
-                "ID": "ef8ba593-80ae-40e3-b7b6-b80156699f53"
+                "ID": "7a569c78-64fc-4e78-af45-4d797be5f5e3"
               }
             ]
           }
@@ -412,49 +376,6 @@
         "ShowEditStatusIcon": true,
         "UseSimpleBar": true,
         "ColumnOperation": 2
-      }
-    },
-    "19,54": {
-      "CellType": {
-        "$type": "Forguncy.ButtonCellType, ServerDesignerCommon",
-        "CommandList": [
-          {
-            "$type": "PassListviewDataCommand.PassListviewDataCommand, PassListviewDataCommand",
-            "PassRowMode": 2,
-            "PassValueItems": [
-              {
-                "SourceCell": {
-                  "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
-                  "SerializeProperty": "=YBS一覧_褒賞!L21"
-                },
-                "TargetCell": {
-                  "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
-                  "SerializeProperty": "=YBS一覧_褒賞!I6"
-                }
-              },
-              {
-                "SourceCell": {
-                  "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
-                  "SerializeProperty": "=YBS一覧_褒賞!P21"
-                },
-                "TargetCell": {
-                  "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
-                  "SerializeProperty": "=YBS一覧_褒賞!M6"
-                }
-              }
-            ],
-            "Source": {
-              "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
-              "SerializeProperty": "=YBS一覧_褒賞!B22"
-            },
-            "Target": {
-              "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
-              "SerializeProperty": "=YBS一覧_褒賞!B7"
-            }
-          }
-        ],
-        "Text": "コピー",
-        "TemplateKey": "_RS_Normal_Style2"
       }
     },
     "20,1": {
@@ -583,7 +504,7 @@
                     "MessageFormula": "すでに登録されています。"
                   }
                 ],
-                "ID": "6ee3a1f2-d75f-4df3-af9c-ea5f06b70526"
+                "ID": "e96c24f7-70a6-4525-9c53-841457acc236"
               },
               {
                 "CommandList": [
@@ -608,7 +529,7 @@
                     ]
                   }
                 ],
-                "ID": "c2417dd9-7850-4470-95e1-8a8af9759bac"
+                "ID": "2a4c079c-a30e-44ab-bd7a-ed32943dcf2e"
               }
             ]
           }
@@ -1348,7 +1269,6 @@
     "4,8,1,4",
     "5,12,1,2",
     "4,12,1,2",
-    "10,54,2,4",
     "4,14,1,5",
     "5,14,1,5",
     "4,19,1,4",
@@ -1367,8 +1287,6 @@
     "5,39,1,4",
     "5,43,1,2",
     "4,43,1,2",
-    "5,54,2,3",
-    "19,54,1,3",
     "2,54,2,4",
     "6,1,7,45",
     "21,1,6,44",
@@ -1435,4 +1353,4 @@
     "PaperSize": {},
     "Margin": {}
   }
-}//dmOvv1D2immTjv+6nm1ioSW3C3ReC4OwWtLogSJAQLFwZ2GFfri8PtD1OMVL5q/WUXpIhaQUKpo3AaDlWbO2vmGzo1WBSAj5dWKGPrXpib8SH1K7XIQYJRAJ+KfU1J+sjLDMumhMAjjnwY5+PiXlRbB9+/9+7WCvA6SOyZ5Qc/jAOQRC9bTiwsnRZd9LTkgCWZC3uP+VgUnoJKMknWejuK0+PL2D/cdadtuxe+dLXsyqyhWACA0ahT4bCQLRfcvSUFJBGDBM6qQZZa3RE3P3DVGnaMfSl2GBi5xL9w+KcJQJAESOQH329I0HA4WbmZyKpGXW5M+mCTS/sFNnvfmsDo5Le7OwtcbL7mi3JXNw9UlnHtLP+QwnbxFfgwBE4FGk5tk6LVN/WGnFZwghJG7vbGAYTx6YSJ3m1QlMB22Ik936/ZQkRFrGdqIWj07KycxLSyMelqr9y4gXiqaNL0J59YB2MsPLhIk9k62hDNkugOV7rsxji5VFqXozyYzo9SfbSeglOYbBkq9rlycPDMS2099FSkCX4ttQyMvb0LQdVCkRDrUNcPWKh3MCbXViVveXx3GwAlNo2nc575/ABMx15vMiazr4B2RNp6b5sOdgHZsNPWwKAknI/EY9vtwAFEXmPhq75+eQOO2ZVunIEclcepJ7PFvvx2JDNAlTVlXhhteU29Df2A5zR/p8/qNhHl4y/qbEWrSdVfs3fRmAvMPI0N0itWXMaCG333czEfh5lVR7ZLLYAuNlMWMfs2p/wngHBmdTTm4b9KeQbpEJJVypgOv6bylFgW98OjcDNLkzApomj33mC9Avz7DPcor1zyQGrrB5pa5IUnAkSCZGw9rcB6nC5qW8ufTRFvHdTpc5UAGZNQCpztCdd3jBl3h2IdHOLW2Q2MHdvxuTxFIMU7n9iQ==|920
+}//v3Jk/aeIXr7iHRB4j7UMN0HiIDriF3Khf6SKgkQg8g7EzwTGRpY4kOUonrprCxNr5UqTdH1jy2obYTMEJGxYpvFFodEfQyHjHmp3HML6+7HN5QMlaCxUmdbVNLBZgipUNV7Ms6xXqFoHSPtOeRYVa+u+0DiqZCUEMgukJbHXDhrlhTNlJ3kvN+zRKsE88azKEshpU5FG1lXWl9A29MtROeV4hkPJsnRs1feKMM2IihRD25VOCm14Vrarl6Tn0whQc+8dl3OnhIssXfpI+eywAyqU42Y5kzOaO92iof8XGTUGAO4jWZikVap/ggdvE/vQZdS5Je2Us1Jjjoo5wy2MEzee7pqnlJecS/e7gOqUGELB357pGCcDA62hxSbgGZqzptqfAjAVtCb3RKWYIzWD31q5MXncHEsgpSG7gEWhYm1AEhmalS6Mp0UEL16W++9mtB6BgdMUuF0kt2MkFt2AA/LiPjdRVOsQTTLxhSjfybE8/zFZ2UBgncFFJ+Jw8n/UePEvBw0H3VXTOHdCgb0P4NM2xbvA+Nt02Khp9oCZ2MbvKye9dCdW5jT0LNsqquCskgyt7K23qILSUt88JFLLvg2INT7hJvbKkg3p/E827+zUnKXsIQKomRMLXIwbmb7Zcte50xrvVydl/AwFnJYf2XVQ7xssbDY+fFqdOMrVll8V4IgD/cp1GgWAcHnTtP4hleWgSdrmOlp0KhqkUELo34XNdXbWZhRvXIQxC0za+xSzMqqfjPTZgvni8mzY40bWM3vs1kDgn1VN7yH8gpE+dVeC3/2V/5UASFGmOA6u0ObJah6P+KDAd+LAFPErw+fS05X3VpY/BWKgNDPv0Fn8wGYQjvLhMwcvJgd01C8kZS8omrNnrWzP9o7SdW7m1xYL4FhsIcZ8u74LUnhgUQDp3g==|920

@@ -91,7 +91,7 @@
     "39,19": "等級",
     "41,3": "提出",
     "41,23": "キャンセル",
-    "43,37": "事務局",
+    "43,37": "審議会",
     "44,2": "対象外\nについて",
     "44,6": "一時的、または限定的な技術、ノウハウで、伝承の必要性が低い規格は対象外。",
     "45,6": "例えば、その商品固有の規格であって、その商品が生産中止となった場合に",
@@ -318,7 +318,7 @@
                     ]
                   }
                 ],
-                "ID": "8d4141ad-085b-44e3-8cb7-2788c7a4a564"
+                "ID": "fae1026a-6bf0-4bea-9060-68117e266262"
               },
               {
                 "Condition": {
@@ -371,7 +371,7 @@
                     ]
                   }
                 ],
-                "ID": "0f803d99-668c-4084-a7d7-a1be74243c73"
+                "ID": "faeb12df-1b06-4676-8d6d-5b9dd1900270"
               },
               {
                 "Condition": {
@@ -412,7 +412,7 @@
                     ]
                   }
                 ],
-                "ID": "a22df7a7-3797-46c8-b132-b48769935608"
+                "ID": "d482a664-9ff4-4970-9855-24a77d94345e"
               },
               {
                 "CommandList": [
@@ -429,7 +429,7 @@
                     ]
                   }
                 ],
-                "ID": "fbf644b2-81f6-4d31-9eb0-be01560a75e0"
+                "ID": "084489be-8659-48ef-8d37-b53871f5313a"
               }
             ]
           }
@@ -723,7 +723,7 @@
                     "MessageFormula": "次のいずれかが未入力です。\r\n・評価者の選択\r\n・評価日の選択\r\n・褒賞分類及び評価\r\n　　褒賞分類を選択して、加算点を判定のうえ、「提出」をお願いします。"
                   }
                 ],
-                "ID": "22396730-f404-4a36-85cc-8fc9c85fb2ee"
+                "ID": "93a63348-3c07-4ee8-98e5-39da491cb06d"
               },
               {
                 "CommandList": [
@@ -751,7 +751,7 @@
                     "$type": "Forguncy.Model.ClosePopupCommand, ServerDesignerCommon"
                   }
                 ],
-                "ID": "a7bf840a-024e-4285-97e0-e16b63554299"
+                "ID": "d060cd0c-8db9-4d12-b1f6-9a8d18d9e5f8"
               }
             ]
           }
@@ -2711,4 +2711,4 @@
       "Size": "32.19999999999999,23"
     }
   ]
-}//H11LeoXQGdrfV/ZKu6JFBPhLO80B9VVp8Zj3l8txOtulwGEhGPtKOEtA3CEiORiOZyNg/gfN5H6KVMND9+FLd2Di3yWAgIqgkD40Qprq4k+IgbcZNGPXwidtQcBli/f7su9pXqfYjwYXiNQFnOqGpfj/dm+gtuHHwvimgxpSk5B6ixFGAb5efx2deq/KgTQAKKaoI78bPMuQQQKzeOTG4ZbS+OIkXiX6cuoNjN0yvKvQQU0ZfKMrBa7+BsI7TiucwWdtMKMTgA2LL1Cv9jnEIUYWxgOyIrFy+8GAOf7hVBNRCyFd4VCd2m1haLq+Fa3t87g67R7owazaWZjZR0y7m9QlSzcMTMq35B6POVIfKA9bIVwMOjq8riLVn1KdpaLIW23jHgFsuBV1Iz07iCS4+uuVMwMaiDTwCkoW9Xp8X1sr9wX9z6+mYI70h6UmUgXq8wM65aWbsSvc+xHkNEDm4c69a/SHBgdAwyVDTKoztCSnKUH/dMGGXqDULDhzl4j5RyDY6r/Nn3n+nojANuWkxHebr8lViH3BgTOzO4Y2sKSj6NMCrXWdqU2D6ehRpj4HCYtZhJSd9kqn8iA6a8gw6Zusy1jSjXBeXfg62UB5vF9BqJGDzOvaAc4nRdo/kaNF8hkpqDG9fHRobL7B+9oKKfg6pIGe+oyzgwbOa0AGvKxJ+RnzS85CAK7TH08A6kG0e+FoWdMr38nUINhYD51T9AUZJBxamtzCxnGf87v/WqRL179Tmth4scTnTQCuiGSpbHPJ2Ff05NMfvGT+aPRaOqz3uZ1qa/umwwOtOquQcFaa6lmrRupdq/BuwWAW4UQnAIAChAbujgNFMx4L9Ac/WMukH0eKCxHlWt/jj/IwuC4iXYeUQUZNDtnkZKNiXUlHBXE+lpgxcZoS8TkyzFfSaw==|920
+}//2NXsCZuvuupcGrW637E9KNK1heD7Z0ie/tFbB6dDS2WqpyldNzBNNDTnofqjkqXMiVe+0qfTm0rPty18lOKrzyvJmddPv2/O9ixzDw+BtTFVHJ/X2QNW+2btL+kzksQVmppm9aURHKeQJCjhXsiPlAtQg1qPkGF9o+tONNGuoUqcbEaog9lQyC2pjwB9YlMWEh/EAyk3Ps9tM2hQtC3O+60oGzrvJWYKnk3LiyOyKA6t3e0YmJGoJUkiKfuaFUTWwsXFK1ogSBxs1LEE87CjrB/bV0M/CLnTS9L0iQoESpUWdjSTaSXcdoQ5CwGgYIkDGxO6El2HYk6bdRCYNrDpqIgonm0JbHuxMyFBiTIRTjrMJ1Ce5qRCCLhqdOMEEdVQWjzPcAh04SoMqWZlX1q6M6BnR6ty5mDJVVu2eywmVTwTLdo6YMWKQn7N0EncoXP3AdOLRPeU+EnDCpT8z4RtPB0HrDV6jEnDpEYnn9pAuLtOVyhv4oaJG3w/AW9w4rfYJtr4lQ9lK+iHK9tSd1Vq3Ro7pK0y5tq2DX7csrtkxTLfsu04lYWwuAa+JKXIeGKQ6a9KZAOEkBgAmIQodOCW0z9L606BjJia0cphYNbFM13BXQhvuoU9jY2fcp6bJB5qc6nwYf7d+zsFvePbm7XEuPVIqV5F5LBLV02OXhvMuWk1mwxV1MO+WB6Z8f/IKuvmu95T4zZaNwu9FAECh5FQi6jg14DPuC9HBbwXVJGi5qFJaVY9TR0onJQe7ZmQdvBd9aQSRJC1e3Lm/j79ssxFlA2BuDUr9ElkBgSAUWlPI+BfndsvUfa6ecGzjvW+H1k6EpzuNS98fEpbkN8vbaO+hOajeutVypWe2jdxCy7VVdMtPRCl+6gONd4lRro3N5t9zKgsxO/8aku75nqxkpYSJg==|920
