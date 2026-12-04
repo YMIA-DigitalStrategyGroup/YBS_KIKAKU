@@ -11,7 +11,7 @@
     "2,1": "テーブル：YBS褒賞",
     "2,11": "*最終：「評価待ち」のみ表示",
     "2,54": "戻る",
-    "3,1": "＜評価待ち一覧＞YBS委員は、自部門の規格を評価し、申請願います。差し戻された規格も「新規」で表示されるので再評価願います。",
+    "3,1": "＜評価待ち一覧＞YBS委員は、自部門の規格を評価し、申請願います。差し戻された規格も「評価待ち」で表示されるので再評価願います。",
     "4,6": "規格ID",
     "4,8": "コード",
     "4,12": "改正",
@@ -27,10 +27,12 @@
     "18,1": "新規登録：事務局が登録処理します。",
     "18,14": "*最終：「承認済み」のみ表示",
     "18,35": "褒賞：開始・褒賞承認・完了",
+    "19,3": "申請者ID",
+    "19,5": "申請者氏名",
     "19,15": "改正",
-    "19,25": "文書区分",
-    "19,40": "ID登録",
-    "20,40": "登録",
+    "19,26": "文書区分",
+    "19,39": "ID登録",
+    "20,39": "登録",
     "28,17": "WFのメール通知設定",
     "29,17": "権限設定：YBS委員会で周知後実施",
     "30,17": "規格文書テーブルにフィールド追加し　承認待ち/評価待ち・・・を選択表示の形にする"
@@ -40,7 +42,8 @@
     "5,12": "ODATA(\"YBS規格文書?$select=改正コード&$filter=ID eq \"&IF(ISBLANK(G6),\"null\",G6))",
     "5,8": "ODATA(\"YBS規格文書?$select=YBSコード&$filter=ID eq \"&IF(ISBLANK(G6),\"null\",G6))",
     "5,14": "ODATA(\"YBS規格文書?$select=規格名称&$filter=ID eq \"&IF(ISBLANK(G6),\"null\",G6))",
-    "5,19": "ODATA(\"YBS規格文書?$select=申請者&$filter=ID eq \"&IF(ISBLANK(G6),\"null\",G6))"
+    "5,19": "ODATA(\"YBS規格文書?$select=申請者&$filter=ID eq \"&IF(ISBLANK(G6),\"null\",G6))",
+    "20,5": "ODATA(\"ユーザー情報ビュー?$select=氏名&$filter=ユーザー名 eq \"&IF(ISBLANK(D21),\"null\",\"'\"&D21&\"'\"))"
   },
   "AttachInfos": {
     "1,20": {
@@ -205,7 +208,7 @@
                     "MessageFormula": "申請済みのため、再評価できません。"
                   }
                 ],
-                "ID": "3f5ee4e6-d612-4cf7-ae44-dc008a99d55c"
+                "ID": "06093853-b2d6-4f9c-92c7-8921361a7916"
               },
               {
                 "CommandList": [
@@ -236,7 +239,7 @@
                     "LoadBindingDataOption": 1
                   }
                 ],
-                "ID": "4d119992-7372-43a2-8db0-1cda2ba58269"
+                "ID": "a61d76f6-1166-4813-ba00-72a040c1d2be"
               }
             ]
           }
@@ -313,7 +316,7 @@
                     "MessageFormula": "「承認済み」ではないので、印刷できません。"
                   }
                 ],
-                "ID": "ef4e1d26-b2c8-4a8a-9194-3338c54bf1db"
+                "ID": "b8e0e341-c6ae-4d54-8211-e1ebc3a1eeb1"
               },
               {
                 "CommandList": [
@@ -322,7 +325,7 @@
                     "PageName": "褒賞評価票"
                   }
                 ],
-                "ID": "5c733fe4-87f5-4614-a9ca-b680e8370bb0"
+                "ID": "1954f76c-63e8-41f7-bb66-d2951b869210"
               }
             ]
           }
@@ -400,14 +403,17 @@
       }
     },
     "20,3": {
-      "NameUsedInJavaScript": "申請者",
+      "NameUsedInJavaScript": "申請者ID",
       "BindingInfo": {
         "TableName": "YBS規格文書",
         "ColumnName": "申請者",
         "GUID": "fb194982-7426-4ea0-846c-c4ced13fa881"
       }
     },
-    "20,7": {
+    "20,5": {
+      "NameUsedInJavaScript": "申請者氏名"
+    },
+    "20,9": {
       "NameUsedInJavaScript": "申請日",
       "BindingInfo": {
         "TableName": "YBS規格文書",
@@ -415,7 +421,7 @@
         "GUID": "628ff26c-b8d9-4e51-8e16-8fdc932e8a46"
       }
     },
-    "20,11": {
+    "20,13": {
       "NameUsedInJavaScript": "YBSコード",
       "BindingInfo": {
         "TableName": "YBS規格文書",
@@ -439,7 +445,7 @@
         "GUID": "7e50e132-6eee-4343-bfa1-21a1bbb65d79"
       }
     },
-    "20,25": {
+    "20,26": {
       "NameUsedInJavaScript": "文書区分",
       "BindingInfo": {
         "TableName": "YBS規格文書",
@@ -447,7 +453,7 @@
         "GUID": "c63182b8-f01e-48c0-83a8-de798fd04cb0"
       }
     },
-    "20,28": {
+    "20,29": {
       "NameUsedInJavaScript": "主幹部門",
       "BindingInfo": {
         "TableName": "YBS規格文書",
@@ -460,7 +466,7 @@
         }
       }
     },
-    "20,32": {
+    "20,33": {
       "NameUsedInJavaScript": "状態",
       "BindingInfo": {
         "TableName": "YBS規格文書",
@@ -476,7 +482,7 @@
         "GUID": "682cdc3f-2887-4408-abf4-0eb0b299017e"
       }
     },
-    "20,40": {
+    "20,39": {
       "NameUsedInJavaScript": "ID登録",
       "CellType": {
         "$type": "Forguncy.ButtonCellType, ServerDesignerCommon",
@@ -525,7 +531,7 @@
                     "MessageFormula": "すでに登録されています。"
                   }
                 ],
-                "ID": "88a4788c-9bd3-4c54-a7c5-1c11acb60f82"
+                "ID": "66b4d9e1-b2fe-4a23-8779-cb4ec7300481"
               },
               {
                 "CommandList": [
@@ -550,7 +556,7 @@
                     ]
                   }
                 ],
-                "ID": "d71f144c-e032-4dd5-a29e-d9f8ab6c1d91"
+                "ID": "7d0323d0-e286-4dda-a876-8b79bcf497f0"
               }
             ]
           }
@@ -658,7 +664,8 @@
         "ShrinkToFit": true
       },
       {
-        "Background": 9
+        "Background": 9,
+        "FontFamily": 0
       },
       {
         "FontFamily": 0,
@@ -978,22 +985,25 @@
       "19,2": 4,
       "19,3": 6,
       "19,4": 4,
-      "19,5": 4,
-      "19,6": 4,
-      "19,7": 5,
-      "19,11": 5,
-      "19,15": 5,
-      "19,17": 5,
-      "19,25": 17,
-      "19,28": 5,
-      "19,32": 6,
-      "19,33": 4,
-      "19,34": 4,
-      "19,35": 4,
+      "19,5": 5,
+      "19,9": 5,
+      "19,13": 5,
+      "19,15": 6,
+      "19,16": 4,
+      "19,17": 6,
+      "19,18": 4,
+      "19,19": 4,
+      "19,20": 4,
+      "19,21": 4,
+      "19,22": 4,
+      "19,23": 4,
+      "19,24": 4,
+      "19,25": 4,
+      "19,26": 17,
+      "19,29": 5,
+      "19,33": 5,
       "19,36": 18,
-      "19,40": 0,
-      "19,41": 9,
-      "19,42": 9,
+      "19,39": 5,
       "19,43": 9,
       "19,44": 9,
       "19,54": 0,
@@ -1001,16 +1011,16 @@
       "19,56": 0,
       "20,1": 5,
       "20,3": 5,
-      "20,7": 5,
-      "20,11": 5,
+      "20,5": 5,
+      "20,9": 5,
+      "20,13": 5,
       "20,15": 5,
       "20,17": 5,
-      "20,25": 5,
-      "20,28": 5,
-      "20,32": 5,
-      "20,40": 0,
-      "20,41": 9,
-      "20,42": 9,
+      "20,26": 5,
+      "20,29": 5,
+      "20,33": 5,
+      "20,36": 5,
+      "20,39": 5,
       "20,43": 9,
       "20,44": 9,
       "21,1": 0,
@@ -1053,10 +1063,10 @@
       "21,38": 19,
       "21,39": 19,
       "21,40": 19,
-      "21,41": 0,
-      "21,42": 0,
-      "21,43": 0,
-      "21,44": 0,
+      "21,41": 19,
+      "21,42": 19,
+      "21,43": 19,
+      "21,44": 19,
       "22,1": 0,
       "22,2": 0,
       "22,3": 0,
@@ -1293,28 +1303,6 @@
     "6,1,7,45",
     "21,1,6,44",
     "14,54,1,6",
-    "20,1,1,2",
-    "19,1,1,2",
-    "20,3,1,4",
-    "19,3,1,4",
-    "20,7,1,4",
-    "19,7,1,4",
-    "20,11,1,4",
-    "19,11,1,4",
-    "20,15,1,2",
-    "19,15,1,2",
-    "20,17,1,8",
-    "19,17,1,8",
-    "20,25,1,3",
-    "19,25,1,3",
-    "20,28,1,4",
-    "19,28,1,4",
-    "20,32,1,4",
-    "19,32,1,4",
-    "20,40,1,4",
-    "19,40,1,4",
-    "20,36,1,4",
-    "19,36,1,4",
     "5,1,1,5",
     "4,1,1,5",
     "5,6,1,2",
@@ -1340,7 +1328,31 @@
     "5,39,1,4",
     "4,39,1,4",
     "5,43,1,2",
-    "4,43,1,2"
+    "4,43,1,2",
+    "20,1,1,2",
+    "19,1,1,2",
+    "20,3,1,2",
+    "19,3,1,2",
+    "20,5,1,4",
+    "19,5,1,4",
+    "20,9,1,4",
+    "19,9,1,4",
+    "20,13,1,2",
+    "19,13,1,2",
+    "19,15,1,2",
+    "20,15,1,2",
+    "19,17,1,9",
+    "20,17,1,9",
+    "19,26,1,3",
+    "20,26,1,3",
+    "19,29,1,4",
+    "20,29,1,4",
+    "19,33,1,3",
+    "20,33,1,3",
+    "19,36,1,3",
+    "20,36,1,3",
+    "19,39,1,3",
+    "20,39,1,3"
   ],
   "PageInfo": {
     "$type": "Forguncy.Model.Pages.NormalPage, ServerDesignerCommon",
@@ -1383,4 +1395,4 @@
     "PaperSize": {},
     "Margin": {}
   }
-}//WLhoAvjJQOhWy4iHb+fcwJysAb48xtp75JTi3ACFtfA8xb2E9kE1uFs+UJLPgOxVyHSKWD79XOTNvLCVDw7gcdszGgk6kBD6+kXrlrYQdVmEDCVcydQSmt3nJ8CqaJCQHzsb2H5un4p9GbatI8ArX2eItdw7ljwM7Xc7GfA3FypHhjm1swVL8qDsnlLJM9ODREv4z5elMqPDKQiVmb2Yd7xlSDnDjpVfFeKIeyZnn70q76Yw9mHE57HlxbE/xYAHbEwirdnppbDIWHPEERqjkZZ/nbfORRjaw7WFjcx4PCMcJ+YTpJJEA9AedSlvYVyCu33nqpK73d8GSJmUdfPhnMrp2sUALZ6oc+2sUxDH/Ho+yGaYqW37WIcuWcaS0DpICQ6bMCHNq0tPBhwJGXtNIjPAuh4OLHG9ePTYwQ9vfEz9ouTws5X/UutjJeFDWGAhZEnZUU4xMzmVlurzJmiczLiPbvH5+zFssJ6M/vOTln8DvqhtfUL8D9v7kfU1Wr2yXHQQLpnPRe/OViXMYkHJ9lpRWxbNu2xlXZRjr3J4tJ/SFYbcZTCwZQbgzmfmM0BrxyrAax73+e7xg8/adLsH0ATi4lLxxTyi1+DgHgrjT4Pjr0t2MCu7VdluWNkKZcL38aLX5QE1XZV1FAmgxCAI20RD8klGbVHfnTJ8qad1nGG8lDb3UsFlrS9sP/xdsMpPk+JvHDJ7bsS0mpNrQ9oEdGxfhhJxsazIxqQtq58HfGmgp70SwIL+OxW4ZUUWZqC3x2WPOuulk1IpX+oPUQFExjvRa/OyPu30ft9W/RK4ZueB2fqVUMTnBaMFpUvMDLjJ6XXp5FHH8ievuHrWeD8jbisG6ADi5oifs5eyCQ5bJZcSn/7wafILx9xgBSM8cHcbNe0DrcEi86pD6kKrGizaVA==|920
+}//xGF5g/GPydabi65ULl4tPyf9NkEp1uRpWEiM1KwBGl3qkWz97rqkHAIxxJl6VDRZQndxLgwY6vKA/1my+WGAwBQo3XaL2YtC8gNMUA/l/lm3Ae17oeaSkCpuMy8PH+4aMfvJ9nhAv5ebznnJYwWhvCOBwdhotTtmYJmJSbKiWK5GBRm2mlV6txz8ObCdyRsplSeOkoC6y+qr2DcGbOhAuYLf/rPhVVXqv3aT3lpACohpVUsiiqt5C5LhH9OeI70f+lSjdkChZ8V3pP+tC1SbzE3YtCCyyqWR7ABgzD2it2LT51YViE/qeKp/SEoePcoHoMdDAUntmFt8VlqUKqxkuinYrBYA9MNNRsuDm5+hxyh8+RaHjYyJejLrETN1PbhXJIsB5Twsrj5bzssOkjYQHhFHJzRdhvWxi1gxI9uvDbVd00AfG5Y3Mr5bkRo8C04LNnm0FCO1zcUoL1ar2zsyWDPddo2JkkgMSM/eNFQou+PoPyswjKAG/dJF0RUGyaAhEe1JllVaBqabf2f97+JDtNq10d/ggZ+Hlc6M2e7m9wbwoIzCfoSymfMqAC6feTqoSNtC8Vkwq1gPuy1SUenO3sBstmnVyiMg2hVYhSO1X1m0m28pAzE33bWBtKO7e66PgurbR81eSP1Zu9clQhpxrShRXhhteCEcDxMWmBoI8c5OtefjwLDRR30c1MoOU/wc42+Xf6UOwmZ/0qBZH5jAFTACr5VHeIguZX4aPZL5WdQXppzAM28CGjvuJxoT4i5IHtZaVKvswMTB+CsJomhSVLFEu7DtUaCtxTfneepez/qZK0HDcO8smwXPESlCOmzJUd1z4ocSKO6CsgtW9xty7UCWpa56DUIFYM7in278JcJCrd0EbjGXvj+IXBIpmetu6pujCKoLuvwNYjkxASeLQA==|920
