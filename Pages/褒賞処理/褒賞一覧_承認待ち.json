@@ -7,7 +7,7 @@
   },
   "Values": {
     "0,1": "%PageTitle%",
-    "2,3": "最終：「新規」以外を表示。",
+    "2,3": "最終：「評価待ち」以外を表示。",
     "2,49": "戻る",
     "3,8": "文書ID",
     "3,13": "評価者氏名",
@@ -237,7 +237,7 @@
                     "MessageFormula": "「評価待ち」または、「承認済み」のため、処理できません。"
                   }
                 ],
-                "ID": "8f0215aa-5607-4513-b73e-7de53556ec9b"
+                "ID": "992a5867-dcdc-4b50-a458-f3bbd102f30c"
               },
               {
                 "CommandList": [
@@ -246,7 +246,7 @@
                     "PageName": "褒賞フロー_承認処理"
                   }
                 ],
-                "ID": "2d8b81cb-0e56-4c88-858c-993848d9734a"
+                "ID": "5e836181-75e7-434f-aadd-959c8d939db7"
               }
             ]
           }
@@ -315,7 +315,7 @@
                     "MessageFormula": "「承認済み」ではないので、印刷できません。"
                   }
                 ],
-                "ID": "7f6d75c6-e548-45bc-9b82-caaa8e5d04a2"
+                "ID": "5a0576e9-d1f7-44da-a8ca-092443d93889"
               },
               {
                 "CommandList": [
@@ -324,7 +324,7 @@
                     "PageName": "褒賞評価票"
                   }
                 ],
-                "ID": "93c3fdfb-fbbe-4a5d-8f8b-ec07b63a9f5f"
+                "ID": "d7ea9705-52ae-48ea-ad1e-442d84e5c477"
               }
             ]
           }
@@ -1279,4 +1279,4 @@
     "PaperSize": {},
     "Margin": {}
   }
-}//eWx0HwqTwaCHVMQ8UcQOFRcxnoKLni2dyH3wmZ4JiY/+62cWGWNl90TaHH0R3GtHy2RQ0BalHJwhFEIuAaJwLiW2em/kxVVrKe80IYbo2nYuPGrzRste/IVtstIGYqwl4Z0WSX6MPWpsD6EaDCZ55zZUH+AJoOgDUt67BIBUbykjuIpDb6to7TuQGmmNlaay7Eo5TjFO43sm6kKfD7ECrx3A/tLaM9gNtPjxgC3AHZ3gCbe2Xhgly2aoPRth7RG8Rh6B4JKbbX3il96aaV/hWr2LcvFCMlLQrfX0OivuSfqCewtxcF4PYEcQBiOhd1MQERDXWu4SJqcFk3xWaqXJAGYvDRxah6KnFUl+p3s8Uj/MLnSfJ6w0JKw7TD9XRKYzZb9fKiTYD90uvXOiLU1Rqy+te7sbsTS00SNf9aab0+tDEZmgchkLAhCZHUBI+ObMFO5593Tt6YP2Bq09u293V/wnCQmhVTYIqMvMV5LF1W45RDYJekOrNcyCvlnD0uLRBbtbnotfpCZo4CKAj34STh9i0/uK8XzhmKR9D9ZNjEuuebj8lz3zfrd795OyU3iwgf1B7mZ3J7tJLl5hQWtUzxCsvcb7gfpAlG8D4IMLp1Gc8/krxmWVCfRSSKJk2y9mkzikPROGF5s53jIrAIGnpglcgwzweaA+3qysbERDgx3H0//juiz4vK8N6z8wEhe1HCkN4gznPMzS1tIe4EqXb8sczVHibWpYiiYs4IqbLaTSFev3+mZkUSjbgORC+CPrJs//Zfy/M6MIWjyv+hKQ24ml1azitwqADGlvjOY1kQ27CrKONTK+ij0TTqpPtnH4bTR1UWE7N+E6j/0J8F5dbQPa5ukTLIUDCK6nbGHPrrjBzdXPnpRZWdc9YuKcubpGiyqvZslOPM966Y5qIyAwDQ==|920
+}//yHBGBUHwdFH35qpmgkMV6aYmkP9I3xnBe3ybJfPF+ddUs5M5gP16Xl9RaPC4Wbwx3xtpIFJlaZuvkqCrGUlmReQHOyGM1T/xvf8OGS0zEkOA9H3VyNa5sXAU9AO1MERQ0OXCXlFOmrywQrd42FF2h9rqR5n7cD77+bk5BwRDIUzQCzKrCCm3+q44ma+2/SunAa2Rf82PB2VGqJ2Afoo7pzKIzINrnqh33fWTK/qhsCncH1uAd3cg3ed0jjQEM0jyMotFFeNmc8lnzjp3BNQqWidthKaq4QNrI+bLdEBVZH3ox9NkVW56DGblWmKY4+Dd6VxTdy8ZjApQ7MNkfkvoGkwmZjlllSEXzuNTzcJCGuNJx38iBw0NGt+8Sq3qX9X/yInoirbHEM5hpRA6RMCbUjmJGgGPCVVtPvM3hGJv6Sz3rrSfGGBoCYRnb6AyZHJksLnxfSpy32/W1zGksLDo22ByLHSJMuuh08zUYbojRy14C5NsONF6BVmfjPctGnPXZ6AsoY98wCrmobEuloqimQKRKoh81y1sv0Aie0My4UeXYLsQILV7+0AF00IVrf97kQGqzi86G51UR1xMV26/B6JJSWFuGMTBdxEyKxCXLd49xtnMlptbfubOAyM0+vd836vYJcze1Cp9BA9VIsNLcccaY3a2/IvwSnbASMfzeUgX5RoMdJ1AcXgOVIs2hvtRYZwwWURRKX2pcARxaPKAT4972bKOLwKJsHm8+8FPjM9LlbgqrmQN28GYNjWTeL1513XByCr7KAcJPa5tD0sRSVNzXMyAbrLs/98IPSm122ZctZbcYvAWAkU/j7g+5dX3dMPZVaTV/9YCRDdr2plSOCX2h2pSxODw5VTHyRXnTvbaxteOumDiOQk7sBQ9ITwp7EWAARYd5Fs8Y63CB/2saQ==|920
