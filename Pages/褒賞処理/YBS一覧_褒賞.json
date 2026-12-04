@@ -208,7 +208,7 @@
                     "MessageFormula": "申請済みのため、再評価できません。"
                   }
                 ],
-                "ID": "06093853-b2d6-4f9c-92c7-8921361a7916"
+                "ID": "17b3ab3c-523e-42db-a3cf-ad017a39309c"
               },
               {
                 "CommandList": [
@@ -239,21 +239,13 @@
                     "LoadBindingDataOption": 1
                   }
                 ],
-                "ID": "a61d76f6-1166-4813-ba00-72a040c1d2be"
+                "ID": "d5afaec9-863e-4f5a-84ae-de1384125597"
               }
             ]
           }
         ],
         "Text": "評価",
         "TemplateKey": "_RS_Normal_Style2"
-      }
-    },
-    "5,43": {
-      "NameUsedInJavaScript": "判定1_1",
-      "BindingInfo": {
-        "TableName": "YBS褒賞",
-        "ColumnName": "判定1_1",
-        "GUID": "1952bee5-1bd6-4b52-9747-7e175a147925"
       }
     },
     "14,54": {
@@ -316,7 +308,7 @@
                     "MessageFormula": "「承認済み」ではないので、印刷できません。"
                   }
                 ],
-                "ID": "b8e0e341-c6ae-4d54-8211-e1ebc3a1eeb1"
+                "ID": "9ef093b9-0a5d-4a5c-914b-ffbd85812a45"
               },
               {
                 "CommandList": [
@@ -325,7 +317,7 @@
                     "PageName": "褒賞評価票"
                   }
                 ],
-                "ID": "1954f76c-63e8-41f7-bb66-d2951b869210"
+                "ID": "6dc40a9a-c867-4def-8738-d12b862b61d3"
               }
             ]
           }
@@ -531,7 +523,7 @@
                     "MessageFormula": "すでに登録されています。"
                   }
                 ],
-                "ID": "66b4d9e1-b2fe-4a23-8779-cb4ec7300481"
+                "ID": "aa71dd2c-6f08-4361-bc55-7495a7cf20e3"
               },
               {
                 "CommandList": [
@@ -556,7 +548,7 @@
                     ]
                   }
                 ],
-                "ID": "7d0323d0-e286-4dda-a876-8b79bcf497f0"
+                "ID": "5b400280-9681-45ac-ae03-3f2ff56d2b6d"
               }
             ]
           }
@@ -734,6 +726,8 @@
       "4,33": 8,
       "4,36": 7,
       "4,39": 7,
+      "4,43": 9,
+      "4,44": 9,
       "4,45": 9,
       "5,1": 10,
       "5,6": 5,
@@ -747,6 +741,8 @@
       "5,33": 5,
       "5,36": 12,
       "5,39": 5,
+      "5,43": 9,
+      "5,44": 9,
       "5,45": 9,
       "5,48": 0,
       "5,54": 0,
@@ -1303,32 +1299,6 @@
     "6,1,7,45",
     "21,1,6,44",
     "14,54,1,6",
-    "5,1,1,5",
-    "4,1,1,5",
-    "5,6,1,2",
-    "4,6,1,2",
-    "5,8,1,4",
-    "4,8,1,4",
-    "5,12,1,2",
-    "4,12,1,2",
-    "5,14,1,5",
-    "4,14,1,5",
-    "5,19,1,4",
-    "4,19,1,4",
-    "5,23,1,4",
-    "4,23,1,4",
-    "5,27,1,3",
-    "4,27,1,3",
-    "5,30,1,3",
-    "4,30,1,3",
-    "5,33,1,3",
-    "4,33,1,3",
-    "5,36,1,3",
-    "4,36,1,3",
-    "5,39,1,4",
-    "4,39,1,4",
-    "5,43,1,2",
-    "4,43,1,2",
     "20,1,1,2",
     "19,1,1,2",
     "20,3,1,2",
@@ -1352,12 +1322,52 @@
     "19,36,1,3",
     "20,36,1,3",
     "19,39,1,3",
-    "20,39,1,3"
+    "20,39,1,3",
+    "5,1,1,5",
+    "4,1,1,5",
+    "5,6,1,2",
+    "4,6,1,2",
+    "5,8,1,4",
+    "4,8,1,4",
+    "5,12,1,2",
+    "4,12,1,2",
+    "5,14,1,5",
+    "4,14,1,5",
+    "5,19,1,4",
+    "4,19,1,4",
+    "5,23,1,4",
+    "4,23,1,4",
+    "5,27,1,3",
+    "4,27,1,3",
+    "5,30,1,3",
+    "4,30,1,3",
+    "5,33,1,3",
+    "4,33,1,3",
+    "5,36,1,3",
+    "4,36,1,3",
+    "5,39,1,4",
+    "4,39,1,4"
   ],
   "PageInfo": {
     "$type": "Forguncy.Model.Pages.NormalPage, ServerDesignerCommon",
     "MasterPageName": "YBSメニュー",
     "Title": "YBS褒賞処理",
+    "PageLoadedCommandList": [
+      {
+        "$type": "Forguncy.Model.UpdateListviewCommand, ServerDesignerCommon",
+        "ListviewName": "リストビュー1",
+        "UpdateType": 6,
+        "UpdateListviewCommandRunTimeMethodSetting": {
+          "MethodName": "HideColumn",
+          "ParameterValues": {
+            "indexOrName": {
+              "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+              "SerializeProperty": "=YBS一覧_褒賞!D20"
+            }
+          }
+        }
+      }
+    ],
     "PermissionData": {
       "$type": "Forguncy.RbacPermission.Core.Impl.Page.PagePermissionData, Forguncy.RbacPermission.Core",
       "permissionResource": {
@@ -1395,4 +1405,4 @@
     "PaperSize": {},
     "Margin": {}
   }
-}//xGF5g/GPydabi65ULl4tPyf9NkEp1uRpWEiM1KwBGl3qkWz97rqkHAIxxJl6VDRZQndxLgwY6vKA/1my+WGAwBQo3XaL2YtC8gNMUA/l/lm3Ae17oeaSkCpuMy8PH+4aMfvJ9nhAv5ebznnJYwWhvCOBwdhotTtmYJmJSbKiWK5GBRm2mlV6txz8ObCdyRsplSeOkoC6y+qr2DcGbOhAuYLf/rPhVVXqv3aT3lpACohpVUsiiqt5C5LhH9OeI70f+lSjdkChZ8V3pP+tC1SbzE3YtCCyyqWR7ABgzD2it2LT51YViE/qeKp/SEoePcoHoMdDAUntmFt8VlqUKqxkuinYrBYA9MNNRsuDm5+hxyh8+RaHjYyJejLrETN1PbhXJIsB5Twsrj5bzssOkjYQHhFHJzRdhvWxi1gxI9uvDbVd00AfG5Y3Mr5bkRo8C04LNnm0FCO1zcUoL1ar2zsyWDPddo2JkkgMSM/eNFQou+PoPyswjKAG/dJF0RUGyaAhEe1JllVaBqabf2f97+JDtNq10d/ggZ+Hlc6M2e7m9wbwoIzCfoSymfMqAC6feTqoSNtC8Vkwq1gPuy1SUenO3sBstmnVyiMg2hVYhSO1X1m0m28pAzE33bWBtKO7e66PgurbR81eSP1Zu9clQhpxrShRXhhteCEcDxMWmBoI8c5OtefjwLDRR30c1MoOU/wc42+Xf6UOwmZ/0qBZH5jAFTACr5VHeIguZX4aPZL5WdQXppzAM28CGjvuJxoT4i5IHtZaVKvswMTB+CsJomhSVLFEu7DtUaCtxTfneepez/qZK0HDcO8smwXPESlCOmzJUd1z4ocSKO6CsgtW9xty7UCWpa56DUIFYM7in278JcJCrd0EbjGXvj+IXBIpmetu6pujCKoLuvwNYjkxASeLQA==|920
+}//Qf5bTaHBbCURL25Thn9Mm/uE8sefp4kmhyKQRkx41zD0wFrFU2ElO97vamU2lov7Q5aUTJtorae8mtUc9g2qTcQ/mdUqKru8el3nh70G4WE5/b35riIAALwoAxt2i83jmuWvQFGT7GPEPmbSG0kciGhu8qEIlwm70jajpGh4wZDJWh35N21siBdyBkdEf5ZQE05vwxIspmHpJy9L6lxWNEIHAZ9PTAxOhVZz+egKNbuHfn3elol7t+tpaFVVPrpW7+gCssNhh+JjVoZBOSDphajbCLrp2ZOr8uT0ljYt3t8IyUV2qw9NH4L8Q5+aBkEtijg1TOGON0NyCFRHg1oeYnhBySZAOG/zegfCa2yU11Gegv+tzyPbB1HcRP46J3hXrWBvMbzDx0K+zQx53bcV3BT/wANIfDZ2kVak0JxAhOd3KDaSTJH+4X4eJwt+EuyynOiydXVhQPr7lDcukKJCnuMuGol3DuDoW0xDdRzMHCLkXjf2qsMtQ0Hb4+XsuApxhMBfO/s1FlW5xKwQpopsJhaSImSud0utXFlxQSet/upvRzBXxHWuGFuSO9L1NvYzNNIJ3GBme9HK3O+YO+UB8uQzbkiLRDTnzJHxn4LFiHJMk2Nq5JF+i3YK/l1g8KUooAZCgP546t/wuul6QxjlAxACZ3a1L9bAruI06P3OHz+VhGUffPyLjmlaPrnSaaxOHKsP8asPSC6V++TVEgbdjoN/z0CD5fcNQ7NdYxAvVgWtCB/X/L8g4CQiZ/hIsWfR6aaiHKelISvUote+lqRO+51SPEksLde7g9qfP25O7qe23zmNO8NJa6HfONae4LcdAZ07dr1CsjWNdHMRL07/QMN+6v0P+pLYlum4R2Xo14263tApaEik8cShD6i5J9uY4DsHeHrg7WGx3jWcqfzVUw==|920
