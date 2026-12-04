@@ -205,7 +205,7 @@
                     "MessageFormula": "申請済みのため、再評価できません。"
                   }
                 ],
-                "ID": "2418f8ab-3e32-4314-9ab2-4c7889541b40"
+                "ID": "3f5ee4e6-d612-4cf7-ae44-dc008a99d55c"
               },
               {
                 "CommandList": [
@@ -236,7 +236,7 @@
                     "LoadBindingDataOption": 1
                   }
                 ],
-                "ID": "d5bec624-b38d-47fd-b172-5b3432f3797d"
+                "ID": "4d119992-7372-43a2-8db0-1cda2ba58269"
               }
             ]
           }
@@ -313,7 +313,7 @@
                     "MessageFormula": "「承認済み」ではないので、印刷できません。"
                   }
                 ],
-                "ID": "7150c9ab-0436-43e2-a61e-725c496d4a8d"
+                "ID": "ef4e1d26-b2c8-4a8a-9194-3338c54bf1db"
               },
               {
                 "CommandList": [
@@ -322,7 +322,7 @@
                     "PageName": "褒賞評価票"
                   }
                 ],
-                "ID": "4c7a4491-ab47-4fc6-8cdc-efdb0ab0c744"
+                "ID": "5c733fe4-87f5-4614-a9ca-b680e8370bb0"
               }
             ]
           }
@@ -340,14 +340,28 @@
         "RowCount": 8,
         "ColumnCount": 44,
         "SqlCondition": {
-          "$type": "ForguncyDataAccess.GeneralCESqlCondition, ForguncyDataAccess",
-          "CompareType": 1,
-          "ColumnBindingInfo": {
-            "TableName": "YBS規格文書",
-            "ColumnName": "現行_旧版",
-            "GUID": "805d21b9-ee92-4307-be02-63dd9373cf39"
-          },
-          "Value": "旧版"
+          "$type": "ForguncyDataAccess.RelationSqlCondition, ForguncyDataAccess",
+          "SubConditions": [
+            {
+              "$type": "ForguncyDataAccess.GeneralCESqlCondition, ForguncyDataAccess",
+              "ColumnBindingInfo": {
+                "TableName": "YBS規格文書",
+                "ColumnName": "現行_旧版",
+                "GUID": "805d21b9-ee92-4307-be02-63dd9373cf39"
+              },
+              "Value": "現行"
+            },
+            {
+              "$type": "ForguncyDataAccess.GeneralCESqlCondition, ForguncyDataAccess",
+              "ColumnBindingInfo": {
+                "TableName": "YBS規格文書",
+                "ColumnName": "現行_旧版",
+                "GUID": "902b2e4e-2fac-4475-ae36-48621a4dda60"
+              },
+              "Value": "廃止"
+            }
+          ],
+          "RelationType": 1
         },
         "OrderByCondition": {
           "OrderByColumns": [
@@ -511,7 +525,7 @@
                     "MessageFormula": "すでに登録されています。"
                   }
                 ],
-                "ID": "80c605a6-cc09-4c0e-a314-d5c7855b90df"
+                "ID": "88a4788c-9bd3-4c54-a7c5-1c11acb60f82"
               },
               {
                 "CommandList": [
@@ -536,7 +550,7 @@
                     ]
                   }
                 ],
-                "ID": "b5607756-ba08-4ecb-aeac-36107d2c76b1"
+                "ID": "d71f144c-e032-4dd5-a29e-d9f8ab6c1d91"
               }
             ]
           }
@@ -1369,4 +1383,4 @@
     "PaperSize": {},
     "Margin": {}
   }
-}//OaHBQr82eNHAxbc2oEN5Pr+HrSTxDE9okiN/YcHezec7KfCAWUIV4ORU7iztCJbCLcT7uDz3D2718w6dY1tEl164s4W3VY/dbhS8L0e0DoHStmqkKIPyWdY4CablyGaKxAymEGJRWmB8fK4DxftLboz4DpyfDHb4cb47hP0FQqdanNndw/tYm62A13J5+q/0uEEAOVaUUtD8r/mdX4dNCqpzAWVhE2c+ZZeIOy/K4G029LUqBg4i4B4SE00hFF1B+fo0Ve5A9n47wnv1ULqWNTn5QuR+szn4fT3pzHFFW4DLcC0FWtGNjb/xBooN9ZjNoRT/glhMqkxGSa+iNEGLDAuDE8ZnyekzBoupyGvmQ5xKRsmb3dVjGYdVZ4UBtUwalkt2agAqPdUGezw1P4Dm7iYvfuNuVmsgg267OFy8ovmzMvwUFrkgh7cgPxzdxuDFDR8drcg6Uo3VCXrAUxFe5R/Ps2mp1FKkmIHZoKUxfW8b8R5PPJBCZYnENzjdSKHgDY5QnHTBOpc2R2+HiFNT2dFUZThN1BpJgfOSxFaBEnqnQkLNrNf7K+KjDc2QP0Ywvf2Cf8wjgD78qgJ9ysgyia5cgyGXo/8DyNRdVuSooEtrGTN9WAQX0naw8nIXtinGrUSs1HmyMgUYm35PgvAvYKPPhyJweSkbBXZn8CPquNdUleg00PxDDQ0737URkfn/AAISwOXdZb79MfNO7r3B9+E9Fw+GcEkSfX7XqcRcBCxCkwsSF7YspJgjk4qHBr+GX3Qi//EIqs32fDF731o0j8HU85QSMAivYXvBWfkE43jxOhJ3NqBOm8Rdof6dp+yxv0DFdVKFu4fEFlbC1uZxCJEmhNe8tS4MN3m6V9x0BHylYrPHpngHs6awVVvCrtHMars1hubYIYVftxXI4cUuDA==|920
+}//WLhoAvjJQOhWy4iHb+fcwJysAb48xtp75JTi3ACFtfA8xb2E9kE1uFs+UJLPgOxVyHSKWD79XOTNvLCVDw7gcdszGgk6kBD6+kXrlrYQdVmEDCVcydQSmt3nJ8CqaJCQHzsb2H5un4p9GbatI8ArX2eItdw7ljwM7Xc7GfA3FypHhjm1swVL8qDsnlLJM9ODREv4z5elMqPDKQiVmb2Yd7xlSDnDjpVfFeKIeyZnn70q76Yw9mHE57HlxbE/xYAHbEwirdnppbDIWHPEERqjkZZ/nbfORRjaw7WFjcx4PCMcJ+YTpJJEA9AedSlvYVyCu33nqpK73d8GSJmUdfPhnMrp2sUALZ6oc+2sUxDH/Ho+yGaYqW37WIcuWcaS0DpICQ6bMCHNq0tPBhwJGXtNIjPAuh4OLHG9ePTYwQ9vfEz9ouTws5X/UutjJeFDWGAhZEnZUU4xMzmVlurzJmiczLiPbvH5+zFssJ6M/vOTln8DvqhtfUL8D9v7kfU1Wr2yXHQQLpnPRe/OViXMYkHJ9lpRWxbNu2xlXZRjr3J4tJ/SFYbcZTCwZQbgzmfmM0BrxyrAax73+e7xg8/adLsH0ATi4lLxxTyi1+DgHgrjT4Pjr0t2MCu7VdluWNkKZcL38aLX5QE1XZV1FAmgxCAI20RD8klGbVHfnTJ8qad1nGG8lDb3UsFlrS9sP/xdsMpPk+JvHDJ7bsS0mpNrQ9oEdGxfhhJxsazIxqQtq58HfGmgp70SwIL+OxW4ZUUWZqC3x2WPOuulk1IpX+oPUQFExjvRa/OyPu30ft9W/RK4ZueB2fqVUMTnBaMFpUvMDLjJ6XXp5FHH8ievuHrWeD8jbisG6ADi5oifs5eyCQ5bJZcSn/7wafILx9xgBSM8cHcbNe0DrcEi86pD6kKrGizaVA==|920
