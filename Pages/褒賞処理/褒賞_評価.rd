@@ -1,18 +1,18 @@
 {
   "PageType": 0,
   "ColumnCount": 60,
-  "RowCount": 64,
+  "RowCount": 63,
   "Formulas": {
-    "2,6": "ODATA(\"YBS分類コード?$select=分類名称&$filter=分類コード eq \"&IF(ISBLANK(AK17),\"null\",\"'\"&AK17&\"'\"))",
+    "2,6": "ODATA(\"YBS分類コード?$select=分類名称&$filter=分類コード eq \"&IF(ISBLANK(AK4),\"null\",\"'\"&AK4&\"'\"))",
     "2,24": "ODATA(\"YBS規格文書?$select=現行_旧版&$filter=YBSコード eq \"&IF(ISBLANK(F5),\"null\",\"'\"&F5&\"'\")&\" and 改正コード eq \"&IF(ISBLANK(J5),\"null\",\"'\"&J5&\"'\"))",
     "3,6": "ODATA(\"YBS規格文書?$select=規格名称&$filter=YBSコード eq \"&IF(ISBLANK(F5),\"null\",\"'\"&F5&\"'\")&\" and 改正コード eq \"&IF(ISBLANK(J5),\"null\",\"'\"&J5&\"'\"))",
     "4,5": "ODATA(\"YBS規格文書?$select=YBSコード&$filter=ID eq \"&IF(ISBLANK(Y2),\"null\",Y2))",
     "4,9": "ODATA(\"YBS規格文書?$select=改正コード&$filter=ID eq \"&IF(ISBLANK(Y2),\"null\",Y2))",
-    "6,10": "ODATA(\"ユーザー情報ビュー?$select=氏名&$filter=ユーザー名 eq \"&IF(ISBLANK(AK8),\"null\",\"'\"&AK8&\"'\"))",
-    "16,36": "ODATA(\"YBS規格文書?$select=分類コード&$filter=ID eq \"&IF(ISBLANK(Y2),\"null\",Y2))",
+    "6,10": "ODATA(\"ユーザー情報ビュー?$select=氏名&$filter=ユーザー名 eq \"&IF(ISBLANK(AK7),\"null\",\"'\"&AK7&\"'\"))",
+    "3,36": "ODATA(\"YBS規格文書?$select=分類コード&$filter=ID eq \"&IF(ISBLANK(Y2),\"null\",Y2))",
     "7,10": "ODATA(\"v_YBS規格文書_ワークフロー?$select=When&$filter=WorkflowState eq '承認済み' and BaseRecordID eq \"&IF(ISBLANK(Y2),\"null\",Y2))",
-    "43,41": "ODATA(\"YBS権限マスタ?$select=ユーザーID&$filter=権限 eq '審議会'\")",
-    "7,36": "ODATA(\"YBS規格文書?$select=申請者&$filter=ID eq \"&IF(ISBLANK(Y2),\"null\",Y2))",
+    "50,7": "ODATA(\"ユーザー情報ビュー?$select=氏名&$filter=ユーザー名 eq \"&IF(ISBLANK(E51),\"null\",\"'\"&E51&\"'\"))",
+    "10,38": "ODATA(\"YBS権限マスタ?$select=権限&$filter=ユーザーID eq \"&IF(ISBLANK(AK10),\"null\",\"'\"&AK10&\"'\"))",
     "17,24": "IF(V18=1,5,0)",
     "18,24": "IF(V19=1,5,0)",
     "19,24": "IF(V20=1,5,0)",
@@ -26,7 +26,7 @@
     "36,24": "IFS(G13=\"\",\"未評価\",G13=\"制定\",Y22,G13=\"改正\",Y31,G13=\"対象外\",\"対象外\",TRUE,Y34)",
     "38,22": "IFS(Y37=\"対象外\",0,Y37>40,6,Y37>30,7,Y37>24,8,Y37>19,9,Y37>15,10,TRUE,11)",
     "13,36": "NOW()",
-    "51,7": "ODATA(\"ユーザー情報ビュー?$select=氏名&$filter=ユーザー名 eq \"&IF(ISBLANK(E52),\"null\",\"'\"&E52&\"'\"))",
-    "11,36": "ODATA(\"YBS権限マスタ?$select=名前&$filter=ユーザーID eq \"&IF(ISBLANK(AK11),\"null\",\"'\"&AK11&\"'\"))"
+    "44,41": "ODATA(\"YBS権限マスタ?$select=ユーザーID&$filter=権限 eq '審議会'\")",
+    "6,36": "ODATA(\"YBS規格文書?$select=申請者&$filter=ID eq \"&IF(ISBLANK(Y2),\"null\",Y2))"
   }
 }
