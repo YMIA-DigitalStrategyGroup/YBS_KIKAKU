@@ -311,7 +311,7 @@
                     ]
                   }
                 ],
-                "ID": "6d6a4af7-a737-4d1a-896d-fc7112a93a7b"
+                "ID": "0419801a-5a6b-4a27-aa74-e3eeda5cb242"
               },
               {
                 "Condition": {
@@ -364,7 +364,7 @@
                     ]
                   }
                 ],
-                "ID": "f206a39d-74d7-4f97-b4f1-3f90884c0b36"
+                "ID": "223ca181-571a-4c84-aae2-e2207aec1b20"
               },
               {
                 "Condition": {
@@ -405,7 +405,7 @@
                     ]
                   }
                 ],
-                "ID": "005413fa-ddf5-41b0-8e59-be50ecab073d"
+                "ID": "ef33caba-4472-49be-82f7-6213edefb893"
               },
               {
                 "CommandList": [
@@ -422,7 +422,7 @@
                     ]
                   }
                 ],
-                "ID": "8d3b0059-5a95-48be-b168-7ef255919010"
+                "ID": "acb5f321-f7b6-4e3c-918c-1298df3af5cf"
               }
             ]
           }
@@ -716,7 +716,7 @@
                     "MessageFormula": "次のいずれかが未入力です。\r\n・評価者の選択\r\n・評価日の選択\r\n・褒賞分類及び評価\r\n　　褒賞分類を選択して、加算点を判定のうえ、「提出」をお願いします。"
                   }
                 ],
-                "ID": "28cc9bd1-8ec4-42e8-b331-7ec2f08a9b6b"
+                "ID": "c3e91e04-ed63-4b27-a5ea-43c72a339dff"
               },
               {
                 "CommandList": [
@@ -751,13 +751,14 @@
                         "PropertyType": 5,
                         "Value": true
                       }
-                    ]
+                    ],
+                    "Disabled": true
                   },
                   {
                     "$type": "Forguncy.Model.ClosePopupCommand, ServerDesignerCommon"
                   }
                 ],
-                "ID": "a02ae77b-ea0e-45fb-80fa-dc1e581ed40d"
+                "ID": "be8e0dde-6396-4d5c-83fc-a49115247ccd"
               }
             ]
           }
@@ -3283,4 +3284,4 @@
       "Size": "32.19999999999999,23"
     }
   ]
-}//JKC8dzyBdY+pisMroTIjds4IP0tmwC6cJgwzGLWKIhPak4N8NBCFqBJ1C9ZapxlLdLTPuKDnicN+VhJ/6gw6loaSCrpTziiLsmtZ5rRCHzLc+nIveIrdyrr0hXNhgvgdQwB+90ovWQnT3cUkoyKYphd/9jWgHhHK2Txzs0kr8nXIIDFgu0TaChL6LYysxX0iDItDQSR9zfn9GM//YVizF9JgSjyW3qnOXdpul61BLe++kwsEmDoPoGFN3LVZH5t4GHEHxzN0wbHjBv2ktCndhRJs367Qr9n7M8b2wIJ6FwsTo2TjR86+epx+/kFdnF7Y4w4CY8qIMkyZzU51PCTC4bHO/yMHE9tYOcgAFXKisOk0AwMCNf+hN+eAzf9S6cHOa0HuDr4YikjtzKOHq54DQQPIxKa+EZkiM2ZmEJBEHv1BPsnIXF3TtMMbcLzMaGV1JGyIvnV13dgfDpTcECGfGkPLXUMAI9BDCnART3ZEWK7mK+pBXXArSW7/S31qi+WI25yr3AmfGAN0rHLh88yFkAfk16tDzcdiZSTOzjQ0MlEdiD5aB3eynuF/Nq3yVWhGA3kijPptSSEpUP4G+ecNSQnocoGfnfVkY1pkNlxXSuXczJP5Gru6SKCclZgxuM8eAzOFccLzWyo8j7nSbj1MR5v3sEe+BZQm8EUOqF/aSidPqQe2EM9aT/43mCXRJ2Erl/mTpAvQyu706OMbkTnoeuEwxoLr4EKUTnDKew4b6PCACQSzwTO1vi8PxYDf+ODkzwiev+Mm5PYlg9k9z8ycjVrL8c2/R1JCalou/mKoJyHLfKpjm56uS2I4TgEWPqMlD2l7hkttHyAT6KkgQGgqBu8WycacefAl8NwZuNJjlFIWfPKRsPM0aagQg/YAXNP1uYVLEkPHD9xH3fOYQFwRVQ==|920
+}//NpjTG9xxhOD0Sd+ieC6JU3t3NyM0NZVBrkq3Pe2GzIo8HK+eYvP1Jc2eaKUz1vRkarpLWBysWrpjsD4QXI0YEGcthw4lUph3hLo+eEszLH4gSDScXEe1Hm7pJHDBHukjquY5flhs1PyxxtXxETIonwH2WpReDRMAgDdDi/WWoyQ1daW6sC6big16kwK4OAoe0WhgLOHzUfqJ9l4kXLJsprRKOGhrfPqDft5ljPS1Mt29o/Lu4MjQovRCZWRasZeODdMjiVLGVcBUsjVWx9Iu3hWq2KYq6eSaxeXX84DE6R/nWwqZB12yzLfO9GDf6AOYwAOJnOF4lD5gekOZIzlGOH3YEocFy1R3f3RVel79LmLb0rt9rpvcjTUEMlhGnXx2amgfLnVIsU6fgfsWyReLMf57EgEIZO1e1F8/vng9LWmbNT9Hx3iMV+xyEo1XYyDewlzZKjXQgLp/lCMhXiFFA96PveLpimO2hANApfOU3S6XorouYf+2H+nRpvwWRLmOvPDDeC8BFq/8vneNREUvLJUYOgQ8aPI/7wO3+YvKyC8AeI72wSMhm2+Q9TURtwrwHYmCSGJrf2V/IzReqbW4qUEhoGc9eWxKRJtxkrFTAk1VEdlDJnre/pZ+PuRsLI+WOgH4kMMo4GdFY1hcWIygJNMCk2yq2xt0M8ZK0W40IHK8Uh4ryiOrjL6SObW8fE6GYcukJoXOd27RRUBZuorON7YwkcK0hZjP4FUidSXXQ+YRlooWuPveLFzbHnCKh9Z35KflRGNoWDhpvxrd/iifkR4UzmdJTk0268cKCyLIRlgSbTWN6X8RpiaxWWVLeZa55VSKKKhgp31cvZCCo3lZ8nLE+S+dJv4DotR7+aP3iH1Y/dSWgE1fwc+9o3MW9vSl1IX7N7ldzhfyFIrbpl4EZw==|920
