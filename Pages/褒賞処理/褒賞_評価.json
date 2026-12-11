@@ -211,8 +211,7 @@
           "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
           "SerializeProperty": "=褒賞_評価!AK10"
         },
-        "WaterMark": "必須選択",
-        "ReadOnly": true
+        "WaterMark": "必須選択"
       }
     },
     "10,19": {
@@ -312,7 +311,7 @@
                     ]
                   }
                 ],
-                "ID": "1e90666f-e239-4cd2-99fa-cb4842c7c141"
+                "ID": "6d6a4af7-a737-4d1a-896d-fc7112a93a7b"
               },
               {
                 "Condition": {
@@ -365,7 +364,7 @@
                     ]
                   }
                 ],
-                "ID": "620253ab-80f2-478d-b04a-ce1f2864ce63"
+                "ID": "f206a39d-74d7-4f97-b4f1-3f90884c0b36"
               },
               {
                 "Condition": {
@@ -406,7 +405,7 @@
                     ]
                   }
                 ],
-                "ID": "05bc4257-eece-43be-9f7f-b60456e324c4"
+                "ID": "005413fa-ddf5-41b0-8e59-be50ecab073d"
               },
               {
                 "CommandList": [
@@ -423,7 +422,7 @@
                     ]
                   }
                 ],
-                "ID": "e559dc83-88df-402e-bd84-820332f762d5"
+                "ID": "8d3b0059-5a95-48be-b168-7ef255919010"
               }
             ]
           }
@@ -717,7 +716,7 @@
                     "MessageFormula": "次のいずれかが未入力です。\r\n・評価者の選択\r\n・評価日の選択\r\n・褒賞分類及び評価\r\n　　褒賞分類を選択して、加算点を判定のうえ、「提出」をお願いします。"
                   }
                 ],
-                "ID": "8cdfe4fc-ca3c-4ec1-9080-5af78c15b2c0"
+                "ID": "28cc9bd1-8ec4-42e8-b331-7ec2f08a9b6b"
               },
               {
                 "CommandList": [
@@ -742,10 +741,23 @@
                     "MessageFormula": "ワークフロー遷移「提出」しました。"
                   },
                   {
+                    "$type": "Forguncy.Model.SetCellPropertyCommand, ServerDesignerCommon",
+                    "PropertyItemsList": [
+                      {
+                        "TargetCells": {
+                          "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                          "SerializeProperty": "=褒賞_評価!G11"
+                        },
+                        "PropertyType": 5,
+                        "Value": true
+                      }
+                    ]
+                  },
+                  {
                     "$type": "Forguncy.Model.ClosePopupCommand, ServerDesignerCommon"
                   }
                 ],
-                "ID": "e5d9da42-374d-4afc-8d80-ccfe80a93f27"
+                "ID": "a02ae77b-ea0e-45fb-80fa-dc1e581ed40d"
               }
             ]
           }
@@ -3271,4 +3283,4 @@
       "Size": "32.19999999999999,23"
     }
   ]
-}//HIGD8WL+XQNKyNFA1UUHOJq3eFO5ZudjQMD66fH4il13Id1xjAzcfLC1m02MLxMP9J2V1i5EErmL4DRnjBb+i0KWR5CKkzjyThf3Vs6F2juGWz2fH1WiylnF7nd6V9NhiaWI0nyL9gm1hpCC+16J2O+7hsbYumvO/nvtdoAaXdcJ29EAObWJFhyBWyEoJTluSzaFe94SD4JKD3wxKe04TMcP0cO9Epds6KDP0BhjWB/OPmgnTDldfoG6rZS0u6tk1C4Ha6V6svJ1H20P23d7/Mu5SO8W3dSj1OZrcC9kHfdonyC4Tlans/QP0Z0rAukb1gDL+5PecS4WoZYSF6ipR+YGZSP/VJ21uRLVYBfcA27DQFKNQwiigyTBZ4jtTSpbAJhv7F56Eww9JM0uFrtgwyl8sqHW3yWubwlLxTdghtEeLSs0qVPGZy2Ij3/9AzRVpUtWO7ccxTFefG7Zqnh2mbqLh8o0rxkfvdsQ9POIwHXUZyHNrW3QC3rxFfoKxJu6qS33xHjDpy67bQAaZfY8MV1YaBB6KZeI+h3e9wGk2P9QJPLr0ae17K0CgUMK963RfsBBIDMHFX4NCJNOedFz6MgKfG/iTbwtGisLSnqwSqAZ4h6m1TFgo7vOL/hmgeWT0Ll2d600emhG2mwviARlShFTXC50mqIdihC2oLNLURtqBiOn8UZiGlO5Gv/yPg2A1Hy4U3wpj/SNYZT+MsKnpehGHp5dY6cEMryE4wwfoDU96tuUfhCkcTBRy3uQjHGICIRoXxM6qDG4eDrzRuLGerWawV2xUB34BG84Tq1yPx9+t2JRmR4DWUW6LJJlHOMJBQjZo15NTyrMwQ40CLaZEiEaYZ0hpLCaJQRvD9f/17Tm5u+6NrBpmGubL1dVaV2g1G0/qIlV4KDFZiRT/NW40g==|920
+}//JKC8dzyBdY+pisMroTIjds4IP0tmwC6cJgwzGLWKIhPak4N8NBCFqBJ1C9ZapxlLdLTPuKDnicN+VhJ/6gw6loaSCrpTziiLsmtZ5rRCHzLc+nIveIrdyrr0hXNhgvgdQwB+90ovWQnT3cUkoyKYphd/9jWgHhHK2Txzs0kr8nXIIDFgu0TaChL6LYysxX0iDItDQSR9zfn9GM//YVizF9JgSjyW3qnOXdpul61BLe++kwsEmDoPoGFN3LVZH5t4GHEHxzN0wbHjBv2ktCndhRJs367Qr9n7M8b2wIJ6FwsTo2TjR86+epx+/kFdnF7Y4w4CY8qIMkyZzU51PCTC4bHO/yMHE9tYOcgAFXKisOk0AwMCNf+hN+eAzf9S6cHOa0HuDr4YikjtzKOHq54DQQPIxKa+EZkiM2ZmEJBEHv1BPsnIXF3TtMMbcLzMaGV1JGyIvnV13dgfDpTcECGfGkPLXUMAI9BDCnART3ZEWK7mK+pBXXArSW7/S31qi+WI25yr3AmfGAN0rHLh88yFkAfk16tDzcdiZSTOzjQ0MlEdiD5aB3eynuF/Nq3yVWhGA3kijPptSSEpUP4G+ecNSQnocoGfnfVkY1pkNlxXSuXczJP5Gru6SKCclZgxuM8eAzOFccLzWyo8j7nSbj1MR5v3sEe+BZQm8EUOqF/aSidPqQe2EM9aT/43mCXRJ2Erl/mTpAvQyu706OMbkTnoeuEwxoLr4EKUTnDKew4b6PCACQSzwTO1vi8PxYDf+ODkzwiev+Mm5PYlg9k9z8ycjVrL8c2/R1JCalou/mKoJyHLfKpjm56uS2I4TgEWPqMlD2l7hkttHyAT6KkgQGgqBu8WycacefAl8NwZuNJjlFIWfPKRsPM0aagQg/YAXNP1uYVLEkPHD9xH3fOYQFwRVQ==|920

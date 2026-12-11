@@ -205,16 +205,7 @@
   },
   {
     "ModuleName": "PublishConfiguration",
-    "State": 1,
-    "LockedBy": {
-      "UserName": "UNITY\\ME041351",
-      "Email": "example@example.com"
-    },
-    "LockDateTime": "2026-12-11T13:16:18.2684477+09:00",
-    "ModuleType": 39,
-    "ToRemoveFiles": [
-      "PublishSettingsConfig.json"
-    ]
+    "ModuleType": 39
   },
   {
     "ModuleName": "Plugin",
@@ -491,17 +482,7 @@
   },
   {
     "ModuleName": "PCPage/褒賞_評価",
-    "State": 1,
-    "LockedBy": {
-      "UserName": "UNITY\\ME041351",
-      "Email": "example@example.com"
-    },
-    "LockDateTime": "2026-12-11T13:27:18.5230803+09:00",
-    "ModuleType": 1,
-    "ToRemoveFiles": [
-      "Pages\\褒賞処理\\褒賞_評価.json",
-      "Pages\\褒賞処理\\褒賞_評価.rd"
-    ]
+    "ModuleType": 1
   },
   {
     "ModuleName": "PCPage/褒賞一覧_承認待ち",
