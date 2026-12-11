@@ -8,10 +8,9 @@
   "Values": {
     "0,1": "%PageTitle%",
     "1,11": "*評価権限：YBS委員",
-    "2,1": "テーブル：YBS褒賞",
     "2,11": "*最終：「評価待ち」のみ表示",
     "2,54": "戻る",
-    "3,1": "＜評価待ち一覧＞YBS委員は、自部門の規格を評価し、申請願います。差し戻された規格も「評価待ち」で表示されるので再評価願います。",
+    "3,1": "＜評価待ち一覧＞YBS委員は、自部門の規格を評価し、提出願います。　差し戻された規格も「評価待ち」で表示されるので再評価願います。",
     "4,6": "規格ID",
     "4,8": "コード",
     "4,12": "改正",
@@ -50,7 +49,9 @@
       "CellType": {
         "$type": "Forguncy.CurrentUserCellType, ServerDesignerCommon",
         "CellCustomValue": "%CurrentUser%",
+        "ShowUserPicture": false,
         "ShowCircleUserPicture": true,
+        "ShowDropDown": false,
         "NavigateSettingWhenLogout": {
           "NavigateWhenLogoutMode": 1
         }
@@ -211,7 +212,7 @@
                     "MessageFormula": "申請済みのため、再評価できません。"
                   }
                 ],
-                "ID": "b5a84259-9906-45cb-a28c-cef07f2dde08"
+                "ID": "555703cb-4b64-44f8-8dbd-cb3c756c942a"
               },
               {
                 "CommandList": [
@@ -242,7 +243,7 @@
                     "LoadBindingDataOption": 1
                   }
                 ],
-                "ID": "3698dcb0-f873-4767-b0d8-2aa617c730e1"
+                "ID": "3ea38122-956d-4e68-9e1a-ac55dd3ad510"
               }
             ]
           }
@@ -448,7 +449,7 @@
                     "MessageFormula": "すでに登録されています。"
                   }
                 ],
-                "ID": "692a4b15-680d-4b18-b6d8-18f80709d9b4"
+                "ID": "4a46b3c6-2d33-4b1c-8ceb-1e41aa7fa0df"
               },
               {
                 "CommandList": [
@@ -473,7 +474,7 @@
                     ]
                   }
                 ],
-                "ID": "d8d1f336-67a2-4988-9d5c-9cec0ac728d5"
+                "ID": "73ff6b77-03c7-48ef-9c47-eee5094af29a"
               }
             ]
           }
@@ -1274,7 +1275,7 @@
   "PageInfo": {
     "$type": "Forguncy.Model.Pages.NormalPage, ServerDesignerCommon",
     "MasterPageName": "YBSメニュー",
-    "Title": "YBS褒賞処理",
+    "Title": "YBS褒賞評価待ち一覧",
     "PageLoadedCommandList": [
       {
         "$type": "Forguncy.Model.UpdateListviewCommand, ServerDesignerCommon",
@@ -1328,4 +1329,4 @@
     "PaperSize": {},
     "Margin": {}
   }
-}//OIekz+kIr9M2gTzh3j3yZzlNJhrvcOCgo9tc4kffw6SfZ/q3Bn12ymF8iw5x/yoB0hAZ0MdyLBj3WgojXUG84MlmJnt8GyBJh0c9DJZdfOoYr0ypoVW/zwCuVEEqRaiPc/P9LobjmEhpP7QvqtiVsQRWTVdDQI4VF1t5ChdNSzh1NxBbrJ5VhckTlt9VnZ7LJvlL20jJ8tcmKYy8dIRRHYoSsJFKP/FjQQ2oPwOQ4Bbc7aK15qtTpoUIV1HYatuSDMP+j3eS+SxcRWhW1EIFmRB0HAhix64N7fpC6GLMngExj1Xu5enowiEfXZOJBX57uOBXrEZ/UI4EMNtdk8nJ9AGUj4WQlQd/pJF/xJkoM5l4f1t29NoSnc/Hebovq42r4rtpW7Q2lg7B0dzgLiDvxPxzoGhBpKUluhTIPyyWFyRc2bVOzdXoG/inxTVbmjEmTSkhHOV4wByDQMXmgl9KnWlmKzbB3aSW0jjmF9VpY8gtgHSusK7O2GrCjlXuOsHrftAcP1zt9xT7eQ+DtvW0Wh+CD0qZNTvk1yCEkxv2jsEUDH0K/kKuT6ERZsIixj+vjzzEe+FUMCvzx0zrzNzwB/fvt8DKOn2Igqofa7olX2chSqECC2sMCn7Q0FNGhZy3PjO+mRlQIRhH8Xb2+R+7vPiepX+27eXK5Eo5iVdJpPNdbsCNN482Fhm3uvg/nK5tzNLqWT9agxZVc8XtceZYOvdAtpZGjkD9KJ+J/gW71lNp4bRR6xvg+2f1obkrZ80DRU0KU4zXZ2OUC2ONdMA52HAUYf8tIk+/lj/Jvp+YR4BTaGXepUy8aP540Fv2AKt8ka29nqhzOr0Tktg1C74FUKWDCs3DOA3nHQ4LlmJkt+ODjWHrdCXahM5MFA7wgnZpBPy2yf4A5Hc6x7Kad14O5A==|920
+}//s5k/cK9NUbGFAxKY/mQfB8j3hhgXPQ/jczwvqGXgeOhpofZb9UoIG+39HbUEsjMQkVSASlGQCujN+rRg9f0gjC9hdwkpwM4H7ml3yRU5jsjh80LY7Z/g5f1EFziMox9W73TKLK/lbIUgDOe+FpXxLo2ksGik+QlZZiBY+797WoH/BpPWfdGRy6IlKx9AAccYk2wKKBUscVhPghAw8nA/A528+1QtKdx4TN4CcaRjeIN3Q8O66yUMhwwQCM1P5OgPqqdnpWj1hdd3byuMobq5AF+FXbMAF/S5ytKyNnFDrUkZg3Y6AZGJnHE1CIkQqIjMxfLPIUgTyGGMmF25p/KIj3+lcsz8bh41eZPF2mG0L1ncVIc6zHajQOI7KEeol6rNAi/GkK+a/9UEafYZ3BxiPnuHkDpPo2Gkq4gO+7pjfrwtpd5cN1NY3pI2RKE2ElYAhTVrTZkZAe0UWpy1YUK1SQVBVl/2LC7WMhZoTwgYu3xaKGwAf7683NOSkapYTRc8I2C+yreMPMuO6gWnjD+BVQ92ChDj66YVYHb5gLrvDga1VmYnyd6ajxG46RlgT0Fh0IGKdmDpAYK5z6PPEJLRvfh8ntbjwY5VGlH+ot+upLZ6ixl4bSnGLTsbZ0ZHn2NmeeFNWrNEryg+79CF8HPI0nUBK7pD5dSyfGyHBOxNbBRx6C7STnvc6n1lhJ3luLKsK5ETiDp0QioLk748Jc4V5Qhvw1mNSw9gZFvA76+2BqnvphGFk9Gmomqu4Xi/BwaYYvcenlZtonG3toY1zALhSblfpBvZAic8H9CxKESecsptGIXBfLqc7KKMfxk/UCIqo6uB7HKyxqivei26ONN1s8JWkNWZazM1sTYGpJM1AxDL+duAk5oHu/QZB7YjswxNstlkQ9UuvqUvFQeFIPB1QA==|920
