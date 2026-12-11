@@ -16,11 +16,10 @@
     "4,8": "コード",
     "4,12": "改正",
     "4,14": "規格名称",
-    "4,19": "申請者",
-    "4,39": "評価/再評価",
-    "5,39": "評価",
-    "14,54": "承認済み印刷",
-    "15,54": "会社提出用",
+    "4,19": "申請者ID",
+    "4,21": "申請者",
+    "4,41": "評価/再評価",
+    "5,41": "評価",
     "16,1": "管理者（事務局）用",
     "17,14": "*登録権限：審議会、委員長",
     "17,35": "規格文書テーブルにフィールド追加して管理",
@@ -38,12 +37,13 @@
     "30,17": "規格文書テーブルにフィールド追加し　承認待ち/評価待ち・・・を選択表示の形にする"
   },
   "Formulas": {
-    "5,23": "ODATA(\"YBS規格文書?$select=分類コード&$filter=ID eq \"&IF(ISBLANK(G6),\"null\",G6))",
+    "5,25": "ODATA(\"YBS規格文書?$select=分類コード&$filter=ID eq \"&IF(ISBLANK(G6),\"null\",G6))",
     "5,12": "ODATA(\"YBS規格文書?$select=改正コード&$filter=ID eq \"&IF(ISBLANK(G6),\"null\",G6))",
     "5,8": "ODATA(\"YBS規格文書?$select=YBSコード&$filter=ID eq \"&IF(ISBLANK(G6),\"null\",G6))",
     "5,14": "ODATA(\"YBS規格文書?$select=規格名称&$filter=ID eq \"&IF(ISBLANK(G6),\"null\",G6))",
     "5,19": "ODATA(\"YBS規格文書?$select=申請者&$filter=ID eq \"&IF(ISBLANK(G6),\"null\",G6))",
-    "20,5": "ODATA(\"ユーザー情報ビュー?$select=氏名&$filter=ユーザー名 eq \"&IF(ISBLANK(D21),\"null\",\"'\"&D21&\"'\"))"
+    "20,5": "ODATA(\"ユーザー情報ビュー?$select=氏名&$filter=ユーザー名 eq \"&IF(ISBLANK(D21),\"null\",\"'\"&D21&\"'\"))",
+    "5,21": "ODATA(\"ユーザー情報ビュー?$select=氏名&$filter=ユーザー名 eq \"&IF(ISBLANK(T6),\"null\",\"'\"&T6&\"'\"))"
   },
   "AttachInfos": {
     "1,20": {
@@ -129,9 +129,12 @@
       "NameUsedInJavaScript": "規格名称"
     },
     "5,19": {
+      "NameUsedInJavaScript": "申請者ID"
+    },
+    "5,21": {
       "NameUsedInJavaScript": "申請者"
     },
-    "5,23": {
+    "5,25": {
       "BindingInfo": {
         "TableName": "YBS褒賞",
         "ColumnName": "規格文書ID",
@@ -148,7 +151,7 @@
         }
       }
     },
-    "5,27": {
+    "5,28": {
       "NameUsedInJavaScript": "評価者",
       "BindingInfo": {
         "TableName": "YBS褒賞",
@@ -156,7 +159,7 @@
         "GUID": "f66e52ba-22bc-4dc8-8b91-1436dcc8b9e7"
       }
     },
-    "5,30": {
+    "5,31": {
       "NameUsedInJavaScript": "評価日",
       "BindingInfo": {
         "TableName": "YBS褒賞",
@@ -164,7 +167,7 @@
         "GUID": "7deec7b4-d05e-451c-8f35-dbf30fe8358d"
       }
     },
-    "5,33": {
+    "5,34": {
       "NameUsedInJavaScript": "分類",
       "BindingInfo": {
         "TableName": "YBS褒賞",
@@ -172,7 +175,7 @@
         "GUID": "c6f1d529-e520-4afa-80db-23f98b4ac2c8"
       }
     },
-    "5,36": {
+    "5,37": {
       "NameUsedInJavaScript": "等級",
       "BindingInfo": {
         "TableName": "YBS褒賞",
@@ -180,7 +183,7 @@
         "GUID": "80f275a8-cb24-4847-a134-29ac86e2db6d"
       }
     },
-    "5,39": {
+    "5,41": {
       "NameUsedInJavaScript": "評価_再評価",
       "CellType": {
         "$type": "Forguncy.ButtonCellType, ServerDesignerCommon",
@@ -208,7 +211,7 @@
                     "MessageFormula": "申請済みのため、再評価できません。"
                   }
                 ],
-                "ID": "17b3ab3c-523e-42db-a3cf-ad017a39309c"
+                "ID": "c596b03f-3c87-4bb2-8aa3-dc5c28973fa3"
               },
               {
                 "CommandList": [
@@ -239,90 +242,12 @@
                     "LoadBindingDataOption": 1
                   }
                 ],
-                "ID": "d5afaec9-863e-4f5a-84ae-de1384125597"
+                "ID": "d219aa1f-6417-43c0-9bc2-05185355017f"
               }
             ]
           }
         ],
         "Text": "評価",
-        "TemplateKey": "_RS_Normal_Style2"
-      }
-    },
-    "14,54": {
-      "CellType": {
-        "$type": "Forguncy.ButtonCellType, ServerDesignerCommon",
-        "CommandList": [
-          {
-            "$type": "Forguncy.Model.Commands.SetParameterCommand, ServerDesignerCommon",
-            "ParameterName": "フロー状態",
-            "TableValue": {
-              "TableName": "YBS褒賞",
-              "OnlyGetValue": true,
-              "TableValueType": 0,
-              "BindingInfos": [
-                {
-                  "GUID": "bc603656-71ef-4e39-9915-9365f7b992ab",
-                  "BindingInfo": {
-                    "TableName": "YBS褒賞",
-                    "ColumnName": "FGC_State",
-                    "GUID": "61a0dbc1-fbe9-4a28-95f8-418b7ba6a255"
-                  },
-                  "ColumnName": "FGC_State"
-                }
-              ],
-              "SqlCondition": {
-                "$type": "ForguncyDataAccess.GeneralCESqlCondition, ForguncyDataAccess",
-                "ColumnBindingInfo": {
-                  "TableName": "YBS褒賞",
-                  "ColumnName": "規格文書ID",
-                  "GUID": "da5f000b-127b-4e79-bb61-a6180d75adce"
-                },
-                "Value": {
-                  "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
-                  "SerializeProperty": "=YBS一覧_褒賞!G6"
-                }
-              }
-            },
-            "ID": "894b64ee6d27495aadbe4e0811104b31"
-          },
-          {
-            "$type": "Forguncy.Model.ConditionCommand, ServerDesignerCommon",
-            "ConditionAndCommandPairList": [
-              {
-                "Condition": {
-                  "$type": "Forguncy.Model.IfCondition, ServerDesignerCommon",
-                  "param": {
-                    "$type": "Forguncy.Model.IfConditionPageElementParam, ServerDesignerCommon",
-                    "cellLocations": [
-                      {
-                        "SerializeProperty": "=フロー状態"
-                      }
-                    ]
-                  },
-                  "value": "承認済み",
-                  "compareType": 1
-                },
-                "CommandList": [
-                  {
-                    "$type": "Forguncy.Model.ShowMessageCommand, ServerDesignerCommon",
-                    "MessageFormula": "「承認済み」ではないので、印刷できません。"
-                  }
-                ],
-                "ID": "9ef093b9-0a5d-4a5c-914b-ffbd85812a45"
-              },
-              {
-                "CommandList": [
-                  {
-                    "$type": "Forguncy.Model.ShowPopupCommand, ServerDesignerCommon",
-                    "PageName": "褒賞評価票"
-                  }
-                ],
-                "ID": "6dc40a9a-c867-4def-8738-d12b862b61d3"
-              }
-            ]
-          }
-        ],
-        "Text": "承認済み印刷",
         "TemplateKey": "_RS_Normal_Style2"
       }
     },
@@ -523,7 +448,7 @@
                     "MessageFormula": "すでに登録されています。"
                   }
                 ],
-                "ID": "aa71dd2c-6f08-4361-bc55-7495a7cf20e3"
+                "ID": "3b96b460-e277-4724-a0ed-2c004f7bf297"
               },
               {
                 "CommandList": [
@@ -548,7 +473,7 @@
                     ]
                   }
                 ],
-                "ID": "5b400280-9681-45ac-ae03-3f2ff56d2b6d"
+                "ID": "c73dc962-987e-43e0-ab2b-e37418a367c3"
               }
             ]
           }
@@ -609,12 +534,6 @@
         "ShrinkToFit": true
       },
       {
-        "BorderBottom": null,
-        "BorderTop": null,
-        "BorderLeft": null,
-        "BorderRight": null
-      },
-      {
         "Background": 2,
         "FontFamily": 0
       },
@@ -658,6 +577,12 @@
       {
         "Background": 9,
         "FontFamily": 0
+      },
+      {
+        "BorderBottom": null,
+        "BorderTop": null,
+        "BorderLeft": null,
+        "BorderRight": null
       },
       {
         "FontFamily": 0,
@@ -719,31 +644,28 @@
       "4,16": 4,
       "4,17": 4,
       "4,18": 4,
-      "4,19": 5,
-      "4,23": 5,
-      "4,27": 7,
-      "4,30": 7,
-      "4,33": 8,
-      "4,36": 7,
-      "4,39": 7,
-      "4,43": 9,
-      "4,44": 9,
-      "4,45": 9,
-      "5,1": 10,
+      "4,19": 6,
+      "4,20": 4,
+      "4,21": 5,
+      "4,25": 5,
+      "4,28": 7,
+      "4,31": 7,
+      "4,34": 8,
+      "4,37": 7,
+      "4,41": 7,
+      "5,1": 9,
       "5,6": 5,
       "5,8": 5,
       "5,12": 5,
       "5,14": 5,
       "5,19": 5,
-      "5,23": 5,
-      "5,27": 5,
-      "5,30": 11,
-      "5,33": 5,
-      "5,36": 12,
-      "5,39": 5,
-      "5,43": 9,
-      "5,44": 9,
-      "5,45": 9,
+      "5,21": 5,
+      "5,25": 5,
+      "5,28": 5,
+      "5,31": 10,
+      "5,34": 5,
+      "5,37": 11,
+      "5,41": 5,
       "5,48": 0,
       "5,54": 0,
       "5,55": 0,
@@ -885,54 +807,54 @@
       "15,3": 5,
       "15,4": 5,
       "15,5": 5,
-      "15,54": 13,
-      "16,1": 14,
-      "16,2": 15,
-      "16,3": 15,
-      "16,4": 15,
-      "16,5": 15,
-      "16,6": 14,
-      "16,7": 14,
-      "16,8": 14,
-      "16,9": 14,
-      "16,10": 14,
-      "16,11": 14,
-      "16,12": 14,
-      "16,13": 14,
-      "16,14": 14,
-      "16,15": 14,
-      "16,16": 14,
-      "16,17": 14,
-      "16,18": 14,
-      "16,19": 14,
-      "16,20": 14,
-      "16,21": 14,
-      "16,22": 14,
-      "16,23": 14,
-      "16,24": 14,
-      "16,25": 14,
-      "16,26": 14,
-      "16,27": 14,
-      "16,28": 14,
-      "16,29": 14,
-      "16,30": 14,
-      "16,31": 14,
-      "16,32": 14,
-      "16,33": 14,
-      "16,34": 14,
-      "16,35": 14,
-      "16,36": 14,
-      "16,37": 14,
-      "16,38": 14,
-      "16,39": 14,
-      "16,40": 14,
-      "16,41": 14,
-      "16,42": 14,
-      "16,43": 14,
-      "16,44": 14,
-      "16,45": 14,
+      "15,54": 12,
+      "16,1": 13,
+      "16,2": 14,
+      "16,3": 14,
+      "16,4": 14,
+      "16,5": 14,
+      "16,6": 13,
+      "16,7": 13,
+      "16,8": 13,
+      "16,9": 13,
+      "16,10": 13,
+      "16,11": 13,
+      "16,12": 13,
+      "16,13": 13,
+      "16,14": 13,
+      "16,15": 13,
+      "16,16": 13,
+      "16,17": 13,
+      "16,18": 13,
+      "16,19": 13,
+      "16,20": 13,
+      "16,21": 13,
+      "16,22": 13,
+      "16,23": 13,
+      "16,24": 13,
+      "16,25": 13,
+      "16,26": 13,
+      "16,27": 13,
+      "16,28": 13,
+      "16,29": 13,
+      "16,30": 13,
+      "16,31": 13,
+      "16,32": 13,
+      "16,33": 13,
+      "16,34": 13,
+      "16,35": 13,
+      "16,36": 13,
+      "16,37": 13,
+      "16,38": 13,
+      "16,39": 13,
+      "16,40": 13,
+      "16,41": 13,
+      "16,42": 13,
+      "16,43": 13,
+      "16,44": 13,
+      "16,45": 13,
       "17,14": 2,
-      "17,35": 16,
+      "17,35": 15,
       "18,1": 0,
       "18,2": 0,
       "18,3": 0,
@@ -943,10 +865,10 @@
       "18,8": 0,
       "18,9": 0,
       "18,10": 0,
-      "18,11": 16,
+      "18,11": 15,
       "18,12": 0,
       "18,13": 0,
-      "18,14": 16,
+      "18,14": 15,
       "18,15": 0,
       "18,16": 0,
       "18,17": 0,
@@ -995,13 +917,13 @@
       "19,23": 4,
       "19,24": 4,
       "19,25": 4,
-      "19,26": 17,
+      "19,26": 16,
       "19,29": 5,
       "19,33": 5,
-      "19,36": 18,
+      "19,36": 17,
       "19,39": 5,
-      "19,43": 9,
-      "19,44": 9,
+      "19,43": 18,
+      "19,44": 18,
       "19,54": 0,
       "19,55": 0,
       "19,56": 0,
@@ -1017,8 +939,8 @@
       "20,33": 5,
       "20,36": 5,
       "20,39": 5,
-      "20,43": 9,
-      "20,44": 9,
+      "20,43": 18,
+      "20,44": 18,
       "21,1": 0,
       "21,2": 0,
       "21,3": 0,
@@ -1298,7 +1220,6 @@
     "2,54,2,4",
     "6,1,7,45",
     "21,1,6,44",
-    "14,54,1,6",
     "20,1,1,2",
     "19,1,1,2",
     "20,3,1,2",
@@ -1333,20 +1254,22 @@
     "4,12,1,2",
     "5,14,1,5",
     "4,14,1,5",
-    "5,19,1,4",
-    "4,19,1,4",
-    "5,23,1,4",
-    "4,23,1,4",
-    "5,27,1,3",
-    "4,27,1,3",
-    "5,30,1,3",
-    "4,30,1,3",
-    "5,33,1,3",
-    "4,33,1,3",
-    "5,36,1,3",
-    "4,36,1,3",
-    "5,39,1,4",
-    "4,39,1,4"
+    "4,19,1,2",
+    "5,19,1,2",
+    "4,21,1,4",
+    "5,21,1,4",
+    "4,25,1,3",
+    "5,25,1,3",
+    "4,28,1,3",
+    "5,28,1,3",
+    "4,31,1,3",
+    "5,31,1,3",
+    "4,34,1,3",
+    "5,34,1,3",
+    "4,37,1,4",
+    "5,37,1,4",
+    "4,41,1,3",
+    "5,41,1,3"
   ],
   "PageInfo": {
     "$type": "Forguncy.Model.Pages.NormalPage, ServerDesignerCommon",
@@ -1405,4 +1328,4 @@
     "PaperSize": {},
     "Margin": {}
   }
-}//Qf5bTaHBbCURL25Thn9Mm/uE8sefp4kmhyKQRkx41zD0wFrFU2ElO97vamU2lov7Q5aUTJtorae8mtUc9g2qTcQ/mdUqKru8el3nh70G4WE5/b35riIAALwoAxt2i83jmuWvQFGT7GPEPmbSG0kciGhu8qEIlwm70jajpGh4wZDJWh35N21siBdyBkdEf5ZQE05vwxIspmHpJy9L6lxWNEIHAZ9PTAxOhVZz+egKNbuHfn3elol7t+tpaFVVPrpW7+gCssNhh+JjVoZBOSDphajbCLrp2ZOr8uT0ljYt3t8IyUV2qw9NH4L8Q5+aBkEtijg1TOGON0NyCFRHg1oeYnhBySZAOG/zegfCa2yU11Gegv+tzyPbB1HcRP46J3hXrWBvMbzDx0K+zQx53bcV3BT/wANIfDZ2kVak0JxAhOd3KDaSTJH+4X4eJwt+EuyynOiydXVhQPr7lDcukKJCnuMuGol3DuDoW0xDdRzMHCLkXjf2qsMtQ0Hb4+XsuApxhMBfO/s1FlW5xKwQpopsJhaSImSud0utXFlxQSet/upvRzBXxHWuGFuSO9L1NvYzNNIJ3GBme9HK3O+YO+UB8uQzbkiLRDTnzJHxn4LFiHJMk2Nq5JF+i3YK/l1g8KUooAZCgP546t/wuul6QxjlAxACZ3a1L9bAruI06P3OHz+VhGUffPyLjmlaPrnSaaxOHKsP8asPSC6V++TVEgbdjoN/z0CD5fcNQ7NdYxAvVgWtCB/X/L8g4CQiZ/hIsWfR6aaiHKelISvUote+lqRO+51SPEksLde7g9qfP25O7qe23zmNO8NJa6HfONae4LcdAZ07dr1CsjWNdHMRL07/QMN+6v0P+pLYlum4R2Xo14263tApaEik8cShD6i5J9uY4DsHeHrg7WGx3jWcqfzVUw==|920
+}//OBcR1TP7St5sBkBjQlHw/WIT3axKm0d/eiqQZcyMX0//lq2XPP3mk+rpeN+ND2SacDbc3O6kOG23IBxo2SuZpaZIZ8+XQyXcJYWXhteT1Ht53L7wdmJ8Fn4SEjyIA0sanJSr95499aboP7PPyIVuxgx8EA+aquWWPbU1m/kK4H3FOHsSjPVHGVaoaXZduoLH1IFVfNsx8jKjMYJVguQEDxJFFeoXyVPqiko95OWqozgGpCbPiiH+9GSzvVF3diNbdDJgHv0E8L/qZbhoZ5QWKobq5QYaWZDC73lzyAig9Dkz5fHz/whLAqQVOk/Ha1iqTtmm9hesC74kb7EXyoL8/c5PRGS13JnRE/yphpXf7hhNJn1uG0Gg/yp+hhnQg5ifYvK+CgKEda7YdUBQQzcwDfQDWBfPB3vv9F+RYgrObBTzC6ylnnrFaT1hbLoXHQ/26gN1EV7yYxv771U62RNpZ1cN0oX1CxWXD7MOhChl/7wum2sWSIFTrSVRO8kpAJlyG1GKZgRf+h3q4KBafRxLAdd3vaSx6GNlPQZYzPxIC0NTTJv1PbwNZJtSP+USLbr+hrOWY5b+zo2SusP5rGSRSVY+HOuceWj2Bol8ePD0esJy12InAcTiSmpIZmtW/FLOURFaoYMXtXwNyw45FApiHhv8Ne9Nkm87INpjr5F01dLQ3Vj7PznWlA2Kn/fcbCzY3F7Iknfh11/9w2yXJ5+h9K9MAlzMCBm0ClLAmgx7Vfp0wlCfQ4lgPIqj4Km3eES6zEa8bsOElUStdO2cU9SZV3Pa7KYq8CdcyYizbmz1deVFpoylEQOwAYhzenxViVVqoeepdcI+kTodBCDyAN0/cxM0lnQ2Lk14ayQiR2Om+M1nw6W/7OWwMp74y+/5jC9ntTd7L/unl0BUeEqX5pzZ2Q==|920
