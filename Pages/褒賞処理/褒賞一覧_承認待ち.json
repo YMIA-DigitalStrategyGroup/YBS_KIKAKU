@@ -104,7 +104,7 @@
         "CommandList": [
           {
             "$type": "Forguncy.Model.NavigateCommand, ServerDesignerCommon",
-            "PageName": "YBS一覧_褒賞"
+            "PageName": "褒賞一覧_評価待ち"
           }
         ],
         "Text": "戻る",
@@ -322,7 +322,7 @@
                     "MessageFormula": "「評価待ち」または、「承認済み」のため、処理できません。"
                   }
                 ],
-                "ID": "71233030-773d-4dc4-9bf4-22b6f554eb6c"
+                "ID": "1161d648-85cc-4194-92d2-02debc749c2b"
               },
               {
                 "CommandList": [
@@ -331,7 +331,7 @@
                     "PageName": "褒賞フロー_承認処理"
                   }
                 ],
-                "ID": "5c2e51f2-a648-4d23-8899-49f2a851122b"
+                "ID": "dba882bf-c393-4826-8159-d20188456b1a"
               }
             ]
           }
@@ -400,7 +400,7 @@
                     "MessageFormula": "「承認済み」ではないので、印刷できません。"
                   }
                 ],
-                "ID": "f1d335c8-c475-40a4-9c7e-c6ea09a876a9"
+                "ID": "b36ec9bd-4b1d-4fb0-b95e-7651e594aa0a"
               },
               {
                 "CommandList": [
@@ -409,7 +409,7 @@
                     "PageName": "褒賞評価票"
                   }
                 ],
-                "ID": "143c4b6a-eb09-4dd5-a387-a371c81ddbaa"
+                "ID": "cc75a9b4-6290-4a3a-917a-810d1029cf69"
               }
             ]
           }
@@ -1337,4 +1337,4 @@
     "PaperSize": {},
     "Margin": {}
   }
-}//SFhticbZphjNXUS8SwmCmaG0+H1U21OdUBis44MXEBVZQcWR9n8kDXpUQVW3PVwSVjPVcETFCKD7oJiC6cywIUNt+P3zb4YRbN1deGiXsH54mCfp/Byj2e5V0kQRCprtz2fzSqEkHxK+UMqEXRHdfnda3iQLhoAtkFehk8Y1bvBSMfq6+mWD4cWWDFAmt6jdc4Uy/TyMUVmKx68HRetT/1nDZu9gIBi1ZssGZTX3UUmsQek+m9wX6npC+jylK3Y9f+vgQC/3kZj+zkfKnF4gJ/scDz6I+hnW2ThOfREx1MPDkNb4vO/k1v0UmHlTVqJCj03nulTbXoOFhywwD2G0oDJ00ebBqFexYkCrNS4xt1mPrDAay3wX94nvLMwFCtA+0HY5A7bujKWTc3yOIAWp3FYTDW8nWkiV+5c1/Qk1HvgUutMB0pgZl3JZMM5yfcKrZqntfMmZG0X78rMO/cVZBBIqwPDKJJAWogTPN8vMb6vp1GI7TGGtK8EAniAibAxsO2yl+os/ZJY/FeLeYhrPbRrubNlgNUdGr6UAhJqUqcsmTQKZvzYhqMxMtlAQIjX8Ian45zGiweDKA0b+iTbIPtHuDnsoKEKgsUtJME1FeSE6wPd6pcThfex19X/1jdq2ID5ss90fd+Eol8isyaX5bWb/EUyFO9W5r8NKfMPvqoPr3X3KEsxNtT5RACvAtiakQUBwG9XGwT417QasfNxji913XXB13UNDTQGsbxSOFCEyaAa69rIkSoAc5DbvD2xcWJRZaLfLy8CdP/PxU/jGAJ3WCCOz0GVEjliT0l/mTfM+aMZjkFqAZaw42SU1+cETkoqUhp2tO8ArC4aDbosSWfmwS7RuviTzpBXCW6atqm5qg6srLlAiy8UFIhm1aHwOptwsHjLZgGFYDZxrwA0Bcw==|920
+}//TTSjAGlBNViyaMGRe4iWThMQONulJZmTKR30TQQ/ax59W8Kwb4bqtT+QT2FsA+6twaFFSveTSsTW4I6XmKw62NuJKssy7aNfe3Bw5wnKNnZ2sT2iPM4PLZj+VtWs2WoSzTlyaK4bQV+FHHldQ0blvKhPC5EF2zqDdRi8/JGadjbvRaqj2Ia8apYsVZtDd/pnN8J6CIsbsX0mJS+0fj64KU+rb/IqEiNvL3YaxQhAlgdmkDMz2tpHGqPn4JsZCt8MuQI6aJFtyYxERrbP3CfEjuINxYzeaXddKU87Rmx++OiSAUAi/2ALmoaOp4NXQ9EXcE3wF2uDUy05VZvGXMbdW6vyFgPeyLWei3tF2s3O4o8HmLJfDNX77qbGhy9HIj0y8xXf0MyeQvPhBrZYpoS8SYadaT3JhWX2hApgowIlsKVqKhzddOz/sxozHBq96LALClSLu+NpMAnZ86opU5+GWGMcXM1wmrwb/Jq2WbV2DFdpX9sSQHFh9oc/oQCnJhGd/h6CHu9oZ/6YMm1PI0I9PigSsmZ+KlHp9VcvFgBuUzkrrFyf4x5/YTXfCSxalFnP7JETfsBdJ2y3pE+sZI1uCCNEk0Qju3jclO3DX9B+XNvjixcrZU16Ha0OVi+XRTUcJrTWvzd5ndJ6DYZc1vzdx8KuWb26Ayh4JzrSDqYJBThLGbshfnh5pNAtBM8Yf6tufTvDRQdot0/Wdgqp9wB8HyGjEJdJ8l7FQPQXdyd9KHXYssG0MAf37zuTPP4923El4myF5wntQbj4Wrv0/MFu4wIEz6b7t7jAJLvSw8I7S8kPvDkWdI21EXe6cDxhz+UQ7zfwECsmOiKnFJjIID7GKaVUhXRh5TYw16n0I+ApyniJcBFugD6WfJ6krzP+rBoZwYaQKkgGwn1o0/1gWagrQg==|920

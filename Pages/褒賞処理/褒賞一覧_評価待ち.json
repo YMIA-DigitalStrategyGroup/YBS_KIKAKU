@@ -205,7 +205,7 @@
                     "$type": "Forguncy.Model.IfConditionPageElementParam, ServerDesignerCommon",
                     "cellLocations": [
                       {
-                        "SerializeProperty": "=YBS一覧_褒賞!B6"
+                        "SerializeProperty": "=褒賞一覧_評価待ち!B6"
                       }
                     ]
                   },
@@ -218,7 +218,7 @@
                     "MessageFormula": "申請済みのため、再評価できません。"
                   }
                 ],
-                "ID": "20a4a797-ebb3-458d-8b2d-5d761a82a9c4"
+                "ID": "d805e253-f819-4745-9740-9795aafd6167"
               },
               {
                 "CommandList": [
@@ -229,7 +229,7 @@
                       {
                         "Source": {
                           "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
-                          "SerializeProperty": "=YBS一覧_褒賞!U2"
+                          "SerializeProperty": "=褒賞一覧_評価待ち!U2"
                         },
                         "TargetCell": {
                           "SerializeProperty": "=褒賞_評価!AK10"
@@ -247,7 +247,7 @@
                       {
                         "Source": {
                           "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
-                          "SerializeProperty": "=YBS一覧_褒賞!U2"
+                          "SerializeProperty": "=褒賞一覧_評価待ち!U2"
                         },
                         "TargetCell": {
                           "SerializeProperty": "=褒賞_評価!G11"
@@ -258,7 +258,7 @@
                     "LoadBindingDataOption": 1
                   }
                 ],
-                "ID": "f5f92a43-8e1a-493b-8fa9-eaf271f24bf6"
+                "ID": "e991d591-c4f7-461d-a208-3c6eea24ec26"
               }
             ]
           }
@@ -435,7 +435,7 @@
                 },
                 "Value": {
                   "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
-                  "SerializeProperty": "=YBS一覧_褒賞!B21"
+                  "SerializeProperty": "=褒賞一覧_評価待ち!B21"
                 }
               }
             },
@@ -464,7 +464,7 @@
                     "MessageFormula": "すでに登録されています。"
                   }
                 ],
-                "ID": "d21273d4-80c2-4a99-90d8-d18dd5b8fe79"
+                "ID": "49e3dba8-7ff0-4f19-8336-65c23d47c7b8"
               },
               {
                 "CommandList": [
@@ -483,13 +483,13 @@
                         },
                         "Value": {
                           "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
-                          "SerializeProperty": "=YBS一覧_褒賞!B21"
+                          "SerializeProperty": "=褒賞一覧_評価待ち!B21"
                         }
                       }
                     ]
                   }
                 ],
-                "ID": "882dcb56-a152-4049-aa64-fcf0b0939087"
+                "ID": "a77c277b-6b76-4855-b409-62223907051d"
               }
             ]
           }
@@ -1311,7 +1311,7 @@
           "ParameterValues": {
             "indexOrName": {
               "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
-              "SerializeProperty": "=YBS一覧_褒賞!D20"
+              "SerializeProperty": "=褒賞一覧_評価待ち!D20"
             }
           }
         }
@@ -1325,7 +1325,7 @@
           "ParameterValues": {
             "indexOrName": {
               "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
-              "SerializeProperty": "=YBS一覧_褒賞!R5"
+              "SerializeProperty": "=褒賞一覧_評価待ち!R5"
             }
           }
         }
@@ -1368,4 +1368,4 @@
     "PaperSize": {},
     "Margin": {}
   }
-}//mUF7EMTU/y4EqQLk0QaTXt5yvhsLBMmvH+iAGO61wxdhdZ/UJbT9ML9QIpfe8e0y3EcEwfYOxgZV4eP5SZofqX/2t3/UZPJxQBYtgH/e6PISnaAHn2J+mcOvtKAUOs1Hech7F1vXHPwtZIkmhflUt5Oedkl0mvFMfnnL/kDVrcVouPBT1j1ozs4gN7ptvmxYO8IqAQ1gx9RtnoL731X1CAWCPX7d7OozP5jmZdLaLKJiAtcwuMADNO8rpm03Pc1/glfNAq1nW7qsRIm0vn6mbk9cnUwFaejdAyU3bTtL8e8jHVcyAThgGmZZW3OOQkCcr9RY+Yy3E7RVq7MfJp8rz9iqZIa6tcQLMa17i3M3aWFl+bstQcsvuiBCVxUmU7nI/KkU72SKHVu8v3FGHRtR4Z3g96/8q1Rg68DmCzcATl9hM3S1HBccrRdWSrLkVPSqwvp3r7xPGpUm5xXHZlm3PYbAPaq3Awv2IHV1IZfZ1idTpT/6WyZn0Toil1SY16asr6N15gqZ9UDFElBzf0KKRvmIMRUYkLVQ5omDhzyQvRlwH2j+YD6TifZKhWkwDhqcpvFw2rATCbGzZacCBzqy5k8QRnNhR+uKC0zj0qWFZa7JwSf+uiTJ1nB35BHhm8byIQqSqjAWKtHNCzWCzAT2OQ44n+C09Bg/Jj7AylfMglLIxgq+HZZQzIK0bMIfjKCkCz6rSuAoSIz1HM314FRwN+7fNWty47veOB52HONgCzOOw6JlvaH0hVUkv2fCG5fZ7hikpY86LoWQ+qgRV5Oy+f5/wjx2d02v5qmB0kODWIekuKN+OJbktQHNmodW1ltkQgTq+Fp8SFOwsLiRHb1ygi+IpeUoD3YPwRhIG8qESQH4CTxpunui/LpZZOdxlpixawJZT8FIA5PuylHb/dcDeA==|920
+}//zTV9Y5ps2DSVv4asSMJF7lTBhaZWJ/GkDexYnJwtYjyLI+x5xQIKEHHF0wPu0I1shokVb/sidS0/FuDppmv5r4uxjkgzZF2buy+d4mkXH9A2Ek4VzSHmYJovk3plrv33JqJQcGdwwl7SSow16NctuQxuhN3R76WwDCR2Aw++VIEUqNnoMhA7NYPnKwVst4yAEHAb0bdA06flJnh7/AXlBP422oTUMTRI/EtuwKZeTZEwh9/y69+fm0dd1L2ByFmVGdSWZOB2CX4ZukGIf0fY4NiFACPAjKcDcluMxskD25N3GOgshze048GmALDYdwavgWBGYvPzYHJoWyJJRgb5+WsA7uJFNI8TTh9QOhKYg3HM0z90cTwP6QJH4cn/JrmlDL4qYMbbIrz/4cMeyGPN4qGrGyzpvcG/vTGz6HVq+FL72wgiKS80khnqR+PyZfpXGNZ+T5lcY9RXZEDssUTG/rvTgZu05TUCqVT9F0Dd4HfoYEciSlqgVxRtDjyDwIYuQJGPUIeG/XKLK1+RuOWSUYwVkqBXWxftb3AgW8kue1a5qf/JT6ce3a/zlYtgSkTTt7+4AIpWHRlf1xMwZk5JzvMzx0Q5Cle4R+79Z3PPv/8APKr3kPkKL/a9iPETFGZo5o+1BE5UZpspSYrfDNThumoDKsERKscFGxsP8oNEaKZeX6fLDmkLepPi0hOpjwiiFTgW1jkOAn9sOPSyjQpBdxnZatUUc28aJMBItqCoLylUMid6T9TjGJEidoIJjaeJtNnDCNJtbSzzRVfpjleS3e3tczTjZR2qzqCH+KB8IZ/gxoKOApV0F3SaTCVoWtU760R2MskTwKu8Ek5PR2XeMPzcSItOix3pcdJUGJuPXKJxinbknxpQsQNkl7LSy+ekesBZZvtPreZ6NFZXcYZvtw==|920

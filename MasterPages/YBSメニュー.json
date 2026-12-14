@@ -163,8 +163,8 @@
             ],
             "SubItems": [
               {
-                "Value": "褒賞評価一覧",
-                "Text": "褒賞評価一覧",
+                "Value": "褒賞_評価待ち一覧",
+                "Text": "褒賞_評価待ち一覧",
                 "SelectedIconColor": "Background 1",
                 "SelectedIconColorUseItemColor": true,
                 "IconColorUseItemColor": true,
@@ -172,7 +172,7 @@
                 "CommandList": [
                   {
                     "$type": "Forguncy.Model.NavigateCommand, ServerDesignerCommon",
-                    "PageName": "YBS一覧_褒賞",
+                    "PageName": "褒賞一覧_評価待ち",
                     "DeleteCachedQuery": true
                   }
                 ],
@@ -181,8 +181,8 @@
                 ]
               },
               {
-                "Value": "褒賞承認待ち一覧",
-                "Text": "褒賞承認待ち一覧",
+                "Value": "褒賞_承認待ち一覧",
+                "Text": "褒賞_承認待ち一覧",
                 "SelectedIconColor": "Background 1",
                 "SelectedIconColorUseItemColor": true,
                 "IconColorUseItemColor": true,
@@ -487,4 +487,4 @@
       "Size": "1280,104"
     }
   ]
-}//ySFb8e5mzbaAV8LENcl2A4UqPbgoB5VNys/dDvYyFg5k6XYM0pRVZhExggg252OAvOpn5cfGYqI5g1suVj67MpM00HyUPWf56XWFmdFg7YEYd2AZTGYsGCw5sNxPQxmSt9pCSY7vXhS+FpnDKt/P2Cb2dJ3/8DJWIIZ4GMGa1gLWhUc7DmHCZdVhdo2N7Dgz5zZN0RMFdJIiOdBxt5WOA4bWSLcXJMc3ALPBxhKq73hLuIig8brelNPpJsCD55oTh03hlydRq4qa+5Q6ohLuaKl62Ev/9Nv5QOc6sQItUjTwB1jSFgRQqHXgOzMYw7R7lMuqWC9FkPfdRlbWNnLfDutkIivKpaNiuab4xKBVyoL/AKl05t7hrtEXYNwZ6Rsg0tVxy/XGfsih7K+zINJApGtQGKtFwTliYmVfJSPIPRSKFsl8QpS09o49zq0T4jnMmsjEo86utc0RTxXPU2ajFaK3mxbWhMdHHfhAsDJZHUKSYaaT07It/cI3RCaWBnV/XQBTMmw0FE7E7SjFwA0hdpfv81WaEPrHowUoYIrtiX6H9FWnqBRvjsyHsYey8kZ5gdFo8srz8lHqfUUuyc4Y9l7N2FI04DK4fwbaz27wUF8xbktWQscyLu0DLUHK9sXdKELrxqftotxFO/VtVXgKmMaZs8ehYav2K5cnVdsFuyh4wjf3Nbdv5wuKXkppy5TKqRKf5SJ+pHonYQL+yWdfHNmebXsW9Rj5zUxW/o0LWaCkMp6fY8TWEHTCavKF5lk6CMrgiGV7eqtnHoCh4sMr1f3G4AzSdr2V1bVoVzwdUBAQPoia/JXd+4xxDU8MlCceX6gKrfa6ajUMKSdgsoyBrCB6MUV5LAfawQo1GAo5gBcxdlTxBt/KB+XU6eZ952E/CM+nMSVA0np9dTRmwPMiiA==|920
+}//3GGuX29m5FGgVlMHZMuFd9xW328N8dLkemz5zmq6g5TSTB72eUdxViF+n7lAJgTQGueAd7NPY+WozGMFIk9Ld3Zx+olwdoVFRQDhLiYVotpRdlPCAAAuiUmExlrFDlWRHH0d1Q4hgPQ8EJUGATrSg3Es0SJg0th5eNs40TDvjm1aPk4RAcxoRnBNJ2JD4l20yF2/tzzKGxzhac+uzrW3uTWTybjs7+gz9mWNZHsvt9Jd2q8fcgjj9o2dUUGzaGlEtUz4Ndnf9mxCX+UpAJQgKm8xjvVjBVmW2HOd/dV7igqPC2YW4YwoArZBpPMYMp4jBmjJJnWOuKnjzkoT3B9TmGpQXmZF/LAo8WZHOPNTfELxk1qm9YW2MnkDgwLcfJDciQcQw5mi/0ZWc8RNuFURwd8y029fKzOgs6CeUdqxeK7ydyNRlKW20Hc269xORBT4bd1zI4gPVVz73aOly3t+eSSNLg8+hl4tQzqG3NML4/SiWo/LywlK+KdtSWxBMFwQontbHK6LNr1f+yBj4grR/gEOt006yb5tbDgDnvK0/Zst9h8bhe+t9EVqkWBWvxYAwiI/+RVp6beZNcTV9vTmPGwc7fEmZib5lkaKDEqjLYRiACjTynWx0u40OmPX9IU4X7pJoWxYSyjMsYgNJVvD9rxcmKOR1BIZV0bUu1nVOymaXkXOL7ZwMkdNutrL11WiAqyF5FniXs/fq67EtLZ3nmjYAMF884ZyQZNdbLSG7onIMdKmP7ixlvDE7aJugQCIYpGKN0jn6N+QKlav+UbL27T+KJbXL6b4sSWFmQRWa+c9yew1yeQynsQ5cCww/HzHMsqCfzXKjx4b6fYiGV4zyknNzyuJXXk+DxueQrxLbZ9wUp1zQLZx2oFcOxrzSdfuhqwyZjSFMq2IsH2mzlFuag==|920
