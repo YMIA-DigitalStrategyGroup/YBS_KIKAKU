@@ -146,7 +146,7 @@
       "UserName": "UNITY\\ME009211",
       "Email": "hiroshi_ogata@yanmar.com"
     },
-    "LockDateTime": "2026-12-14T15:50:58.3999027+09:00",
+    "LockDateTime": "2026-12-14T15:52:23.508846+09:00",
     "ModuleType": 3,
     "ToRemoveFiles": [
       "MasterPages\\YBSメニュー.json",
@@ -488,7 +488,17 @@
   },
   {
     "ModuleName": "PCPage/YBS一覧_褒賞",
-    "ModuleType": 1
+    "State": 2,
+    "LockedBy": {
+      "UserName": "UNITY\\ME009211",
+      "Email": "hiroshi_ogata@yanmar.com"
+    },
+    "LockDateTime": "2026-12-14T15:52:23.5086417+09:00",
+    "ModuleType": 1,
+    "ToRemoveFiles": [
+      "Pages\\褒賞処理\\YBS一覧_褒賞.json",
+      "Pages\\褒賞処理\\YBS一覧_褒賞.rd"
+    ]
   },
   {
     "ModuleName": "PCPage/褒賞_評価",
@@ -496,7 +506,17 @@
   },
   {
     "ModuleName": "PCPage/褒賞一覧_承認待ち",
-    "ModuleType": 1
+    "State": 1,
+    "LockedBy": {
+      "UserName": "UNITY\\ME009211",
+      "Email": "hiroshi_ogata@yanmar.com"
+    },
+    "LockDateTime": "2026-12-14T15:52:23.5087788+09:00",
+    "ModuleType": 1,
+    "ToRemoveFiles": [
+      "Pages\\褒賞処理\\褒賞一覧_承認待ち.json",
+      "Pages\\褒賞処理\\褒賞一覧_承認待ち.rd"
+    ]
   },
   {
     "ModuleName": "Table/YBS褒賞",
@@ -532,6 +552,16 @@
   },
   {
     "ModuleName": "PCPage/YBS一覧_褒賞管理",
+    "ModuleType": 1
+  },
+  {
+    "ModuleName": "PCPage/褒賞一覧_評価待ち",
+    "State": 3,
+    "LockedBy": {
+      "UserName": "UNITY\\ME009211",
+      "Email": "hiroshi_ogata@yanmar.com"
+    },
+    "LockDateTime": "2026-12-14T15:52:23.5086551+09:00",
     "ModuleType": 1
   }
 ]
