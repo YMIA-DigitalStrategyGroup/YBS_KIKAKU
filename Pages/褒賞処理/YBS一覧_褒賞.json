@@ -218,7 +218,7 @@
                     "MessageFormula": "申請済みのため、再評価できません。"
                   }
                 ],
-                "ID": "62382442-23f5-4642-a9d4-81ae751e90dd"
+                "ID": "20a4a797-ebb3-458d-8b2d-5d761a82a9c4"
               },
               {
                 "CommandList": [
@@ -243,13 +243,22 @@
                         "TargetCell": {
                           "SerializeProperty": "=褒賞_評価!T11"
                         }
+                      },
+                      {
+                        "Source": {
+                          "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                          "SerializeProperty": "=YBS一覧_褒賞!U2"
+                        },
+                        "TargetCell": {
+                          "SerializeProperty": "=褒賞_評価!G11"
+                        }
                       }
                     ],
                     "DeleteCachedQuery": true,
                     "LoadBindingDataOption": 1
                   }
                 ],
-                "ID": "75580757-e797-480e-902c-e461030feaab"
+                "ID": "f5f92a43-8e1a-493b-8fa9-eaf271f24bf6"
               }
             ]
           }
@@ -455,7 +464,7 @@
                     "MessageFormula": "すでに登録されています。"
                   }
                 ],
-                "ID": "527459af-cbae-4c3d-90dc-12cc872316d6"
+                "ID": "d21273d4-80c2-4a99-90d8-d18dd5b8fe79"
               },
               {
                 "CommandList": [
@@ -480,7 +489,7 @@
                     ]
                   }
                 ],
-                "ID": "f438f001-bb72-402f-bdf6-83e619c6525f"
+                "ID": "882dcb56-a152-4049-aa64-fcf0b0939087"
               }
             ]
           }
@@ -1359,4 +1368,4 @@
     "PaperSize": {},
     "Margin": {}
   }
-}//z2LrciVK2DlTJJSd0hG0j6vBL1bcDoyhSb5jocUV5mDsFZvJks0Z9rPvQ6QevuF2len2VjykiAzACkBmcNKGWTT8lkKLLDirW+G0P3p82AbuG43xWlwGKDl0wwKvGV2BzU4h6B20umGmn9b2ZAfjrznxU/vsRJA56Qpt74iWbQG0r4k80y4b+QKUVBLKUEEALgMQTJjMFEQWZijyvB5N0C4oK1V6P9hWW2Th+Hb5Aeryla2izLyVFK30xovC8kSt0uZ5IFGUKdOSWPWSFSw6oJWzj1KzdgFrf4lFw/4MWvtOQE+6wiVMS7p5uXt5Sp9/urD2F4Dah0IgzRXIO0drTFUZSGlHcycBxzOBKKk+wceiovYILSOfgTBopIBESk5TAGFmp5EFwe+Vsh7Ea7rsW+OW1dba/fXlDFDpMfuitsIIaGfeC1dqyNXE74sPMvRlwgha7SalCcYMUl4cXt/NDGti3o10DLMaRcl2th8KY9Y8gZzkb/ubvWjMcmceN7Lmez4DDwGhOHTCuggTS18d1Wgy/OxdjrkviLhgFYgmkccT39SqVmSXTbIF1xJDEC4Fy188q7T6yLXp4DsZUcolLD8iULjoxBRyUZUHJ8meyolXOaDeSwOB7rVvt4YfDxK//ggLdKhIJHz9dAyvRh+YUbq3m50/ZuQjGpmxvTaxEWaxdoSMqJr8ONQaHRyhMuhUyiSOIMt0UGkAffotnOwA+zhHsrkoqVuYhT8U9ecqMkdAjW4Fx8mO2LOQBhkP1cg9xbDWNCvJg6zzb0mAQdPPTpOXuCaDbbGr0Gz2jwEoDjaNk/vSEEjunGt5oziDpHpFPbHGyjSo8jAwFB+2m7dBxVN6LxAasCS9Cv6U2wvfGGGjJN+wGsQATwFgg9rpTM6oAD1UgVcYp1f4VnntZyd7/A==|920
+}//mUF7EMTU/y4EqQLk0QaTXt5yvhsLBMmvH+iAGO61wxdhdZ/UJbT9ML9QIpfe8e0y3EcEwfYOxgZV4eP5SZofqX/2t3/UZPJxQBYtgH/e6PISnaAHn2J+mcOvtKAUOs1Hech7F1vXHPwtZIkmhflUt5Oedkl0mvFMfnnL/kDVrcVouPBT1j1ozs4gN7ptvmxYO8IqAQ1gx9RtnoL731X1CAWCPX7d7OozP5jmZdLaLKJiAtcwuMADNO8rpm03Pc1/glfNAq1nW7qsRIm0vn6mbk9cnUwFaejdAyU3bTtL8e8jHVcyAThgGmZZW3OOQkCcr9RY+Yy3E7RVq7MfJp8rz9iqZIa6tcQLMa17i3M3aWFl+bstQcsvuiBCVxUmU7nI/KkU72SKHVu8v3FGHRtR4Z3g96/8q1Rg68DmCzcATl9hM3S1HBccrRdWSrLkVPSqwvp3r7xPGpUm5xXHZlm3PYbAPaq3Awv2IHV1IZfZ1idTpT/6WyZn0Toil1SY16asr6N15gqZ9UDFElBzf0KKRvmIMRUYkLVQ5omDhzyQvRlwH2j+YD6TifZKhWkwDhqcpvFw2rATCbGzZacCBzqy5k8QRnNhR+uKC0zj0qWFZa7JwSf+uiTJ1nB35BHhm8byIQqSqjAWKtHNCzWCzAT2OQ44n+C09Bg/Jj7AylfMglLIxgq+HZZQzIK0bMIfjKCkCz6rSuAoSIz1HM314FRwN+7fNWty47veOB52HONgCzOOw6JlvaH0hVUkv2fCG5fZ7hikpY86LoWQ+qgRV5Oy+f5/wjx2d02v5qmB0kODWIekuKN+OJbktQHNmodW1ltkQgTq+Fp8SFOwsLiRHb1ygi+IpeUoD3YPwRhIG8qESQH4CTxpunui/LpZZOdxlpixawJZT8FIA5PuylHb/dcDeA==|920
