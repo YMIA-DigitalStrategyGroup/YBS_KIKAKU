@@ -65,7 +65,10 @@
     "32,2": "(承認者)",
     "33,2": "承認",
     "36,2": "差戻",
-    "39,25": "閉じる"
+    "39,25": "閉じる",
+    "39,31": "新規申請の要確認(2026-12-24)",
+    "40,31": "委員長承認しても「現行」にならない。",
+    "41,31": "とりあえず強制的に「現行」に変更。"
   },
   "Formulas": {
     "9,16": "ODATA(\"YBS細分化コード?$select=細分化分類名称&$filter=分類コード2 eq \"&IF(ISBLANK(O9),\"null\",\"'\"&O9&\"'\")&\" and 細分化コード eq \"&IF(ISBLANK(O10),\"null\",\"'\"&O10&\"'\"))",
@@ -575,7 +578,7 @@
                     "MessageFormula": "コメントが未入力です。\r\nコメント入力後、「承認」ボタンを押してください。"
                   }
                 ],
-                "ID": "265295b0-9ade-43ce-b1de-a0b8a5b294e0"
+                "ID": "4cc87921-c9b1-4054-9635-39a9133c18e9"
               },
               {
                 "CommandList": [
@@ -706,7 +709,7 @@
                                             ]
                                           }
                                         ],
-                                        "ID": "11dab012-07f3-411e-a8bf-4831263dbb96"
+                                        "ID": "01c68468-b1f6-4673-ba71-9d4eeeabaa88"
                                       },
                                       {
                                         "Condition": {
@@ -794,7 +797,7 @@
                                             ]
                                           }
                                         ],
-                                        "ID": "f02f2937-51b5-46bf-a076-1cfd1ef45637"
+                                        "ID": "b77f067c-f096-40c3-b2f6-d4d6c91e6286"
                                       },
                                       {
                                         "Condition": {
@@ -869,7 +872,7 @@
                                             ]
                                           }
                                         ],
-                                        "ID": "71b8e640-8e2c-417e-94eb-ff3c7696b755"
+                                        "ID": "0156f195-9570-472b-96ac-72027f3c53c8"
                                       }
                                     ]
                                   },
@@ -878,7 +881,7 @@
                                     "MessageFormula": "【部内審議】 部門長が承認しました。"
                                   }
                                 ],
-                                "ID": "a2daeb2a-be1b-4cd3-99ff-b677856e20d6"
+                                "ID": "79078650-996d-4d46-9200-7deab3bbffbc"
                               },
                               {
                                 "Condition": {
@@ -1022,12 +1025,12 @@
                                     "MessageFormula": "【審議会承認待ちへ】 部門長が承認しました。"
                                   }
                                 ],
-                                "ID": "f8a0f3da-349d-4f49-9216-4301a0d80098"
+                                "ID": "c5da9f06-d377-48ea-b75e-cc415d66e935"
                               }
                             ]
                           }
                         ],
-                        "ID": "00b5c577-87dd-40ef-921c-9fed791355f3"
+                        "ID": "11a8e92d-73b6-4741-b8a3-1637246b7c98"
                       },
                       {
                         "Condition": {
@@ -1116,7 +1119,7 @@
                             "MessageFormula": "審議会メンバーが全員承認しました。"
                           }
                         ],
-                        "ID": "a6cdb205-6b98-4522-baff-988f3487786d"
+                        "ID": "5d88fb25-ce6a-42b1-abc5-e88b0649b39f"
                       },
                       {
                         "Condition": {
@@ -1225,7 +1228,7 @@
                                     ]
                                   }
                                 ],
-                                "ID": "2966a24a-5eb7-4c08-a505-6321233b6e9e"
+                                "ID": "faeea3ff-147e-4a6e-b84d-d97d3e22ff12"
                               },
                               {
                                 "Condition": {
@@ -1313,7 +1316,7 @@
                                     ]
                                   }
                                 ],
-                                "ID": "f06c796a-7a50-4484-a4ca-ccbe9b1e330f"
+                                "ID": "6d5134cb-0b59-4c3a-94dc-10da189cfd65"
                               },
                               {
                                 "Condition": {
@@ -1388,7 +1391,7 @@
                                     ]
                                   }
                                 ],
-                                "ID": "a0821ab8-2017-4f73-a4aa-685a7ec38522"
+                                "ID": "95f24e68-9f25-4c6b-be0d-72f96619de1e"
                               }
                             ]
                           },
@@ -1397,7 +1400,7 @@
                             "MessageFormula": "委員長が承認しました。"
                           }
                         ],
-                        "ID": "63ed940a-f6be-4f07-aee9-cda527b7dd69"
+                        "ID": "1baa19dc-9f66-413c-a659-53f6cfbd370c"
                       }
                     ]
                   },
@@ -1406,7 +1409,7 @@
                     "ReloadData": true
                   }
                 ],
-                "ID": "1206f4e9-da07-4726-9192-791372e18d63"
+                "ID": "e2774e3d-ba62-47e3-85af-7e83aabae6bf"
               }
             ]
           }
@@ -1622,7 +1625,7 @@
                     "MessageFormula": "コメントが未入力です。\r\nコメントを入力後、「差戻」ボタンを押してください。"
                   }
                 ],
-                "ID": "92f9e9a5-8743-49e3-8d1d-d05628a41846"
+                "ID": "3df4830f-5c15-41d3-9578-df81a6ac1a8e"
               },
               {
                 "CommandList": [
@@ -1732,7 +1735,7 @@
                                     "MessageFormula": "【部内審議】 部門長が差戻ました。"
                                   }
                                 ],
-                                "ID": "f9bb0644-aac9-4110-9745-e372ebbf2334"
+                                "ID": "7fb34f81-21b1-4b68-81b7-642c7ec0f7b5"
                               },
                               {
                                 "Condition": {
@@ -1821,12 +1824,12 @@
                                     "MessageFormula": "【審議会審議】 部門長が差戻ました。"
                                   }
                                 ],
-                                "ID": "ac072431-e2f6-4c15-aaac-2d5eec18ab0c"
+                                "ID": "0eb0a874-7546-432d-8d07-33e93c264b69"
                               }
                             ]
                           }
                         ],
-                        "ID": "a8c52d93-67ea-4d84-be59-e64169a17f4f"
+                        "ID": "1c2fc775-6753-485b-9258-2030aab33866"
                       },
                       {
                         "Condition": {
@@ -1914,7 +1917,7 @@
                             "MessageFormula": "審議会メンバーが差戻ました。"
                           }
                         ],
-                        "ID": "175a508a-6476-41fa-b23e-78ef41c2f87c"
+                        "ID": "2b4ee9ab-f7b9-4d7e-8519-413ece3a6eab"
                       },
                       {
                         "Condition": {
@@ -2002,7 +2005,7 @@
                             "MessageFormula": "委員長が差戻ました。"
                           }
                         ],
-                        "ID": "87890671-2be2-4b4e-955e-134f0aabe019"
+                        "ID": "f700eed1-7939-48aa-878d-80a84f0ac4dc"
                       }
                     ]
                   },
@@ -2011,7 +2014,7 @@
                     "ReloadData": true
                   }
                 ],
-                "ID": "d1cee83c-9b94-419d-94a5-934ad328f360"
+                "ID": "8eaee007-f184-4db5-b4d2-e0edd7d38b56"
               }
             ]
           }
@@ -2688,8 +2691,8 @@
       },
       {
         "FontFamily": 4,
-        "Foreground": 22,
-        "WordWrap": true
+        "Foreground": 2,
+        "Formatter": 5
       },
       {
         "Background": 19
@@ -2718,8 +2721,7 @@
         "Accent 6 40",
         "Accent 4 80",
         "Text 1 0",
-        "Accent 6 80",
-        "Background 1 0"
+        "Accent 6 80"
       ],
       "Borders": [
         {
@@ -3666,8 +3668,7 @@
       "39,28": 8,
       "39,29": 8,
       "39,30": 1,
-      "39,31": 8,
-      "39,32": 8,
+      "39,31": 114,
       "39,33": 112,
       "39,34": 112,
       "39,35": 112,
@@ -3684,7 +3685,6 @@
       "40,29": 8,
       "40,30": 1,
       "40,31": 114,
-      "40,32": 8,
       "40,33": 8,
       "40,34": 8,
       "40,35": 8,
@@ -3718,7 +3718,7 @@
       "41,28": 1,
       "41,29": 1,
       "41,30": 1,
-      "41,31": 8,
+      "41,31": 38,
       "41,32": 8,
       "41,33": 8,
       "41,34": 8,
@@ -3872,4 +3872,4 @@
       "Size": "36,38.80000000000007"
     }
   ]
-}//BepqzOwwMdQe4g4pxya6lj6yByz1Iy48JEGjTOyVuYxfOe1GGNmdUSA8B6pnzOFAYm/PMYl2jxg3VIs6KYFQaDQ/5Hom3RZy8fG0kUwPM/ndNMUZFP6Pk4McK6sFnIWv3NocMYxWtXpmsV7hrn91J49tChtbdVlPIY8Wm+qXrheiWEHEwA3PkGn2necgNyq/AJh4baIibPNPUIj5eKFxYzoWhmAYioh6MxGI55gvhB0160dfKH+w2LUP/zjcLFOrMxxEx9ZABnKhhuiedXw3z0l5jtd1vD0o0krNmJKLUrUxNkOB2wVmTps4y9X/DUU82qjFoZLrQBco71F8epgulSbwqcOAUDD9NWZAjyfIcm/S/flimWaSDR3NidFpa98h14oYaPS1rzGcMhZgEcS/aH9/MS4pkTKsEeK2vwVg5GrTUCwH2JK3YGbfAuDO6GFgQJnZzq3CoGt9XNMb30qW8GMuDZqlq7GEV19/6OFgR3Vs9RVMAYKArczoGcTUvrxQYBgyYwIxi9cgIiFa0Q1DplNx6UrLcCiQBUMbA2Hp4W4iIWuWWBEPm6wwItmRRQGfWvhhaMI0tgq9oLOE5xEYijlVpQ1+Ai1T0PWeiq6gXGV8d+KVIAfaBz/g0o1WS1G7qMJYAfyjT9Ovacv9qKH1mu7FGXXswOXE+B5Ijp3CALqZ5FJgbm1DsyrYlwSBPu8kZPRVvKlQPKFg0IzMGUCLcqXPmgtb3jXdqCSawVFoe3+H1/53ivo/6d2ll7mtFGFPxTvHDy4JCZGcQj3kYY/QowxJcyJNwLDKpwrK4tzixjtVGfO9+sO7n/u9KdN5N12MvKKBCm0DZxvGHmcfR660qUT4mEuqm3nDP2HGkk2Nn7S4MfTrkGuQO/yR7HCZ66rSIdLThl3C9nIkYUakVuBrjA==|920
+}//rCQXvsRGvLdxFq/b97DUd486qboRCWASMoTqpgFwO4JLxkIoNCBzadBsYee64YzAeORBI16d5eI3O4jn1vWxhfdClPBeqLrQMClYQQgleZgmRF4+ed+kweCvnATOKdfwJ1HHSnaV+mPu2IiIeEhnE4fX4h0IOg/jhbUr9hEsUeRSSYO3o2Gs7zO8nAFtp3wYS43gAK9xD50MX47qA+Mxi33PpRiWXmKfI11QJzxIJwaLfjG3mwskKUhcOQZZyxzaZT67aVwtIeG/6HtF8IXRHeYAMo2PUG69+obaeUS+OQwNOKPruWOYgjRRXOWRt0Q6IGEEP8CJUHCmAZXPUJNt4Jb0BLS43byHHh2pKYAn0TExsfEOtRN54sluzVVQELQRw+VYrqoqkTNrHhjlR6aY2G7O1uvyzTNY9q/U9ieiNqMwiBVpn4+dRpOpTj3CkBJY2wYHyfUNniu3cF9Z54844V00R6pUJWyBT5Z5ipcLPB0XmAa7EKU4pLpqrHcF92XTeFFhwS0opkjtsqtGRJgCSFvt3b/C+z/kw4mcb8oNRNAiNdOveIpzVGVDUklnzto2HlVRnCIz0ojEHViKXFkS3MBTujEnAlpiSTLZQV3eemYC4Q88Rtn+e2WIoTCxkDqSDtx90N1Z3VxlGlu19/mwhr/P8o3QdIS5MEiqomylxH493uJCFVIeOIvbZm9BLmyn99uNguuiRCnC6iHRhcFPCsezcm/Fi/19wb8sPPdDOori9uwyYGZ4RLs2ZZQZZISNB4DciTJkp1nSr0H+i30xCSK2xfe1xpAVYyXzGXSCx5AlrzGuTXRl3/or5eyIqf3G7KD2W5ra+vVx6rTy+6XXiNBYhgVaNEvvxIGesfYOQwhkHRuoITTCWzseCicyQ1BRfBHmeX16lcVOYpTcihOAKg==|920
