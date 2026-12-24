@@ -3,7 +3,7 @@
   "ColumnCount": 60,
   "RowCount": 69,
   "Formulas": {
-    "9,6": "ODATA(\"ユーザー情報ビュー?$select=氏名&$filter=ユーザー名 eq \"&IF(ISBLANK(AN10),\"null\",\"'\"&AN10&\"'\"))",
+    "9,9": "ODATA(\"ユーザー情報ビュー?$select=氏名&$filter=ユーザー名 eq \"&IF(ISBLANK(AN10),\"null\",\"'\"&AN10&\"'\"))",
     "35,23": "IFS(G12=\"\",\"未評価\",G12=\"制定\",X21,G12=\"改正\",X30,G12=\"対象外\",\"対象外\",TRUE,X33)",
     "27,23": "IF(AN28=1,4,0)",
     "28,23": "IF(AN29=1,8,0)",

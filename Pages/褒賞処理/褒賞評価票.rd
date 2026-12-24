@@ -24,6 +24,6 @@
     "31,23": "SUM(X28:Z31)+X26",
     "37,23": "IFS(G14=\"\",\"未評価\",G14=\"制定\",X23,G14=\"改正\",X32,G14=\"対象外\",\"対象外\",TRUE,X35)",
     "4,43": "ODATA(\"YBS規格文書?$select=分類コード&$filter=ID eq \"&IF(ISBLANK(Y4),\"null\",Y4))",
-    "11,6": "ODATA(\"ユーザー情報ビュー?$select=氏名&$filter=ユーザー名 eq \"&IF(ISBLANK(AN12),\"null\",\"'\"&AN12&\"'\"))"
+    "11,9": "ODATA(\"ユーザー情報ビュー?$select=氏名&$filter=ユーザー名 eq \"&IF(ISBLANK(AN12),\"null\",\"'\"&AN12&\"'\"))"
   }
 }

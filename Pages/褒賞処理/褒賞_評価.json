@@ -59,10 +59,9 @@
     "7,9": "：",
     "8,36": "ログインユーザ",
     "9,36": "%CurrentUser.UserName%",
-    "10,2": "評価者：",
-    "10,16": "評価日：",
+    "10,2": "評価者(YBS委員)：",
+    "10,18": "評価日：",
     "10,36": "権限",
-    "11,2": "(YBS委員)",
     "11,9": "ログインユーザーとする？（選択不要）",
     "12,2": "褒賞分類：",
     "12,36": "現在日時→評価日初期値に使用",
@@ -196,7 +195,7 @@
         }
       }
     },
-    "10,6": {
+    "10,9": {
       "BindingInfo": {
         "TableName": "YBS褒賞",
         "ColumnName": "評価者",
@@ -214,7 +213,7 @@
         "WaterMark": "必須選択"
       }
     },
-    "10,19": {
+    "10,21": {
       "BindingInfo": {
         "TableName": "YBS褒賞",
         "ColumnName": "評価日",
@@ -311,7 +310,7 @@
                     ]
                   }
                 ],
-                "ID": "151851c7-342e-4326-924a-9fcd9f1828ed"
+                "ID": "bc841e0e-a02b-44db-9e73-41e49caa5f5f"
               },
               {
                 "Condition": {
@@ -364,7 +363,7 @@
                     ]
                   }
                 ],
-                "ID": "5594240d-0cdc-480d-b26c-3ed9a7c96e04"
+                "ID": "81218682-b0e7-48a1-9e8e-7683849da2d8"
               },
               {
                 "Condition": {
@@ -405,7 +404,7 @@
                     ]
                   }
                 ],
-                "ID": "b2efd51d-20a2-485e-8d5a-836f860c64ef"
+                "ID": "acc5351e-53d0-4f47-891c-b789aefaea58"
               },
               {
                 "CommandList": [
@@ -422,7 +421,7 @@
                     ]
                   }
                 ],
-                "ID": "4046aa07-b9f5-4d52-b853-3f9fffe79b0a"
+                "ID": "c9daeeeb-d7d7-473d-853c-6c6f0bc3846d"
               }
             ]
           }
@@ -689,7 +688,7 @@
                         "$type": "Forguncy.Model.IfConditionPageElementParam, ServerDesignerCommon",
                         "cellLocations": [
                           {
-                            "SerializeProperty": "=褒賞_評価!G11"
+                            "SerializeProperty": "=褒賞_評価!J11"
                           }
                         ]
                       },
@@ -701,7 +700,7 @@
                         "$type": "Forguncy.Model.IfConditionPageElementParam, ServerDesignerCommon",
                         "cellLocations": [
                           {
-                            "SerializeProperty": "=褒賞_評価!T11"
+                            "SerializeProperty": "=褒賞_評価!V11"
                           }
                         ]
                       },
@@ -716,7 +715,7 @@
                     "MessageFormula": "次のいずれかが未入力です。\r\n・評価者の選択\r\n・評価日の選択\r\n・褒賞分類及び評価\r\n　　褒賞分類を選択して、加算点を判定のうえ、「提出」をお願いします。"
                   }
                 ],
-                "ID": "9dc63727-aac7-4176-8acb-053fe6711882"
+                "ID": "807f2053-d2ae-42a1-b4fa-ca4f8dcdfa7d"
               },
               {
                 "CommandList": [
@@ -746,7 +745,7 @@
                       {
                         "TargetCells": {
                           "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
-                          "SerializeProperty": "=褒賞_評価!G11"
+                          "SerializeProperty": "=褒賞_評価!J11"
                         },
                         "PropertyType": 5,
                         "Value": true
@@ -758,7 +757,7 @@
                     "$type": "Forguncy.Model.ClosePopupCommand, ServerDesignerCommon"
                   }
                 ],
-                "ID": "a60ac251-a3c1-4cba-b5ea-005c2feca3ac"
+                "ID": "baaacf55-ed42-4fcb-85bb-54bc868ff000"
               }
             ]
           }
@@ -2051,18 +2050,14 @@
       "10,2": 28,
       "10,3": 12,
       "10,4": 12,
-      "10,6": 12,
-      "10,7": 12,
-      "10,8": 12,
       "10,9": 12,
       "10,10": 12,
       "10,11": 12,
       "10,12": 12,
       "10,13": 12,
       "10,14": 12,
-      "10,16": 28,
-      "10,17": 12,
-      "10,18": 12,
+      "10,15": 12,
+      "10,18": 28,
       "10,19": 12,
       "10,20": 12,
       "10,21": 12,
@@ -2070,6 +2065,8 @@
       "10,23": 12,
       "10,24": 12,
       "10,25": 12,
+      "10,26": 12,
+      "10,27": 12,
       "10,36": 28,
       "10,37": 12,
       "10,38": 20,
@@ -3149,7 +3146,6 @@
     "3,20,1,5",
     "4,20,1,5",
     "0,1,1,8",
-    "10,19,1,7",
     "50,2,1,2",
     "49,2,1,2",
     "50,4,1,3",
@@ -3162,7 +3158,6 @@
     "49,17,1,11",
     "50,28,1,5",
     "49,28,1,5",
-    "10,6,1,8",
     "40,37,1,4",
     "41,37,1,4",
     "40,41,1,4",
@@ -3179,7 +3174,9 @@
     "9,36,1,8",
     "10,38,1,8",
     "41,2,4,3",
-    "2,6,1,13"
+    "2,6,1,13",
+    "10,21,1,7",
+    "10,9,1,7"
   ],
   "PageInfo": {
     "$type": "Forguncy.Model.Pages.NormalPage, ServerDesignerCommon",
@@ -3281,4 +3278,4 @@
       "Size": "32.19999999999999,23"
     }
   ]
-}//g0Sj+L0vniIRXUJW8QQAjywSeaqcEgKdJNGYzev/EbyUe0i8FewRQfvDqtSbdv2DwMMZLz/u8nUoAOnvH0+Ot+I8Zs+/HtKCaXI1TH7FAYPYuOiFnKnjYUWgSQMlYXjT65QOBgAi1RMWNba8Zs4IPN7oZEFsBOjAsptLh/lZe8vQmwz7I/4QFKRfFlzLmpT30OgM/1k62EpYigiyVubBpgU3C+I03pA3Fo2u8/WPQ8kivCrvtO1hcgEUVOp8DJlzncox2lmVHfqgTCQhFjAEVk3yh7Mj72ngU+5rwLCk2aC7ZpGyg831EpixX06ZXkFVjh5aIySRswzqtXuYw78MvWz4sqB4SCUO1HX0O0qu4rAN7NrABZp2/u8RxJPt/GkbcutzjqIWwjlYOeNGAS5jykAXfTPacB7FGk1THR/vk4ztRDqe06QLNYdsFIh7URu6NSIsy9VbaU/zO8re4dBdOvTHq44cJAZy5xGwLrxCQEwUY5eyd6/ECjvgKWsltS+MvbY4JHDCPjRH7CusYZ/y5o7sVBxO99nwzq/aDFXNNmsCOdTtcuT0hiA22H/VpNz9y9OSJ3r0LSRykg980bC7DSY5LOx0xMUZfXu92k3jLDE0EvYWBszQD8XIewpF2ahDAlpujSuJY8yRhfQWP0ylTCwGuAHUygKR4ekmRRyE2tdpUXO4fz4ePbjxeKlqHXs0L7FCBwgk7R+D2vG1v2+QTI726y0is1bQbfUkHvTsapoTp3u4zb8qXZsTVDXmalglaIxBn33buAiP8xqVL0KJSfCrSAgFtuFXIdQ96KzE2qIJTcP44dZ5EBGlV7m+fbpnrVfF5iAHzDC1hEp4dghalZdmxwGG/V+GvDVHHfsUQ58OKSE3KazNx83UEryR8CThoDM6qbyYest9jhR6Chne/A==|920
+}//rxCAFEnZexctr+rpKQkHcKrn7EBzzKTuOr/hoYDcodzdi9wqafDKuEZn0UbtRJevm4laaqgmg7q1R+K2Wsmk66ZWMVP1ZKBb4eyedMyldwW9R/GL8+mBi+l2/jlEnXTeVI94WfuxA1XCvF2q3fOK0xb7R7qQed5jmkKVj4VxKXx3L1v97y2UZSDAmSHljwG5QyAkZkkqvw6FffYuiN81FcUlYSvHG+CfHDhlXAQOyiW/4n0+Zi02nYkApDrPyGi4fUSMz/ej00ajwDa546YtQ+ASnTEVutdvvGsCJwAxldavK/x9GsUTo9N3xeaT0DlgFFI8ZcugvDe0QMKEr3LvfGpZAg72PzDUN0nnTrMqmfZMrsjFkifsGQwhIC59fRvfbDIcmgUWPJRhCQlO7ECziUVvMhgIuSWin5/roOvHB2bfFPU5RDbCbEyxHGOKvayd+uW/dtl57/uDLp8EhvBRsZxkAgHDDPSn6fDsdeWVxh1q16LkKFBzw5qvqn0NsvZM/0Hqi0FIdCss1F8K7vewwPQzfPca4571ubfNK8AKP2AqDdWdqRD0L0dEvxOg80KJuK+pMJH7z/GWBysSprDU7WEWI5seAfo0tlbS/r2b18fUB7z9C72mU8o4B+T6gScEuZl1e2PsXhChQ6DL3s6UxKDztkEEavEQXNBttBw08fTv7WBRQRAa1XG0K9PV5PEVswe2O8lMq3yh9n30emDHNRYP4bTbTOhcrMl4l2biEuIKK+tFE/twXvPVkYa/RtD+y5NQVRmDE2P1kNuWAC4uE8p2FCU4FdK1GrlM/GEIE1z/LEeIRc5nQxPfKf0DQYlP4OnFAmIRTGp+8pdtz4h7fjvzhcW/FbnHJfza8xgB3c1tUBR5KMH1jYdacPWnMULdPMoFmkRuB5+qiSUy7xkRbQ==|920

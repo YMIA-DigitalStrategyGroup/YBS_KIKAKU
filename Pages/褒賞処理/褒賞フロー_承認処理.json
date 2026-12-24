@@ -52,8 +52,8 @@
     "7,9": "：",
     "8,1": "<評価内容＞",
     "8,39": "評価者の氏名表示用",
-    "9,2": "評価者　：",
-    "9,16": "評価日：",
+    "9,2": "評価者(YBS委員)：",
+    "9,18": "評価日：",
     "9,39": "%CurrentUser.UserName%",
     "11,2": "褒賞分類：",
     "11,6": "制定",
@@ -121,7 +121,7 @@
     "64,2": "ワークフローでのコメント確認"
   },
   "Formulas": {
-    "9,6": "ODATA(\"ユーザー情報ビュー?$select=氏名&$filter=ユーザー名 eq \"&IF(ISBLANK(AN10),\"null\",\"'\"&AN10&\"'\"))",
+    "9,9": "ODATA(\"ユーザー情報ビュー?$select=氏名&$filter=ユーザー名 eq \"&IF(ISBLANK(AN10),\"null\",\"'\"&AN10&\"'\"))",
     "35,23": "IFS(G12=\"\",\"未評価\",G12=\"制定\",X21,G12=\"改正\",X30,G12=\"対象外\",\"対象外\",TRUE,X33)",
     "27,23": "IF(AN28=1,4,0)",
     "28,23": "IF(AN29=1,8,0)",
@@ -192,7 +192,7 @@
           "ColumnBindingInfo": {
             "TableName": "YBS規格文書",
             "ColumnName": "ID",
-            "GUID": "afebce39-d5d9-4016-86c2-2f36b399db3d"
+            "GUID": "a739a620-6dfc-437a-9c99-904dbb9de02f"
           },
           "Value": {
             "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
@@ -221,7 +221,7 @@
         }
       }
     },
-    "9,19": {
+    "9,21": {
       "BindingInfo": {
         "TableName": "YBS褒賞",
         "ColumnName": "評価日",
@@ -293,7 +293,7 @@
                     ]
                   }
                 ],
-                "ID": "ccc5254a-4d7d-4ff1-82da-b95f0ae646a7"
+                "ID": "f41d7fb8-daf4-4cba-9442-22c5b07304d9"
               },
               {
                 "Condition": {
@@ -346,7 +346,7 @@
                     ]
                   }
                 ],
-                "ID": "c40266aa-5538-444e-b098-c6a124f95a55"
+                "ID": "50e19f96-6af2-4166-a707-e4c7bf17b64c"
               },
               {
                 "CommandList": [
@@ -375,7 +375,7 @@
                     ]
                   }
                 ],
-                "ID": "b8cb4241-25ad-44bb-bd7b-f7707b6c98b2"
+                "ID": "04ce4296-99df-45a2-9321-489ec271d77d"
               }
             ]
           }
@@ -450,7 +450,7 @@
                     ]
                   }
                 ],
-                "ID": "7d2d98d4-e494-462b-8dbe-dcdb23f826a0"
+                "ID": "70c24e64-55dd-4fa9-b5c7-2c497b5d4ee0"
               },
               {
                 "Condition": {
@@ -503,7 +503,7 @@
                     ]
                   }
                 ],
-                "ID": "efa5de28-6028-4b19-bd77-2ba7871a6a56"
+                "ID": "da638970-866e-4b2f-934a-71cd9fbbea4b"
               },
               {
                 "CommandList": [
@@ -532,7 +532,7 @@
                     ]
                   }
                 ],
-                "ID": "f89ad713-f5f7-4e4b-9c26-d100ff6b789c"
+                "ID": "733ae934-a77d-417b-a316-a868867c9618"
               }
             ],
             "Disabled": true
@@ -714,7 +714,7 @@
                     "$type": "Forguncy.Model.ClosePopupCommand, ServerDesignerCommon"
                   }
                 ],
-                "ID": "dc6361b1-b475-42c7-82e8-94998b51a881"
+                "ID": "aa17eef7-5930-4553-a2cf-93d35803c2fc"
               },
               {
                 "Condition": {
@@ -748,7 +748,7 @@
                     "$type": "Forguncy.Model.ClosePopupCommand, ServerDesignerCommon"
                   }
                 ],
-                "ID": "1e1284bd-6208-4fdf-9877-cca67153de89"
+                "ID": "6918f11c-5385-46de-9f94-37677c3c5532"
               },
               {
                 "Condition": {
@@ -786,7 +786,7 @@
                             "MessageFormula": "部門長を選択してください"
                           }
                         ],
-                        "ID": "4595191b-f492-456b-958d-ab4ffa4dcbdc"
+                        "ID": "0a5896a9-d125-475c-ab70-3722a3138eb1"
                       },
                       {
                         "CommandList": [
@@ -808,12 +808,12 @@
                             "$type": "Forguncy.Model.ClosePopupCommand, ServerDesignerCommon"
                           }
                         ],
-                        "ID": "54126cf8-6516-4bd9-ab42-f16675d67db2"
+                        "ID": "6f0a7bce-22bb-41c6-89cc-5af281888235"
                       }
                     ]
                   }
                 ],
-                "ID": "c49c445f-4ada-4af9-8c07-6aa5c439c24f"
+                "ID": "04a6a39a-dd97-47e6-a2de-da087ba8ec72"
               },
               {
                 "CommandList": [
@@ -835,7 +835,7 @@
                     "$type": "Forguncy.Model.ClosePopupCommand, ServerDesignerCommon"
                   }
                 ],
-                "ID": "d2d03a66-80a2-49f0-b5ce-71db53dd52d2"
+                "ID": "298a89ad-847a-42b9-b42e-54e421c55dba"
               }
             ]
           }
@@ -977,7 +977,7 @@
                     "Comments": ""
                   }
                 ],
-                "ID": "3cfcd9dc-d06d-4f16-8907-350bc488d8ea"
+                "ID": "0c688577-b7ce-48b6-87ff-f4b2b8cbb335"
               },
               {
                 "CommandList": [
@@ -1003,7 +1003,7 @@
                             "MessageFormula": "差戻コメントが記載されていません。記載願います。"
                           }
                         ],
-                        "ID": "c591beda-abc1-4d7a-8619-6e42f8fff709"
+                        "ID": "3a88548a-a307-4261-83a8-6039a0878b34"
                       },
                       {
                         "Condition": {
@@ -1034,7 +1034,7 @@
                             "MessageFormula": "委員長差戻です。"
                           }
                         ],
-                        "ID": "64c77f41-20e2-4c87-81fb-66363926e864"
+                        "ID": "177f55d7-b2c8-4be6-bac2-b716189528da"
                       },
                       {
                         "CommandList": [
@@ -1053,12 +1053,12 @@
                             "MessageFormula": "部門長差戻となりました"
                           }
                         ],
-                        "ID": "036a5930-ffa0-4ea2-83c4-b6d9d292dee0"
+                        "ID": "5b3feb17-f805-4f26-9a14-6e3946e772b0"
                       }
                     ]
                   }
                 ],
-                "ID": "64602f03-cba4-4fb6-b9a6-215af7455fd6"
+                "ID": "3674fadf-650f-4174-8d03-af853ac303fc"
               }
             ]
           },
@@ -1093,7 +1093,7 @@
               "ColumnBindingInfo": {
                 "TableName": "v_YBS褒賞_ワークフロー",
                 "ColumnName": "規格文書ID",
-                "GUID": "9e83cd2c-2492-455f-961d-3941b2b7ecb9"
+                "GUID": "a81bbcc3-a833-44ae-81fc-b87fab0daa5d"
               },
               "Value": {
                 "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
@@ -1106,7 +1106,7 @@
               "ColumnBindingInfo": {
                 "TableName": "v_YBS褒賞_ワークフロー",
                 "ColumnName": "FGC_State",
-                "GUID": "719021ee-59b7-480e-a4f8-d371921cc01e"
+                "GUID": "a025acf5-53a6-4fd1-8c42-70faf04ed6ce"
               },
               "Value": "作成"
             }
@@ -1118,7 +1118,7 @@
               "ColumnBindingInfo": {
                 "TableName": "v_YBS褒賞_ワークフロー",
                 "ColumnName": "HistoryID",
-                "GUID": "d21b544d-c390-4297-9625-2feb142cbf3f"
+                "GUID": "d2760143-005c-4762-a9df-c8c32062132f"
               },
               "Order": 0
             }
@@ -1339,7 +1339,7 @@
                     "MessageFormula": "コメントが未入力です。\r\nコメントを入力後、「差戻」ボタンを押してください。"
                   }
                 ],
-                "ID": "875d94a9-ec5c-4c18-8dd4-9aa21dc987a4"
+                "ID": "533cb69f-c7b9-4924-8d7b-fb204efdca3f"
               },
               {
                 "CommandList": [
@@ -1449,7 +1449,7 @@
                                     "MessageFormula": "【部内審議】 部門長が差戻ました。"
                                   }
                                 ],
-                                "ID": "039baca9-e92b-411d-b25d-e29bfeed37bb"
+                                "ID": "83937c0e-3314-40e4-b03a-4a387bd35f37"
                               },
                               {
                                 "Condition": {
@@ -1538,12 +1538,12 @@
                                     "MessageFormula": "【審議会審議】 部門長が差戻ました。"
                                   }
                                 ],
-                                "ID": "6216902f-8b04-475b-ac5f-40b4e02e1275"
+                                "ID": "6308e2fb-cf43-47ef-9bf5-5636891893b0"
                               }
                             ]
                           }
                         ],
-                        "ID": "4c3ea19f-4b9a-469d-8f2e-3cc6092adcad"
+                        "ID": "9f070f3b-e0a0-45d0-aaa2-8b634e5f966d"
                       },
                       {
                         "Condition": {
@@ -1631,7 +1631,7 @@
                             "MessageFormula": "審議会メンバーが差戻ました。"
                           }
                         ],
-                        "ID": "e599d65e-97d8-4aa4-8e8f-aa3a30cebe50"
+                        "ID": "f86028bd-17ec-42db-b7b5-b7e2172e735f"
                       },
                       {
                         "Condition": {
@@ -1719,7 +1719,7 @@
                             "MessageFormula": "委員長が差戻ました。"
                           }
                         ],
-                        "ID": "0bc12ccd-bb2d-4642-9d88-01f2c4efd3d0"
+                        "ID": "07a74692-9aea-4d09-b1c3-fc6613a742a7"
                       }
                     ]
                   },
@@ -1728,7 +1728,7 @@
                     "ReloadData": true
                   }
                 ],
-                "ID": "0d8132c1-a19b-4cd6-8789-a1dbb9d23bdb"
+                "ID": "3ff9be2f-41f8-4192-9f5a-8f5ec23bb707"
               }
             ]
           }
@@ -2864,27 +2864,23 @@
       "9,2": 23,
       "9,3": 7,
       "9,4": 7,
-      "9,6": 7,
-      "9,7": 7,
-      "9,8": 7,
       "9,9": 7,
       "9,10": 7,
       "9,11": 7,
       "9,12": 7,
       "9,13": 7,
       "9,14": 7,
-      "9,16": 23,
-      "9,17": 7,
-      "9,18": 7,
-      "9,19": 24,
+      "9,15": 7,
+      "9,18": 23,
+      "9,19": 7,
       "9,20": 7,
-      "9,21": 7,
+      "9,21": 24,
       "9,22": 7,
       "9,23": 7,
       "9,24": 7,
       "9,25": 7,
-      "9,26": 17,
-      "9,27": 25,
+      "9,26": 7,
+      "9,27": 12,
       "9,39": 13,
       "9,40": 7,
       "9,41": 7,
@@ -4547,14 +4543,14 @@
     "52,20,1,10",
     "51,20,1,10",
     "9,39,1,8",
-    "9,6,1,8",
-    "9,19,1,7",
     "1,39,1,4",
     "53,2,8,30",
     "53,42,1,16",
     "5,20,1,6",
     "6,10,1,12",
-    "7,10,1,8"
+    "7,10,1,8",
+    "9,21,1,7",
+    "9,9,1,7"
   ],
   "PageInfo": {
     "$type": "Forguncy.Model.Pages.NormalPage, ServerDesignerCommon",
@@ -4594,7 +4590,7 @@
                 "MessageFormula": "制定を表示します。"
               }
             ],
-            "ID": "6c0e5286-eb1e-4f69-a126-c9f965001cc8"
+            "ID": "2b72d593-ab67-4e7e-949c-29836a24b7db"
           },
           {
             "Condition": {
@@ -4623,7 +4619,7 @@
                 ]
               }
             ],
-            "ID": "2e0d0f74-b93c-451e-af37-544da52178d9"
+            "ID": "7cb372cd-b4c4-4054-acf2-f65ea41e19ec"
           },
           {
             "Condition": {
@@ -4652,7 +4648,7 @@
                 ]
               }
             ],
-            "ID": "4b75de93-ab22-4d86-863c-4dc2fed548d8"
+            "ID": "5b86f7df-aaf3-4a37-82d5-22afe5fdd23a"
           },
           {
             "CommandList": [
@@ -4669,7 +4665,7 @@
                 ]
               }
             ],
-            "ID": "a74bfa1a-0c8c-4ae2-88fd-c198ea2f3bc0"
+            "ID": "8847b2be-7584-4c60-93ff-144f94ceb58a"
           }
         ]
       },
@@ -4758,7 +4754,7 @@
                 "MessageFormula": "「承認」または「差戻」の処理をお願いします。\r\n「差戻」はコメント必須です。"
               }
             ],
-            "ID": "dd1b1a4e-f213-46fd-b56f-140333aeb289"
+            "ID": "5b6190d5-2801-46ef-9f59-772abf8fc89a"
           },
           {
             "Condition": {
@@ -4791,7 +4787,7 @@
                 "MessageFormula": "申請者として、評価内容を確認してください。\r\n「確認」すると、上長（部門長）に承認依頼が連絡されます。"
               }
             ],
-            "ID": "10063208-1a5f-4ea9-82c3-889c0fd92f0e"
+            "ID": "b3b3dd05-622a-477f-b8b0-57c727c9dd76"
           },
           {
             "CommandList": [
@@ -4800,7 +4796,7 @@
                 "MessageFormula": "事務局確認待ちです。\r\n処理（確認）をお願いします。"
               }
             ],
-            "ID": "e04a9b60-8130-40b5-b810-2606e0eecabc"
+            "ID": "9e6c7aa7-e342-433e-82e2-898bfcea0277"
           }
         ]
       }
@@ -4876,4 +4872,4 @@
       "Size": "49,21"
     }
   ]
-}//O6OCzB9oUaiHnMd6TQTfo4lc59M26c4i6Ff3Uri3IO6hL6QwNSP1CCeEcGWTXYR3F49KAl+5fi382T5d1BbZPhymtRmhbrfE79w1yrWww9Pjr/gXAPLDE6/qJalYrb8Ck7Q+F1JxZINifIunVpCgps/XFi1q/g7I2Jv7QHeMdWuS4/T8Id3Ip4ENlkAyXVywI7BLjZhGJQv+DIImAyp3XQd5YfrTtCXTTS/InFGU3SpM5ttB/ZedW9LaFgIgtVFa8YDt8+SRj/LHFwp57WkjIDjSmYUrqEItKQv8XveXKddvWvtBGZ+nAyuqIjHKnhA96zFKQ75vjor46IFMwFf8O9qww8DmM8dmxr5J9E/hvv5yjK61HGRmflee+ZWNSU2lsIiUQOj/9ZPrXxZL9lJ3p8oeBbcOwKdNC2LJAAqUDKkXPgX436unyUnJH5sPE23TXbWb4w0Rwjq/XDOxK/2gV+KqKuPgv+sZDgZL56kJJunTYQAydQ+oS28Yjb+c21K4QhNgRfEzam0Ey98ZHdNK9ITooeYtiRe//PeNHKJFbVIaK9rRg0di6mV9nxFZ5EgWzzaHv1+aG/FrkYOgb+gSoc0TgRVA0udCWVhCWQD1sZVW0OehBFjmIboaHs1FSwya2427mDP4uA65lXTbo/deOQNL7NsH7CZviT5K348Vc6XrrJqoHEDkW6eZePOaU1Wsku5TOAQI3c4XfbwL1X0TX0ILP58yK/G8smMvDFFLiu/Oy27dCJQ1QlQg6v68eRW7YUvlNjcel9Rm3M4brfmjjpT0BB5YpHuvsRW5xabJTGPzI0nILVvAn4jyLk1gR6fW6yS4R8+ZW+DJgReb2/4ZTFup6S+Lv74aCJr+qteFCvr7uvIwpYQdULBbG6i6WAth/J3uxIPRHu8gf5BxSRt9pg==|920
+}//m5qw7+lAOncHS5traVRRE1uIajnKUnN26Z8+zO/Ud9c4ZL4PHkKI9qEOLQKOTESf7xfdZ/oF/e1kyyT/5OASqTOzUXlh4rwmgfXOio+Ex/sVDht2EktG3faIgw+HldBUOAKWdRBUKl0/T1r1+eCHFnHfbo+FZl8iMhOnMk3p8W7TYNaRX0ob/ihU7de9E7m8bCiLlsrVrHrYAkxwVLWW2ImVFnlrbAwbbfkFMkb92ec3QLOWM4e4xxoVTHandf0mNoQaHwU48uhCI7AsMP8z8MyofSD06iWOEYSdYbEfq2+ozoKzdCPzfAsIXO0pzKH8I2v/miK1j6+JnP7vT+xvthgfvdhDbVsbJ2DSrjpc1d/ius3LGdIG6Tk+R1i+0EjC8At7OGoq0YNMtT8oK6u3eRJgkdnNZzHDeVDOnm5L1LPGpPhRYJIqi3DaZtzPGZXaT26+hLfQNJ0XWFO7g0RBwX9t8IBGBSsPdypCEo5G6twDkBWocSj6mdNHLDTE2iJuh04CzTvz9JARZbf1BQZUjQ22PCY+gC2FjQ6aB+oMSGc1iRq/SYBSkOxEYzn94Y+SiCnXKchd6nniD40nAbvw0gXQLqIHal8JXwy9F7UykvRnhsLlU/eA4Fti0EMepBBSm4Agav/cerV1vFHBwchZ20mgO78m9GMpbsFZLddOB5Z0uBScJJ5ReM/9qMHvnr8NyEExzS/QtAB7n+WQ4ZFhIRuJlI1QBFVS5JthkrB+oxQJuC4R7EA22deMcl2ZNv3mV0OTQaUdDZleaWasPOSeLwvGfcIx8u1w3gwWbw4MAqHQMhkmq8Sn/tKfVS4UQkmB62xeTt8v0QXJIBqWubvMegsgs11p46vNji7kf42C10Ho1GH00ginicWOec6PZOKFPfIHFypd6ss/kmiCMWf+lA==|920
