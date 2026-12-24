@@ -489,7 +489,17 @@
   },
   {
     "ModuleName": "PCPage/褒賞_評価",
-    "ModuleType": 1
+    "State": 1,
+    "LockedBy": {
+      "UserName": "UNITY\\ME041351",
+      "Email": "example@example.com"
+    },
+    "LockDateTime": "2026-12-24T11:30:27.3482113+09:00",
+    "ModuleType": 1,
+    "ToRemoveFiles": [
+      "Pages\\褒賞処理\\褒賞_評価.json",
+      "Pages\\褒賞処理\\褒賞_評価.rd"
+    ]
   },
   {
     "ModuleName": "PCPage/褒賞一覧_承認待ち",
