@@ -310,7 +310,7 @@
                     ]
                   }
                 ],
-                "ID": "b6ec9015-2c9f-494c-adc4-9fffe943620c"
+                "ID": "8892e556-d315-4048-87a9-98f48bc7ba9e"
               },
               {
                 "Condition": {
@@ -363,7 +363,7 @@
                     ]
                   }
                 ],
-                "ID": "b4528609-be17-4dcc-abfd-6c53f309bd28"
+                "ID": "75a1c30a-56f7-4482-b9c1-1941043d23f5"
               },
               {
                 "Condition": {
@@ -404,7 +404,7 @@
                     ]
                   }
                 ],
-                "ID": "c7335933-2d85-45a3-8d5e-467510e031f2"
+                "ID": "5f49d3fe-ea68-4e23-9b44-9f9025afa41a"
               },
               {
                 "CommandList": [
@@ -421,7 +421,7 @@
                     ]
                   }
                 ],
-                "ID": "c096869c-4fa3-4635-9e5d-1f72a8705173"
+                "ID": "be9844ba-e496-4424-bea7-194005957f51"
               }
             ]
           }
@@ -705,6 +705,18 @@
                         ]
                       },
                       "value": "%Null%"
+                    },
+                    {
+                      "$type": "Forguncy.Model.IfCondition, ServerDesignerCommon",
+                      "param": {
+                        "$type": "Forguncy.Model.IfConditionPageElementParam, ServerDesignerCommon",
+                        "cellLocations": [
+                          {
+                            "SerializeProperty": "=褒賞_評価!H46"
+                          }
+                        ]
+                      },
+                      "value": "%Null%"
                     }
                   ],
                   "RelationType": 1
@@ -712,10 +724,10 @@
                 "CommandList": [
                   {
                     "$type": "Forguncy.Model.ShowMessageCommand, ServerDesignerCommon",
-                    "MessageFormula": "次のいずれかが未入力です。\r\n・評価者の選択\r\n・評価日の選択\r\n・褒賞分類及び評価\r\n　　褒賞分類を選択して、加算点を判定のうえ、「提出」をお願いします。"
+                    "MessageFormula": "次のいずれかが未入力です。\r\n・評価者の選択\r\n・評価日の選択\r\n・褒賞分類及び評価\r\n　　褒賞分類を選択して、加算点を判定のうえ、「提出」をお願いします。\r\n・提出コメントを記入ください"
                   }
                 ],
-                "ID": "167f4082-4805-4347-b8c4-e7e2737e67aa"
+                "ID": "ffefc140-3687-4e9f-9788-52b3110c7395"
               },
               {
                 "CommandList": [
@@ -727,17 +739,58 @@
                   },
                   {
                     "$type": "Forguncy.Model.ShowMessageCommand, ServerDesignerCommon",
-                    "MessageFormula": "ﾃﾞｰﾀを更新しましたよ。\r\nワークフロー：事務局に提出します。"
+                    "MessageFormula": "ﾃﾞｰﾀを更新しましたよ。"
                   },
                   {
-                    "$type": "WorkflowCommand.WorkflowCommand, WorkflowCommand",
-                    "TableName": "YBS褒賞",
-                    "NextState": "事務局確認待ち",
-                    "ActionName": "提出"
+                    "$type": "Forguncy.Model.ConditionCommand, ServerDesignerCommon",
+                    "ConditionAndCommandPairList": [
+                      {
+                        "Condition": {
+                          "$type": "Forguncy.Model.IfCondition, ServerDesignerCommon",
+                          "param": {
+                            "$type": "Forguncy.Model.IfConditionPageElementParam, ServerDesignerCommon",
+                            "cellLocations": [
+                              {
+                                "SerializeProperty": "=褒賞_評価!G13"
+                              }
+                            ]
+                          },
+                          "value": "対象外"
+                        },
+                        "CommandList": [
+                          {
+                            "$type": "Forguncy.Model.ShowMessageCommand, ServerDesignerCommon",
+                            "MessageFormula": "対象外が選択されたので承認済みとします"
+                          },
+                          {
+                            "$type": "WorkflowCommand.WorkflowCommand, WorkflowCommand",
+                            "TableName": "YBS褒賞",
+                            "NextState": "承認済み",
+                            "ActionName": "評価提出",
+                            "WorkflowComments": {
+                              "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                              "SerializeProperty": "=褒賞_評価!H46"
+                            }
+                          }
+                        ],
+                        "ID": "6c96fa4b-4ca1-4ea6-855d-37855bfb7a56"
+                      },
+                      {
+                        "CommandList": [
+                          {
+                            "$type": "WorkflowCommand.WorkflowCommand, WorkflowCommand",
+                            "TableName": "YBS褒賞",
+                            "NextState": "事務局確認待ち",
+                            "ActionName": "評価提出"
+                          }
+                        ],
+                        "ID": "ae02c4db-270f-4500-808c-77c85bce3d5a"
+                      }
+                    ]
                   },
                   {
                     "$type": "Forguncy.Model.ShowMessageCommand, ServerDesignerCommon",
-                    "MessageFormula": "ワークフロー遷移「提出」しました。"
+                    "MessageFormula": "ワークフロー遷移「評価提出し事務局確認待ち」としました。"
                   },
                   {
                     "$type": "Forguncy.Model.SetCellPropertyCommand, ServerDesignerCommon",
@@ -757,7 +810,7 @@
                     "$type": "Forguncy.Model.ClosePopupCommand, ServerDesignerCommon"
                   }
                 ],
-                "ID": "77f7d43a-1c6c-4fcb-b564-34dedbb19d83"
+                "ID": "d5f7de56-037d-41d6-9d66-12278b02acc0"
               }
             ]
           }
@@ -769,7 +822,8 @@
     "45,7": {
       "CellType": {
         "$type": "Forguncy.MultilineTextBox, ServerDesignerCommon",
-        "TemplateKey": "_RS_LightLine_Translucent_SmallRoundCorner_Normal1"
+        "TemplateKey": "_RS_LightLine_Translucent_SmallRoundCorner_Normal1",
+        "WaterMark": "コメント必須"
       }
     },
     "45,24": {
@@ -3292,4 +3346,4 @@
       "Size": "32.19999999999999,23"
     }
   ]
-}//e5WA+BGdsajE4cQ12L0V/FTnN0bx3BA9X251jdVs5dHi+Y+oFHF30J+wWBiElRRZhq6EhVsJkQulyLs4aNVZu27OhoC8mNn42vdOtUNwF8erq2K4zXK7hTwHVmlfBCIyE/hbGKlxvuqJiMNYEj27PvY9/VeptT373uYelA++scNE16MBS11lgYKgKWHKUTTqAqu0gJh+sW4EPROoFJYNPFDEF5SOxilB2mXxy3qED6M2lL//XAjIF9tBvTRwJsXyFlnJGI5PVojPkfYWuRzqUUhIP8PVg/ywjwsmMcYc0HmX7iPraUQdLtBtXO5xnZdZrTqDzPoOi0DylHy7UPCsLi9RGVZ8wOpPIsW5Fc2RpXRon+erdovZtQEa4J1V/9ESVHkNKIi8KOgIeM8graKIAlOv2wba9ajfMNJWzekXhPDNfzUSGh2NJRTRoVhgSMYQ/9Fo1W3RgKP9Y9ZydEsisO5naJvingZ/6TQA1E6anErN6cvXcUBgK1qIA03ggl+Uou5O4lflBkDYQl4Zqw+UbKdqWhu/Otv/0hUHGhuDOdxeXDDC52tlrWL19Uqy1gFzqbBxZFRBPN3JBennfTJ7lDE3Vam6MRVbvhUFGfuLEa2e0a/XE6MOsZ3TH1z3KqMvhlCmbKYbyNN4+hg2BjnAm6i7U0Kt+3DQAIqzR/su2rxPUz5A9SR/u55Pjj7R32spenF/Ck3YikfKlqdNYwtjMN2zGcFDuEat7VY3Mz5pFn1CNDLbmU7UbQthKUpiBzedvxxiVty2CxmW8rBN3bNZxdcmyi8HeCFHS3hmcqa6yu4Nc8tC7EZsc7zdInMZGabAF56IvdNN4Pw2fBeCU3tvfIvB7XiB+dGBN4ojUrIqBjbiytBVzR+qRdYX4s/1tvbVugSzPCLlJ2JK92YfH43ylA==|920
+}//l/Sn8lyBG/Wc4OlkzS5xPKmfLCS3x7U/GU6Os4Td2orWmh++emXMnSmS171PtJ+Ab3ypTF6wwMiAWSMZQcBmlny6ZZgWrItN9aCupUGgnTdS3uealLlx6ysz9LEznDrdZRduriJGp5KYNARcg9VF4GRkjtypKI5LrMGyt+vwtpDvstd1e5j2KxywIDDqWswaLI8JpIkEDLo96DygPPCSzZaV+OddGuSs+n7e3/aFecqVfYZZWwjzX/XVafi0eGIGtU5tuSs0tZWgBD9s2g/zbzXFmyKlXXb1teDCeLGQVMmwT2C1blKYGiPwn6MxDIWDwLA6G2vN/a018cM/2JR1+HdsMV97wkp6vX/xMbnpipKuxQ2Tp0eUB1TuN+HWIyspbuPRYtZkON4d5B9kLz00gwlHdj9EwXx76WoL02OcHxgRSbitSgacFY21KEEsxRxoUY5PQ3aSZkRHsoXxeygWagy/wcX+u5Op2gCI4IGDGKSJhqNATKoRAWGGzx5DD1NktQf45pnQpHA2aL4ydg5X0LYsi04tktHMt7eeqrKm38Qq7VDiXHjE5cdyiMeN/dky6Hdb4i/sSHwVOgsXSfJ9behA8RpdLMCHeVq0CSuQoasFs2w3GDEKjg9wtjMlnouiAJx58CPQylHjxYCeDl1Lmj1kDtMHZaTMsu4um525+7tqwIwfW+C/klzDsMNMVvwxVhQZFHdQWWj1+/qgs1JtQulHWzrWdYnHOqr9jnJBE/xJbtNawC0qqsefzuEfb/QiAoDbIN/y5bEkkAt/NlvywsY7fnilQMleZGi5l9Dpo9Ce89+8oq6+hoK3rfctJ/Fac1qWIigU7y5Y8nRe0h6qZVIf4dZ+6/xk8yt7xUr56iz/MgQviBid/a2a7Nq9uzT8KOZn9auQmJL1u83EobzMxw==|920
