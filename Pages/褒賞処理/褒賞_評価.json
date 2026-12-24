@@ -310,7 +310,7 @@
                     ]
                   }
                 ],
-                "ID": "bc841e0e-a02b-44db-9e73-41e49caa5f5f"
+                "ID": "b6ec9015-2c9f-494c-adc4-9fffe943620c"
               },
               {
                 "Condition": {
@@ -363,7 +363,7 @@
                     ]
                   }
                 ],
-                "ID": "81218682-b0e7-48a1-9e8e-7683849da2d8"
+                "ID": "b4528609-be17-4dcc-abfd-6c53f309bd28"
               },
               {
                 "Condition": {
@@ -404,7 +404,7 @@
                     ]
                   }
                 ],
-                "ID": "acc5351e-53d0-4f47-891c-b789aefaea58"
+                "ID": "c7335933-2d85-45a3-8d5e-467510e031f2"
               },
               {
                 "CommandList": [
@@ -421,7 +421,7 @@
                     ]
                   }
                 ],
-                "ID": "c9daeeeb-d7d7-473d-853c-6c6f0bc3846d"
+                "ID": "c096869c-4fa3-4635-9e5d-1f72a8705173"
               }
             ]
           }
@@ -715,7 +715,7 @@
                     "MessageFormula": "次のいずれかが未入力です。\r\n・評価者の選択\r\n・評価日の選択\r\n・褒賞分類及び評価\r\n　　褒賞分類を選択して、加算点を判定のうえ、「提出」をお願いします。"
                   }
                 ],
-                "ID": "807f2053-d2ae-42a1-b4fa-ca4f8dcdfa7d"
+                "ID": "167f4082-4805-4347-b8c4-e7e2737e67aa"
               },
               {
                 "CommandList": [
@@ -757,13 +757,19 @@
                     "$type": "Forguncy.Model.ClosePopupCommand, ServerDesignerCommon"
                   }
                 ],
-                "ID": "baaacf55-ed42-4fcb-85bb-54bc868ff000"
+                "ID": "77f7d43a-1c6c-4fcb-b564-34dedbb19d83"
               }
             ]
           }
         ],
         "Text": "提出",
         "TemplateKey": "_RS_Normal_Style5"
+      }
+    },
+    "45,7": {
+      "CellType": {
+        "$type": "Forguncy.MultilineTextBox, ServerDesignerCommon",
+        "TemplateKey": "_RS_LightLine_Translucent_SmallRoundCorner_Normal1"
       }
     },
     "45,24": {
@@ -1782,6 +1788,11 @@
         "BorderRight": 1
       },
       {
+        "Formatter": 11,
+        "VerticalAlignment": 17,
+        "WordWrap": true
+      },
+      {
         "FontFamily": 1,
         "Foreground": 5,
         "Formatter": 4,
@@ -1813,7 +1824,8 @@
         "Bold",
         "Accent 2 80",
         "Accent 3 80",
-        "#FFFFFAD7"
+        "#FFFFFAD7",
+        "Top"
       ],
       "Borders": [
         {
@@ -2757,6 +2769,7 @@
       "45,4": 27,
       "45,5": 27,
       "45,6": 27,
+      "45,7": 120,
       "45,24": 106,
       "45,32": 12,
       "45,33": 12,
@@ -2784,7 +2797,7 @@
       "47,13": 12,
       "47,14": 12,
       "47,15": 12,
-      "47,16": 120,
+      "47,16": 121,
       "47,41": 12,
       "47,42": 12,
       "47,43": 12,
@@ -2842,7 +2855,7 @@
       "50,7": 106,
       "50,12": 106,
       "50,17": 106,
-      "50,28": 121,
+      "50,28": 122,
       "50,33": 18,
       "51,2": 12,
       "51,3": 12,
@@ -3176,7 +3189,8 @@
     "41,2,4,3",
     "2,6,1,13",
     "10,21,1,7",
-    "10,9,1,7"
+    "10,9,1,7",
+    "45,7,2,13"
   ],
   "PageInfo": {
     "$type": "Forguncy.Model.Pages.NormalPage, ServerDesignerCommon",
@@ -3278,4 +3292,4 @@
       "Size": "32.19999999999999,23"
     }
   ]
-}//rxCAFEnZexctr+rpKQkHcKrn7EBzzKTuOr/hoYDcodzdi9wqafDKuEZn0UbtRJevm4laaqgmg7q1R+K2Wsmk66ZWMVP1ZKBb4eyedMyldwW9R/GL8+mBi+l2/jlEnXTeVI94WfuxA1XCvF2q3fOK0xb7R7qQed5jmkKVj4VxKXx3L1v97y2UZSDAmSHljwG5QyAkZkkqvw6FffYuiN81FcUlYSvHG+CfHDhlXAQOyiW/4n0+Zi02nYkApDrPyGi4fUSMz/ej00ajwDa546YtQ+ASnTEVutdvvGsCJwAxldavK/x9GsUTo9N3xeaT0DlgFFI8ZcugvDe0QMKEr3LvfGpZAg72PzDUN0nnTrMqmfZMrsjFkifsGQwhIC59fRvfbDIcmgUWPJRhCQlO7ECziUVvMhgIuSWin5/roOvHB2bfFPU5RDbCbEyxHGOKvayd+uW/dtl57/uDLp8EhvBRsZxkAgHDDPSn6fDsdeWVxh1q16LkKFBzw5qvqn0NsvZM/0Hqi0FIdCss1F8K7vewwPQzfPca4571ubfNK8AKP2AqDdWdqRD0L0dEvxOg80KJuK+pMJH7z/GWBysSprDU7WEWI5seAfo0tlbS/r2b18fUB7z9C72mU8o4B+T6gScEuZl1e2PsXhChQ6DL3s6UxKDztkEEavEQXNBttBw08fTv7WBRQRAa1XG0K9PV5PEVswe2O8lMq3yh9n30emDHNRYP4bTbTOhcrMl4l2biEuIKK+tFE/twXvPVkYa/RtD+y5NQVRmDE2P1kNuWAC4uE8p2FCU4FdK1GrlM/GEIE1z/LEeIRc5nQxPfKf0DQYlP4OnFAmIRTGp+8pdtz4h7fjvzhcW/FbnHJfza8xgB3c1tUBR5KMH1jYdacPWnMULdPMoFmkRuB5+qiSUy7xkRbQ==|920
+}//e5WA+BGdsajE4cQ12L0V/FTnN0bx3BA9X251jdVs5dHi+Y+oFHF30J+wWBiElRRZhq6EhVsJkQulyLs4aNVZu27OhoC8mNn42vdOtUNwF8erq2K4zXK7hTwHVmlfBCIyE/hbGKlxvuqJiMNYEj27PvY9/VeptT373uYelA++scNE16MBS11lgYKgKWHKUTTqAqu0gJh+sW4EPROoFJYNPFDEF5SOxilB2mXxy3qED6M2lL//XAjIF9tBvTRwJsXyFlnJGI5PVojPkfYWuRzqUUhIP8PVg/ywjwsmMcYc0HmX7iPraUQdLtBtXO5xnZdZrTqDzPoOi0DylHy7UPCsLi9RGVZ8wOpPIsW5Fc2RpXRon+erdovZtQEa4J1V/9ESVHkNKIi8KOgIeM8graKIAlOv2wba9ajfMNJWzekXhPDNfzUSGh2NJRTRoVhgSMYQ/9Fo1W3RgKP9Y9ZydEsisO5naJvingZ/6TQA1E6anErN6cvXcUBgK1qIA03ggl+Uou5O4lflBkDYQl4Zqw+UbKdqWhu/Otv/0hUHGhuDOdxeXDDC52tlrWL19Uqy1gFzqbBxZFRBPN3JBennfTJ7lDE3Vam6MRVbvhUFGfuLEa2e0a/XE6MOsZ3TH1z3KqMvhlCmbKYbyNN4+hg2BjnAm6i7U0Kt+3DQAIqzR/su2rxPUz5A9SR/u55Pjj7R32spenF/Ck3YikfKlqdNYwtjMN2zGcFDuEat7VY3Mz5pFn1CNDLbmU7UbQthKUpiBzedvxxiVty2CxmW8rBN3bNZxdcmyi8HeCFHS3hmcqa6yu4Nc8tC7EZsc7zdInMZGabAF56IvdNN4Pw2fBeCU3tvfIvB7XiB+dGBN4ojUrIqBjbiytBVzR+qRdYX4s/1tvbVugSzPCLlJ2JK92YfH43ylA==|920

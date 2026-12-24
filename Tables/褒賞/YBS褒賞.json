@@ -35,8 +35,18 @@
           "StateName": "評価待ち"
         },
         "Action": {
-          "ActionName": "提出",
+          "ActionName": "評価提出",
           "GUID": "65ba827b-90bb-453c-adb0-023ddcd99657"
+        },
+        "Condition": {
+          "$type": "ForguncyDataAccess.TextCESqlCondition, ForguncyDataAccess",
+          "CompareType": 1,
+          "ColumnBindingInfo": {
+            "TableName": "YBS褒賞",
+            "ColumnName": "評価分類",
+            "GUID": "b4d36b9d-ba9b-4427-9a05-6961aaf8123d"
+          },
+          "Value": "対象外"
         },
         "ToState": {
           "Id": "37653c16-9b92-4279-b18f-6934e5ebf259",
@@ -46,6 +56,36 @@
           {
             "FlowProcessRoleType": 5,
             "Name": ""
+          }
+        ],
+        "Errors": []
+      },
+      {
+        "StartState": {
+          "Id": "45d1b8da-afdb-4cf4-811c-1af4efeffec7",
+          "StateName": "評価待ち"
+        },
+        "Action": {
+          "ActionName": "評価提出",
+          "GUID": "65ba827b-90bb-453c-adb0-023ddcd99657"
+        },
+        "Condition": {
+          "$type": "ForguncyDataAccess.TextCESqlCondition, ForguncyDataAccess",
+          "ColumnBindingInfo": {
+            "TableName": "YBS褒賞",
+            "ColumnName": "評価分類",
+            "GUID": "5217834d-6b0c-40e1-b235-23a9c622c306"
+          },
+          "Value": "対象外"
+        },
+        "ToState": {
+          "Id": "408afa51-f858-4a1b-a374-b877938542d2",
+          "StateName": "承認済み"
+        },
+        "Assignees": [
+          {
+            "FlowProcessRoleType": 5,
+            "Name": "Everyone"
           }
         ],
         "Errors": []
@@ -140,7 +180,7 @@
           "StateName": "部門長承認待ち"
         },
         "Action": {
-          "ActionName": "部門長承認",
+          "ActionName": "最終承認",
           "GUID": "499a0c34-aafc-4f50-9f67-50908ce0f781"
         },
         "ToState": {
