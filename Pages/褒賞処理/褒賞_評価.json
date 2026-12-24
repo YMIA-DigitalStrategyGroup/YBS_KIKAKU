@@ -62,10 +62,8 @@
     "10,2": "評価者(YBS委員)：",
     "10,18": "評価日：",
     "10,36": "権限",
-    "11,9": "ログインユーザーとする？（選択不要）",
     "12,2": "褒賞分類：",
     "12,36": "現在日時→評価日初期値に使用",
-    "13,9": "対象外も同じワークフローで回して良いか？",
     "14,2": "＜評価点：制定＞",
     "14,9": "加算点を判定してください。",
     "15,2": "基準点",
@@ -310,7 +308,7 @@
                     ]
                   }
                 ],
-                "ID": "8892e556-d315-4048-87a9-98f48bc7ba9e"
+                "ID": "9abf342d-af33-4568-b3c8-ab700a7b1b67"
               },
               {
                 "Condition": {
@@ -363,7 +361,7 @@
                     ]
                   }
                 ],
-                "ID": "75a1c30a-56f7-4482-b9c1-1941043d23f5"
+                "ID": "75e732e3-ef57-419e-a1cd-75f92c27863c"
               },
               {
                 "Condition": {
@@ -404,7 +402,7 @@
                     ]
                   }
                 ],
-                "ID": "5f49d3fe-ea68-4e23-9b44-9f9025afa41a"
+                "ID": "2bf212a4-a429-4e71-b235-3a45ee0be8b7"
               },
               {
                 "CommandList": [
@@ -421,7 +419,7 @@
                     ]
                   }
                 ],
-                "ID": "be9844ba-e496-4424-bea7-194005957f51"
+                "ID": "a6ed70a0-f636-4cd5-9271-ff191a1beba6"
               }
             ]
           }
@@ -727,7 +725,7 @@
                     "MessageFormula": "次のいずれかが未入力です。\r\n・評価者の選択\r\n・評価日の選択\r\n・褒賞分類及び評価\r\n　　褒賞分類を選択して、加算点を判定のうえ、「提出」をお願いします。\r\n・提出コメントを記入ください"
                   }
                 ],
-                "ID": "ffefc140-3687-4e9f-9788-52b3110c7395"
+                "ID": "3b1a6219-1448-4292-a6cf-427879f8d302"
               },
               {
                 "CommandList": [
@@ -773,7 +771,7 @@
                             }
                           }
                         ],
-                        "ID": "6c96fa4b-4ca1-4ea6-855d-37855bfb7a56"
+                        "ID": "333eab09-3be7-4adf-b2d9-8a470a60c10d"
                       },
                       {
                         "CommandList": [
@@ -784,7 +782,7 @@
                             "ActionName": "評価提出"
                           }
                         ],
-                        "ID": "ae02c4db-270f-4500-808c-77c85bce3d5a"
+                        "ID": "52fddede-62ae-4e1c-bddf-0549e59b8c45"
                       }
                     ]
                   },
@@ -810,7 +808,7 @@
                     "$type": "Forguncy.Model.ClosePopupCommand, ServerDesignerCommon"
                   }
                 ],
-                "ID": "d5f7de56-037d-41d6-9d66-12278b02acc0"
+                "ID": "aa07279d-8631-48d7-830a-2a816563c5b6"
               }
             ]
           }
@@ -3346,4 +3344,4 @@
       "Size": "32.19999999999999,23"
     }
   ]
-}//l/Sn8lyBG/Wc4OlkzS5xPKmfLCS3x7U/GU6Os4Td2orWmh++emXMnSmS171PtJ+Ab3ypTF6wwMiAWSMZQcBmlny6ZZgWrItN9aCupUGgnTdS3uealLlx6ysz9LEznDrdZRduriJGp5KYNARcg9VF4GRkjtypKI5LrMGyt+vwtpDvstd1e5j2KxywIDDqWswaLI8JpIkEDLo96DygPPCSzZaV+OddGuSs+n7e3/aFecqVfYZZWwjzX/XVafi0eGIGtU5tuSs0tZWgBD9s2g/zbzXFmyKlXXb1teDCeLGQVMmwT2C1blKYGiPwn6MxDIWDwLA6G2vN/a018cM/2JR1+HdsMV97wkp6vX/xMbnpipKuxQ2Tp0eUB1TuN+HWIyspbuPRYtZkON4d5B9kLz00gwlHdj9EwXx76WoL02OcHxgRSbitSgacFY21KEEsxRxoUY5PQ3aSZkRHsoXxeygWagy/wcX+u5Op2gCI4IGDGKSJhqNATKoRAWGGzx5DD1NktQf45pnQpHA2aL4ydg5X0LYsi04tktHMt7eeqrKm38Qq7VDiXHjE5cdyiMeN/dky6Hdb4i/sSHwVOgsXSfJ9behA8RpdLMCHeVq0CSuQoasFs2w3GDEKjg9wtjMlnouiAJx58CPQylHjxYCeDl1Lmj1kDtMHZaTMsu4um525+7tqwIwfW+C/klzDsMNMVvwxVhQZFHdQWWj1+/qgs1JtQulHWzrWdYnHOqr9jnJBE/xJbtNawC0qqsefzuEfb/QiAoDbIN/y5bEkkAt/NlvywsY7fnilQMleZGi5l9Dpo9Ce89+8oq6+hoK3rfctJ/Fac1qWIigU7y5Y8nRe0h6qZVIf4dZ+6/xk8yt7xUr56iz/MgQviBid/a2a7Nq9uzT8KOZn9auQmJL1u83EobzMxw==|920
+}//lANUNNlakJsAJAJ00/0iZDN7UnE+euMmY6hq6SYTNEUWVun8SkJaPAJMhOvjtFlbJ0p4+azWiKG2nLGDrvtgHwxUJQijBiimhg5abJebfVX+dC3zBLuc2W3/+sXzz3NnEoIaxUEi8HiHl5HSzKIjdFB7uvnHyGr2i4xtTZT+h3UZTx8k9Dbc2b5mlrMmGcDcpz64Xa7M9xlSuYocN7T+Z/ABD2bCg5tsEvlb80EpHcUT0um8MaUU3mvN0aP6kXcr0qhapSfX1W1Z+oAVHzf9pIFs7SDLAm1TZUr49iOgpEl+2QJDJLpz5dgBks2cd2dHHAYIN09lkBwung1KEY80Ml7k5ZqiqEGv3gTSO/gdjehpll9tyMpn6pbXZEEFdoXWwJ2+V/sLUEmSM+yops5Eg1K8sfuE31KCSmz25EUzM8oRi3UXifLWOd69tFiT0y0zs9QItvT+0sv16jylqRsJNrGmf3BP0fXkkTbeJ0hIgN+mQtXF+9iltl8cZck48dhirjPqXGR8lNeBxPCXnfOSxbGsazHfTTmHRD/Sw9XpUOLBnIF6knnlOW6c99yaaoW7jcEcpjSFL5PIywCAf4Cd13FxJgx0p5i/Y0fNZ9svulJbxDEegQIBxJPFNRNHjY1GGVe7lckBm4nn7/zXzZe7IxU/pDSvlyvKbIf4+7gmb+0amzGViDtaoT72yoDpHVwx8snP6WIY/d6skhpV2NJtk/kIO4Rw7kG4BItnpS2jEXkhRE0LjajY05LIZvysQnQN4+7XgyQS4GMjb9AJXVqRhkAh3e+/xwF1aMs0W9+09tQZNvbXgyaqBd6ALUk/q+wjtXOdvWEQYo6oX+dn6Ok7DgCOsIkeIQzciKxBC3URw30Z6SqFhOpH6a7pxlh8YQECuE9SLDgZ5fsb73oqV0NqsQ==|920
